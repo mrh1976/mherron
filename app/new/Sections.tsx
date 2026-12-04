@@ -62,13 +62,13 @@ const logos = [
 ];
 
 const steps = [
-  { n: "01", t: "Define the Goals", d: "More pipeline, bigger deals or lower costs. We agree on the number that matters before any money gets spent.", v: "15x", l: "Annual recurring revenue growth in 18 months" },
-  { n: "02", t: "Deploy the Right Tools", d: "Strategy, creative, websites, CRM and AI. I pick what moves the number and build it myself.", v: "$200K", l: "Savings a year using AI tools" },
-  { n: "03", t: "Prove the Revenue", d: "Pipeline, revenue and cost, tracked from the first dollar. No vanity metrics.", v: "6x", l: "Inbound qualified lead increase in 18 months" },
+  { n: "01", t: "Define the Goals", d: "More pipeline, bigger deals or lower costs. We agree on the number that matters before any money gets spent.", v: "$2M+", l: "Saved in year one after a marketing mix analysis moved budget to digital" },
+  { n: "02", t: "Deploy the Right Tools", d: "Strategy, creative, websites, CRM and AI. I pick what moves the number and build it myself.", v: "$200K+", l: "Redirected a year by an AI support system at Kadena" },
+  { n: "03", t: "Prove the Revenue", d: "Pipeline, revenue and cost, tracked from the first dollar. No vanity metrics.", v: "6x", l: "Inbound lead growth at Lukka" },
 ];
 
 const tools = [
-  { icon: Icons.chip, t: "AI Integration and Automation", d: "I build the systems, not just the strategy. Knowledge bots, content engines, CRM automation and workflow tools that save real hours and real money.", v: "95%", l: "less time answering support questions", featured: true },
+  { icon: Icons.chip, t: "AI Integration and Automation", d: "I build the systems, not just the strategy. Knowledge bots, content engines, CRM automation and workflow tools that save real hours and real money.", v: "4 → 1.5", l: "people on the community team after an AI support system", featured: true },
   { icon: Icons.trend, t: "Fractional CMO", d: "Senior marketing leadership without a full time hire. I set the strategy, build the team and the systems, and stay accountable for results.", v: "3x", l: "full time Chief Marketing Officer" },
   { icon: Icons.rocket, t: "Go to Market and Launches", d: "Positioning, messaging, channel plans and sales enablement for launches that need to land the first time.", v: "75+", l: "partners coordinated for a single launch" },
   { icon: Icons.star, t: "Brand and Positioning", d: "Rebrands and repositioning built around your ideal customer, with messaging your sales team will actually use.", v: "15+", l: "rebrands led" },
@@ -77,14 +77,14 @@ const tools = [
 ];
 
 const ai = [
-  { v: "3x", vl: "Leads in 60 days", who: "Boutique financial services firm", t: "A 9 agent AI marketing team", d: "Nine AI agents now handle brand checks, content strategy, website updates, search reporting and video editing, all run by one coordinator. They replaced a four person freelance team at about 80% lower cost. Leads tripled in 60 days, blog traffic grew 3.2x and visits from AI assistants more than doubled.", tags: ["AI agents", "Google Search Console", "Riverside", "SEO - AEO - GEO"] },
-  { v: "$200K+", vl: "Saved per year", who: "Kadena", t: "Community and developer knowledge system", d: "Trained on company content, brand guidelines and technical docs, then deployed into Telegram and Discord. It handled what used to take a four person team, cut developer support from 10 hours a week to 2 or 3 hours a month, and the savings went back into growth programs.", tags: ["LLM knowledge base", "Discord", "Telegram"] },
+  { v: "2x", vl: "Leads in 60 days", who: "Boutique financial services firm", t: "A 9 agent AI marketing team", d: "Nine AI agents now handle brand checks, content strategy, website updates, search reporting and video editing, all run by one coordinator. They replaced a four person freelance team at about 80% lower cost. Leads doubled in 60 days, blog traffic grew 3.2x and visits from AI assistants grew 5x.", tags: ["AI agents", "Google Search Console", "Riverside", "SEO - AEO - GEO"] },
+  { v: "$200K+", vl: "Saved per year", who: "Kadena", t: "Community and developer knowledge system", d: "Trained on company content, brand guidelines and technical docs, then deployed into Telegram and Discord. It handled what used to take a four person team, cut developer support from about 11 hours a week to under 3 hours a month, and the savings went back into growth programs.", tags: ["LLM knowledge base", "Discord", "Telegram"] },
   { v: "1", vl: "Person running the whole engine", who: "GetSorted Autos", t: "AI content engine for a small business", d: "An AI voiced animated spokesperson, a scripted content calendar, scheduled posting across four platforms and a Reddit monitoring dashboard. Real client deals become blog posts and videos every week.", tags: ["Resemble AI", "Character Animator", "Python", "Buffer"] },
   { v: "$0", vl: "Monthly software cost", who: "Vince Thomas Basketball", t: "Player CRM and automation", d: "A simple CRM that captures players from the website, tracks alumni status and level of play, and sends segmented email and SMS with automatic confirmations, all on free tools.", tags: ["CRM", "Email and SMS", "Website capture"] },
 ];
 
 const work = [
-  { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", result: "Sold out in under 15 minutes", img: "/images/nftiff-tmb.webp", href: "/new/work/tiffany-nftiff" },
+  { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", result: "Sold out in about 20 minutes", img: "/images/nftiff-tmb.webp", href: "/new/work/tiffany-nftiff" },
   { cat: "Turnaround & Growth", t: "Lukka", result: "From near shutdown to a $1.3B valuation", img: "/images/lukka-tmb.webp", href: "/new/work/lukka-unicorn" },
   { cat: "Sports partnership", t: "Sports Partnerships", result: "Patriots, Miami Heat and Croatian Football", img: "/images/pats-tmb.webp", href: "/new/work/sports-partnerships" },
   { cat: "Inventor & Brand Builder", t: "Zero Friction Golf Tees", result: "$200K to $8M in profit in two years", img: "/images/zero-friction-tmb.webp", href: "/new/work/zero-friction-golf-tees" },

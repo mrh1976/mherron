@@ -35,21 +35,21 @@ export const featured: CaseStudy[] = [
     title: "Tiffany & Co. NFTiff",
     category: "Luxury & Web3",
     client: "Tiffany & Co. with Yuga Labs",
-    role: "Chief Marketing Officer, Chain",
+    role: "Chief Marketing Officer, Chain Global",
     period: "2022",
-    result: "Sold out in under 15 minutes",
+    result: "Sold out in about 20 minutes",
     thumb: "/images/nftiff-tmb.webp",
     hero: "/images/tiffanynftiff-hero.png",
     services: ["Launch strategy", "Partnership", "Press and PR", "Community"],
     stats: [
-      { v: "$12.5M+", l: "Revenue at launch" },
-      { v: "<15 min", l: "To sell out" },
+      { v: "~$12.5M", l: "Revenue at launch" },
+      { v: "~20 min", l: "To sell out all 250 passes" },
       { v: "250", l: "Limited edition passes" },
       { v: "7", l: "Tier one press outlets" },
     ],
     overview: [
       "NFTiff was Tiffany & Co.'s first Web3 initiative, built in collaboration with Yuga Labs and the CryptoPunks community. 250 limited edition digital passes let CryptoPunk holders convert their NFTs into custom luxury pendants.",
-      "The passes sold out in minutes and generated more than $12.5 million in revenue at launch. Coverage ran across Forbes, Bloomberg, The Wall Street Journal, WWD, Vogue Business, CoinDesk and The New York Times, and the project became a reference point for how legacy luxury brands can enter Web3 while protecting craftsmanship and brand equity.",
+      "I led marketing and sales planning for the launch. All 250 passes sold out in about 20 minutes and generated about $12.5 million. Coverage ran across Forbes, Bloomberg, The Wall Street Journal, WWD, Vogue Business, CoinDesk and The New York Times, and the project became a reference point for how legacy luxury brands can enter Web3 while protecting craftsmanship and brand equity.",
     ],
     challenge:
       "Bring a heritage luxury house into Web3 without cheapening the brand or alienating a community that is quick to spot anything inauthentic.",
@@ -59,8 +59,8 @@ export const featured: CaseStudy[] = [
       { t: "Lead the story across press and community", d: "Seed coverage in luxury, technology and financial media while the community carried the moment on its own channels." },
     ],
     outcomes: [
-      "Sold out in under 15 minutes",
-      "More than $12.5 million in revenue at launch",
+      "All 250 passes sold out in about 20 minutes",
+      "About $12.5 million in revenue at launch",
       "Global coverage across luxury, tech and financial media",
     ],
     gallery: [],
@@ -73,57 +73,56 @@ export const featured: CaseStudy[] = [
     category: "Turnaround & Growth",
     client: "Lukka",
     role: "Global Head of Marketing",
-    period: "2020 to 2022",
+    period: "Aug 2020 to May 2022",
     result: "From near shutdown to a $1.3B valuation",
     thumb: "/images/lukka-tmb.webp",
     hero: "/images/lukkaunicorn-hero.png",
-    services: ["Positioning", "Go to market", "Team building", "Investor marketing"],
+    services: ["Positioning", "Go to market", "Team building", "Investor narrative"],
     stats: [
-      { v: "$12M → $1.35B", l: "Valuation" },
-      { v: "$200M+", l: "Capital raised" },
-      { v: "2 → 16", l: "Marketing team in one year" },
-      { v: "100+", l: "Standardized processes built" },
+      { v: "$200M → $1.3B+", l: "Valuation in ten months" },
+      { v: "~$178M", l: "Raised across three funding rounds" },
+      { v: "6x", l: "Inbound lead growth" },
+      { v: "1 → 16", l: "Marketing team in 12 months" },
     ],
     overview: [
-      "When I joined Lukka, the company had just gone through a CEO transition and was preparing for its next phase of growth and funding. Working closely with the CEO, I led the marketing and positioning that supported more than $200 million in capital raised and helped establish Lukka as a unicorn with a $1.35 billion valuation.",
-      "The effort brought together institutional partners including Marshall Wace, S&P, CPA.com, State Street, Liberty City Ventures and Soros, reinforcing Lukka's credibility as the institutional standard for crypto data.",
+      "I joined Lukka as its first real marketing leader, when the business was under $1M in ARR and investors were weighing a shutdown. I shut off paid media, rebuilt positioning around trust and credibility, and grew inbound leads 6x while landing 30+ enterprise clients including State Street and S&P.",
+      "I partnered with the CEO on the investment narrative across three funding rounds totaling about $178M, as the valuation grew from $200M to over $1.3B in ten months.",
     ],
     challenge:
-      "A company in transition needed a story investors, institutions and new hires could all believe in, and a marketing engine that did not yet exist.",
+      "A data company serving the world's largest financial institutions was under $1M in ARR, with investors weighing a shutdown and no real marketing function.",
     approach: [
-      { t: "Build the first real brand and go to market", d: "Positioning, messaging and segmentation that explained a highly technical product to institutional buyers." },
-      { t: "Scale the team and the system", d: "Grew marketing from 2 people to 16 in a year and put more than 100 standardized processes in place." },
-      { t: "Make credibility visible", d: "Used institutional partners and a multi year Formula E sponsorship to show scale and support international expansion." },
+      { t: "Stop the waste, rebuild the story", d: "Shut off paid media and rebuilt positioning around trust and credibility, the thing institutional buyers care about most." },
+      { t: "Build the engine", d: "Scaled the marketing team from 1 to 16 in 12 months and grew inbound leads 6x, landing 30+ enterprise clients including State Street and S&P." },
+      { t: "Make credibility visible", d: "Secured a Bloomberg Terminal integration that validated the category with institutional buyers, and negotiated a multi year Formula E title sponsorship to support international expansion." },
     ],
     outcomes: [
-      "Unicorn valuation of $1.35 billion",
-      "More than $200 million in capital raised",
-      "An executive team seat through multiple funding rounds",
+      "Valuation from $200M to over $1.3B in ten months",
+      "About $178M raised across three funding rounds",
+      "30+ enterprise clients landed, including State Street and S&P",
     ],
     gallery: [],
     videos: byId("lukka-unicorn").videos,
     related: [{ slug: "lukka-driven-by-data", label: "Driven by Data, the Formula E campaign" }],
-    filler: ["challenge"],
   },
   {
     slug: "sports-partnerships",
     title: "Sports Partnerships",
     category: "Sports Partnership",
     client: "New England Patriots, Miami Heat and Croatian National Football Team",
-    role: "Chief Marketing Officer, Chain and Kadena",
+    role: "Chief Marketing Officer, Chain Global and Kadena",
     period: "2022 to 2025",
     result: "Patriots, Miami Heat and Croatian Football",
     thumb: "/images/pats-tmb.webp",
     hero: "/images/newenglandpatriots-hero.png",
     services: ["Partnership negotiation", "Activation", "Content", "Community"],
     stats: [
-      { v: "3", l: "Major sports partnerships" },
-      { v: "2", l: "Companies, one playbook" },
-      { v: "World Cup", l: "Visibility and jersey placement" },
+      { v: "200K+", l: "New user activations from the Croatian partnership" },
+      { v: "200%+", l: "Community engagement growth, at 6x the industry benchmark" },
+      { v: "400%", l: "Growth in full funnel paid media" },
     ],
     overview: [
-      "At Chain I negotiated and activated partnerships with the New England Patriots and the Miami Heat. At Kadena I made the company an official partner of the Croatian Men's National Football Team, with jersey placement, World Cup visibility and mobile first fan campaigns.",
-      "Each partnership was built to go past a logo on a banner: branded content, stadium presence, community programs and fan moments that connected blockchain technology to franchises people already love.",
+      "At Chain Global I negotiated sponsorships with the New England Patriots, Miami Heat and New England Revolution. The relationships built through the Patriots partnership helped open and close the Tiffany and Co. deal.",
+      "At Kadena I negotiated and activated a multi year partnership with the Croatian National Football Federation, with jersey placement, World Cup visibility and mobile first fan campaigns. It drove 200K+ new user activations, grew community engagement 200%+ at rates 6x the industry benchmark, and scaled full funnel paid media 400% to drive developer and partner lead generation.",
     ],
     challenge:
       "Technology brands that few fans understand need to earn attention in places where attention is expensive and loyalty is already spoken for.",
@@ -133,9 +132,9 @@ export const featured: CaseStudy[] = [
       { t: "Give back locally", d: "With the Heat, programs supporting local schools and STEM brought students and families into the experience." },
     ],
     outcomes: [
-      "Official partner of the New England Patriots, Miami Heat and Croatian national team",
-      "Jersey placement and World Cup visibility",
-      "Community programs supporting local schools and STEM",
+      "Sponsorships with the Patriots, Miami Heat and New England Revolution that helped close the Tiffany deal",
+      "200K+ new user activations from the Croatian partnership",
+      "Community engagement up 200%+, at 6x the industry benchmark",
     ],
     gallery: [
       "/images/chain1.gif",
@@ -166,7 +165,7 @@ export const featured: CaseStudy[] = [
     services: ["Product", "Brand", "Retail and e-commerce", "Growth"],
     stats: [{ v: "$200K → $8M", l: "Profit in two years" }],
     overview: [
-      "Placeholder: the story of how a better golf tee became a real business. Zero Friction took profit from $200K to $8M in two years.",
+      "I founded a patented golf products company that created a new category and launched on the PGA Tour. Zero Friction took profit from $200K to $8M in two years.",
       "Placeholder: add the origin of the product, what made it different on the course and how it reached retail shelves and online buyers.",
     ],
     challenge:
@@ -217,67 +216,88 @@ export const featured: CaseStudy[] = [
   },
   {
     slug: "uscellular-psa",
-    title: "U.S. Cellular: Distracted Driving PSA",
+    title: "U.S. Cellular",
     category: "Efficiency",
-    client: "U.S. Cellular with MullenLowe",
+    client: "U.S. Cellular",
     role: "Senior Manager, Digital and Social Media",
-    period: "2013 to 2017",
+    period: "Dec 2013 to Nov 2017",
     result: "Over $2M saved in year one",
     thumb: "/images/uscc-tmb.webp",
     hero: "/images/uscellularpsa-hero.png",
-    services: ["Creative direction", "Video", "Public service", "Digital and social"],
+    services: ["Media mix", "In house creative agency", "Video", "Public service"],
     stats: [
-      { v: "7x", l: "More likely to crash while texting than driving impaired (NHTSA)" },
-      { v: "Cannes Lions", l: "Shortlisted" },
-      { v: "Donated", l: "To the Roadside Safety Alliance" },
+      { v: "$2M+", l: "Saved in the in house agency's first year" },
+      { v: "50M+", l: "Views from 200+ videos" },
+      { v: "9 pt", l: "Lift in brand consideration" },
+      { v: "Cannes", l: "Lions shortlisted PSA" },
     ],
     overview: [
-      "An NHTSA statistic showing drivers are seven times more likely to crash while texting than while driving under the influence became the creative spark for this distracted driving PSA. It was developed while I was at U.S. Cellular, with our partners at MullenLowe.",
-      "The campaign sparked national conversation, was shortlisted for a Cannes Lions award and was ultimately donated to the Roadside Safety Alliance for broader public impact.",
+      "I directed national digital, social and brand programs with a $20M+ annual budget and an 11 person team, growing annual revenue 14% through new partner acquisition programs.",
+      "I led the marketing mix analysis that moved budget from television to digital, then built an in house creative agency that saved over $2 million in its first year while producing 200+ videos, 50M+ views and a 9 point lift in brand consideration.",
+      "That team also produced a Webby Award honoree and a Cannes Lions shortlisted PSA. An NHTSA statistic showing drivers are seven times more likely to crash while texting than while driving under the influence became its creative spark. It was developed with our partners at MullenLowe, sparked national conversation, and was donated to the Roadside Safety Alliance for broader public impact.",
     ],
     challenge:
-      "Get people to take a danger they already know about seriously, in a format they would actually watch and share.",
+      "A national carrier was spending heavily on television and outside agencies while its customers were moving to digital and social.",
     approach: [
-      { t: "Start with one hard fact", d: "A single NHTSA statistic anchored the idea so the message could not be argued with." },
-      { t: "Make it watchable", d: "Creative developed with MullenLowe to land emotionally and travel on its own across digital and social." },
-      { t: "Give it away", d: "Donating the work to the Roadside Safety Alliance extended its reach well past one carrier's customers." },
+      { t: "Follow the data", d: "A marketing mix analysis showed where budget should move, and television dollars shifted to digital." },
+      { t: "Build the agency in house", d: "An internal creative team replaced outside spend, saving over $2M in its first year while producing 200+ videos." },
+      { t: "Make work worth sharing", d: "Content and activations with MLB, NBA, NCAA, Lucasfilm and Disney, plus a distracted driving PSA that earned a Cannes Lions shortlist." },
     ],
     outcomes: [
-      "Sparked national conversation",
-      "Shortlisted for a Cannes Lions award",
-      "Donated to the Roadside Safety Alliance",
+      "Over $2M saved in year one",
+      "200+ videos and 50M+ views, with a 9 point lift in brand consideration",
+      "A Webby Award honoree and a Cannes Lions shortlisted PSA",
     ],
     gallery: [],
     videos: byId("uscellular-psa").videos,
     related: [{ slug: "uscellular-activations", label: "U.S. Cellular brand activations" }],
-    filler: ["challenge", "approach", "the '$2M saved in year one' result on the homepage tile is not yet explained on this page"],
   },
 ];
 
 /* ---------- Everything else, generated from existing project data ---------- */
 const extraStats: Record<string, Stat[]> = {
   "chainweb-evm": [
-    { v: "70+", l: "Development partners in 90 days" },
-    { v: "50K+", l: "Transactions" },
-    { v: "7,500+", l: "Users onboarded" },
+    { v: "75+", l: "Partner companies coordinated" },
+    { v: "8,000+", l: "Testnet users in three months" },
     { v: "1,000+", l: "Smart contracts deployed" },
   ],
   hrblock: [
     { v: "19", l: "Tax seasons" },
-    { v: "45M+", l: "Software products distributed" },
-    { v: "$100Ms", l: "In revenue" },
+    { v: "$100M+", l: "In software sales" },
+    { v: "$3M–4M", l: "A year account, retained" },
+  ],
+  "croatian-football": [
+    { v: "200K+", l: "New user activations" },
+    { v: "200%+", l: "Community engagement growth" },
+    { v: "400%", l: "Growth in full funnel paid media" },
   ],
   "lukka-driven-by-data": [{ v: "Year 1", l: "Profitable in its first season" }],
 };
 
+/* Copy that replaces the generated overview where the old write-up conflicts with the resume */
+const overviewOverride: Record<string, string[]> = {
+  "chainweb-evm": [
+    "At Kadena, I led go to market for the Chainweb EVM launch, a major product milestone designed to expand the ecosystem and accelerate developer adoption. I coordinated 75+ partner companies, and within three months the launch reached 8,000+ testnet users and 1,000+ deployed smart contracts.",
+    "The launch combined product storytelling, partner momentum and a coordinated teaser strategy that built anticipation before revealing the full scope of the platform. It reintroduced the hidden logo motif from #NewKadena, using covered partner logos and staged reveals to signal credibility and scale before launch.",
+  ],
+  hrblock: [
+    "At Fusion92, I led the strategic partnership with H&R Block to reinvent how consumers experience tax preparation. We built a direct to consumer sales channel that delivered software to people's homes, introduced patented authentication technology, and elevated in store and online customer experiences.",
+    "I stepped in as client lead to retain H&R Block, a $3M to $4M a year account in a relationship spanning 19 tax seasons and over $100M in software sales, securing several more seasons of revenue.",
+  ],
+  "croatian-football": [
+    "At Kadena, I negotiated and activated a multi year partnership with the Croatian National Football Federation. It brought blockchain technology into global football through jersey placement, World Cup visibility and digital fan engagement.",
+    "The partnership drove 200K+ new user activations, grew community engagement 200%+ at rates 6x the industry benchmark, and scaled full funnel paid media 400% to drive developer and partner lead generation. The work included mobile first campaigns to drive app downloads, plus announcement and launch assets for a global audience.",
+  ],
+};
+
 const extraMeta: Record<string, { category: string; result: string; role: string; period: string; services: string[] }> = {
-  "chainweb-evm": { category: "Product Launch", result: "70+ development partners in the first 90 days", role: "Chief Marketing Officer, Kadena", period: "2023 to 2025", services: ["Product launch", "Partnerships", "Teaser campaign"] },
-  "croatian-football": { category: "Sports Partnership", result: "Official partner of Croatia's national team", role: "Chief Marketing Officer, Kadena", period: "2023 to 2025", services: ["Partnership", "Mobile campaign", "Content"] },
+  "chainweb-evm": { category: "Product Launch", result: "75+ partners and 1,000+ smart contracts in three months", role: "Chief Marketing Officer, Kadena", period: "2023 to 2025", services: ["Product launch", "Partnerships", "Teaser campaign"] },
+  "croatian-football": { category: "Sports Partnership", result: "200K+ new user activations from one partnership", role: "Chief Marketing Officer, Kadena", period: "2023 to 2025", services: ["Partnership", "Mobile campaign", "Content"] },
   "chain-wallet": { category: "Product Launch", result: "A self custody wallet built around clarity and trust", role: "Chief Marketing Officer, Chain", period: "2022 to 2023", services: ["Positioning", "UX direction", "Go to market"] },
   "miami-heat": { category: "Sports Partnership", result: "A partnership that put local schools first", role: "Chief Marketing Officer, Chain", period: "2022 to 2023", services: ["Partnership", "Community", "In game content"] },
   "new-england-patriots": { category: "Sports Partnership", result: "Blockchain meets one of sports' biggest franchises", role: "Chief Marketing Officer, Chain", period: "2022 to 2023", services: ["Partnership", "Stadium presence", "Content"] },
   "lukka-driven-by-data": { category: "Partnership", result: "Profitable in its first season", role: "Global Head of Marketing, Lukka", period: "2020 to 2022", services: ["Sponsorship", "Campaign", "Lead generation"] },
-  hrblock: { category: "Retail & E-Commerce", result: "19 tax seasons and 45M+ products distributed", role: "Group Account Director, Fusion92", period: "2019 to 2020", services: ["Strategy", "Retail", "Product innovation"] },
+  hrblock: { category: "Retail & E-Commerce", result: "19 tax seasons and $100M+ in software sales", role: "Group Account Director, Fusion92", period: "2019 to 2020", services: ["Strategy", "Retail", "Product innovation"] },
   "uscellular-activations": { category: "Brand Content", result: "Content that made a carrier feel local", role: "Senior Manager, Digital and Social Media", period: "2013 to 2017", services: ["Content", "Activations", "360 video"] },
 };
 
@@ -300,7 +320,7 @@ export const more: CaseStudy[] = projects
       hero: p.images[0],
       services: m?.services ?? [],
       stats: extraStats[p.id] ?? [],
-      overview: p.description.split(/(?<=\.)\s+(?=[A-Z])/).reduce<string[]>((acc, s, i) => {
+      overview: overviewOverride[p.id] ?? p.description.split(/(?<=\.)\s+(?=[A-Z])/).reduce<string[]>((acc, s, i) => {
         if (i % 3 === 0) acc.push(s);
         else acc[acc.length - 1] += " " + s;
         return acc;
