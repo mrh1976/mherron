@@ -1,42 +1,42 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { jobs } from "./jobs";
+import { jobs, earlier, strengths, education } from "./jobs";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, SiteFooter, SiteHeader, wrap } from "../chrome";
 
 export const metadata: Metadata = {
   title: "Executive Experience | Michael Herron",
-  description: "25+ years building marketing organizations for Fortune 500 brands, startups and everything in between.",
+  description: "Marketing executive who builds AI powered marketing organizations that grow revenue with a fraction of the headcount.",
   robots: { index: false, follow: false },
 };
 
 const stats = [
-  { v: "25+", l: "Years in marketing" },
-  { v: "$12M → $1.35B", l: "Unicorn valuation" },
-  { v: "$300M+", l: "Funds raised" },
-  { v: "150+", l: "Team members hired" },
-  { v: "30+", l: "Product launches" },
+  { v: "$200M → $1.3B+", l: "Lukka valuation in ten months" },
+  { v: "~$178M", l: "Raised across three funding rounds" },
+  { v: "6x", l: "Lukka inbound lead growth" },
+  { v: "80%", l: "Production cost cut with an AI marketing system" },
+  { v: "$2M+", l: "Saved in year one by an in house agency" },
 ];
 
 const bring = [
   {
     t: "Build the team",
-    d: "Hired and led marketing organizations that did not exist yet.",
-    p: ["Built a 10 person in house team at Kadena", "Scaled Lukka marketing from 2 to 16 in one year"],
+    d: "Marketing organizations that did not exist yet, built from zero.",
+    p: ["Built Kadena's marketing team from zero to 10 people", "Scaled Lukka marketing from 1 to 16 in 12 months"],
   },
   {
-    t: "Set the strategy",
-    d: "Brand, positioning and go to market that the whole company can run on.",
-    p: ["Led a complete rebrand at Kadena", "Launched three B2B products and a consumer wallet at Chain"],
+    t: "Run it on AI",
+    d: "Systems that do the work of a much larger team.",
+    p: ["Nine agent system replaced a four person freelance team and cut production cost about 80%", "AI support system took Kadena's community team from four people to one and a half"],
   },
   {
     t: "Prove the revenue",
     d: "Marketing measured against pipeline, revenue and cost.",
-    p: ["$12M to $1.35B valuation at Lukka", "$12.5M+ NFTiff launch that sold out in under 15 minutes"],
+    p: ["Lukka valuation from $200M to over $1.3B in ten months", "Tiffany and Co. NFTiff generated about $12.5M at launch"],
   },
 ];
 
-const logoFor = (id: string) => (["kadena", "chain", "lukka", "fusion92", "mcs", "uscc", "solo", "xfo"].includes(id) ? `/images/${id}.png` : null);
+const logoFor = (id: string) => (["kadena", "chain", "lukka", "fusion92", "mcs", "uscc"].includes(id) ? `/images/${id}.png` : null);
 
 export default function ExperiencePage() {
   return (
@@ -45,14 +45,14 @@ export default function ExperiencePage() {
 
       {/* Hero */}
       <section className="border-b border-white/10">
-        <div className={`${wrap} grid gap-10 pb-16 pt-14 lg:grid-cols-[1.4fr_1fr] lg:items-end lg:pb-24 lg:pt-20`}>
+        <div className={`${wrap} grid gap-10 pb-16 pt-14 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:pb-24 lg:pt-20`}>
           <div>
             <Eyebrow>Executive experience</Eyebrow>
-            <h1 className={`${display} text-[42px] font-bold leading-[1.05] tracking-[-0.03em] sm:text-[58px] lg:text-[72px]`}>
-              25 years building marketing teams that <span style={{ color: GOLD }}>grow companies.</span>
+            <h1 className={`${display} text-[40px] font-bold leading-[1.05] tracking-[-0.03em] sm:text-[54px] lg:text-[64px]`}>
+              I build AI powered marketing organizations that <span style={{ color: GOLD }}>grow revenue.</span>
             </h1>
-            <p className="mt-8 max-w-[620px] text-[19px] leading-[1.65] text-white/70">
-              Fortune 500 brands, venture backed startups, agencies and ventures of my own. If you are hiring a full time marketing leader, here is the complete record.
+            <p className="mt-8 max-w-[640px] text-[18px] leading-[1.65] text-white/70">
+              With a fraction of the headcount. Equally effective with a CEO and board or hands on in the build. If you are hiring a full time marketing leader, here is the complete record.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
@@ -82,11 +82,11 @@ export default function ExperiencePage() {
 
       {/* Stats */}
       <section className="border-b border-white/10 bg-[#080e1a]">
-        <dl className={`${wrap} grid grid-cols-2 gap-x-8 gap-y-10 py-14 lg:grid-cols-5`}>
+        <dl className={`${wrap} grid grid-cols-2 gap-x-8 gap-y-10 py-14 lg:grid-cols-[repeat(5,auto)] lg:justify-between lg:gap-x-0 lg:py-16`}>
           {stats.map((s) => (
             <div key={s.l} className="lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0">
-              <dt className={`${display} whitespace-nowrap text-[30px] font-bold leading-none tracking-[-0.02em] sm:text-[36px]`}>{s.v}</dt>
-              <dd className="mt-3 text-[12px] font-medium uppercase leading-[1.7] tracking-[0.14em] text-white/60">{s.l}</dd>
+              <dt className={`${display} whitespace-nowrap text-[28px] font-bold leading-none tracking-[-0.02em] sm:text-[32px]`}>{s.v}</dt>
+              <dd className="mt-4 max-w-[170px] text-[12px] font-medium uppercase leading-[1.7] tracking-[0.14em] text-white/60">{s.l}</dd>
             </div>
           ))}
         </dl>
@@ -98,10 +98,10 @@ export default function ExperiencePage() {
           <Eyebrow>What I bring to a full time seat</Eyebrow>
           <ul className="mt-10 grid gap-5 lg:grid-cols-3">
             {bring.map((b) => (
-              <li key={b.t} className="rounded-[10px] border border-white/10 bg-[#0f1a2e] p-8">
+              <li key={b.t} className="flex flex-col rounded-[10px] border border-white/10 bg-[#0f1a2e] p-8">
                 <h2 className={`${display} text-[24px] font-bold`}>{b.t}</h2>
                 <p className="mt-3 text-[16px] leading-[1.6] text-white/65">{b.d}</p>
-                <ul className="mt-6 space-y-3 border-t border-white/10 pt-6">
+                <ul className="mt-8 space-y-3 border-t border-white/10 pt-6">
                   {b.p.map((x) => (
                     <li key={x} className="flex gap-3 text-[15px] font-semibold leading-[1.5]">
                       <span className="mt-[9px] h-[6px] w-[6px] shrink-0 rounded-full" style={{ background: GOLD }} />
@@ -129,21 +129,21 @@ export default function ExperiencePage() {
                     <div className="mt-5 flex h-10 items-center">
                       {logo ? (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img src={logo} alt={j.company} className="max-h-10 w-auto max-w-[160px] object-contain brightness-0 invert opacity-90" />
+                        <img src={logo} alt={j.company} className="max-h-10 w-auto max-w-[160px] object-contain opacity-90 brightness-0 invert" />
                       ) : j.id === "herron-llc" ? (
                         // eslint-disable-next-line @next/next/no-img-element
                         <img src="/brand/mh-monogram-white.svg" alt={j.company} className="h-10 w-auto" />
                       ) : null}
                     </div>
                   </div>
-                  <div className="max-w-[780px]">
+                  <div className="max-w-[800px]">
                     <h3 className={`${display} text-[26px] font-bold leading-tight`}>
                       {j.role}, <span className="text-white/70">{j.company}</span>
                     </h3>
-                    <p className="mt-4 text-[17px] leading-[1.65] text-white/65">{j.description}</p>
-                    <ul className="mt-6 space-y-3">
+                    <p className="mt-3 text-[15px] italic leading-[1.6] text-white/55">{j.tagline}</p>
+                    <ul className="mt-6 space-y-4">
                       {j.achievements.map((a) => (
-                        <li key={a} className="flex gap-4 text-[16px] leading-[1.6] text-white/80">
+                        <li key={a} className="flex gap-4 text-[16px] leading-[1.65] text-white/80">
                           <span className="mt-[10px] h-[6px] w-[6px] shrink-0 rounded-full" style={{ background: GOLD }} />
                           {a}
                         </li>
@@ -153,7 +153,34 @@ export default function ExperiencePage() {
                 </li>
               );
             })}
+
+            {/* Earlier experience */}
+            <li className="grid gap-6 py-10 lg:grid-cols-[280px_1fr] lg:gap-16 lg:py-12">
+              <div>
+                <p className="text-[14px] font-semibold uppercase tracking-[0.15em]" style={{ color: GOLD }}>Earlier</p>
+                <div className="mt-5 flex h-10 items-center">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/images/solo-white.png" alt="Solo Cup" className="max-h-9 w-auto max-w-[140px] object-contain opacity-90" />
+                </div>
+              </div>
+              <div className="max-w-[800px]">
+                <h3 className={`${display} text-[26px] font-bold leading-tight`}>Earlier experience</h3>
+                <p className="mt-4 text-[16px] leading-[1.65] text-white/80">{earlier}</p>
+              </div>
+            </li>
           </ol>
+
+          {/* Strengths and education */}
+          <div className="mt-14 grid gap-10 lg:grid-cols-[280px_1fr] lg:gap-16">
+            <p className="text-[14px] font-semibold uppercase tracking-[0.15em]" style={{ color: GOLD }}>Core strengths</p>
+            <ul className="flex max-w-[800px] flex-wrap gap-2">
+              {strengths.map((s) => (
+                <li key={s} className="rounded-full border border-white/25 px-4 py-1.5 text-[14px]">{s}</li>
+              ))}
+            </ul>
+            <p className="text-[14px] font-semibold uppercase tracking-[0.15em]" style={{ color: GOLD }}>Education</p>
+            <p className="text-[16px] text-white/80">{education}</p>
+          </div>
         </div>
       </section>
 
