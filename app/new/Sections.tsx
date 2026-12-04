@@ -148,14 +148,16 @@ export default function Sections() {
           </p>
           <ol className="mt-14 grid border-t border-white/15 lg:grid-cols-3">
             {steps.map((s, i) => (
-              <li key={s.n} className={`py-8 lg:py-10 ${i > 0 ? "lg:border-l lg:border-white/15 lg:pl-10" : "lg:pr-10"} ${i === 1 ? "lg:pr-10" : ""}`}>
+              <li key={s.n} className={`flex flex-col py-8 lg:py-12 ${i > 0 ? "lg:border-l lg:border-white/15 lg:pl-10" : "lg:pr-10"} ${i === 1 ? "lg:pr-10" : ""}`}>
                 <p className="mb-4 text-[14px] font-semibold tracking-[0.15em]" style={{ color: GOLD }}>{s.n}</p>
                 <h3 className={`${display} text-[28px] font-bold leading-tight`}>{s.t}</h3>
                 <p className="mt-4 max-w-[380px] text-[16px] leading-[1.6] text-white/65">{s.d}</p>
-                <p className="mt-6 flex items-baseline gap-3">
-                  <span className={`${display} text-[32px] font-bold`} style={{ color: GOLD }}>{s.v}</span>
-                  <span className="text-[14px] text-white/75">{s.l}</span>
-                </p>
+                <div className="mt-auto pt-10">
+                  <div className="border-t border-white/10 pt-6">
+                    <p className={`${display} text-[48px] font-bold leading-none tracking-[-0.02em]`} style={{ color: GOLD }}>{s.v}</p>
+                    <p className="mt-3 max-w-[300px] text-[15px] leading-[1.5] text-white/75 lg:min-h-[45px]">{s.l}</p>
+                  </div>
+                </div>
               </li>
             ))}
           </ol>
