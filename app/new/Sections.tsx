@@ -172,15 +172,15 @@ export default function Sections() {
             {tools.map((t) => (
               <article
                 key={t.t}
-                className={`flex flex-col rounded-[10px] border p-8 ${t.featured ? "border-[#2a4a9a] bg-gradient-to-br from-[#12254f] to-[#0f1a2e]" : "border-white/10 bg-[#0f1a2e]"}`}
+                className={`relative flex flex-col rounded-[10px] border p-8 ${t.featured ? "border-[#2a4a9a] bg-gradient-to-br from-[#12254f] to-[#0f1a2e]" : "border-white/10 bg-[#0f1a2e]"}`}
               >
                 {t.featured && (
-                  <span className="mb-4 w-fit rounded-[3px] px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#0a1220]" style={{ background: GOLD }}>Most requested</span>
+                  <span className="absolute right-5 top-5 rounded-[3px] px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#0a1220]" style={{ background: GOLD }}>Most requested</span>
                 )}
                 <div className="mb-5">{t.icon}</div>
-                <h3 className={`${display} text-[24px] font-bold leading-tight`}>{t.t}</h3>
+                <h3 className={`${display} text-[24px] font-bold leading-tight lg:min-h-[60px]`}>{t.t}</h3>
                 <p className="mt-4 flex-1 text-[16px] leading-[1.65] text-white/65">{t.d}</p>
-                <p className="mt-6 flex items-baseline gap-3 border-t border-white/10 pt-6">
+                <p className="mt-6 flex items-center gap-3 border-t border-white/10 pt-6 lg:min-h-[100px]">
                   <span className={`${display} text-[24px] font-bold`} style={{ color: GOLD }}>{t.v}</span>
                   <span className="text-[15px] font-semibold">{t.l}</span>
                 </p>
