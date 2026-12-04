@@ -54,9 +54,9 @@ const Icons = {
 
 const logos = [
   { src: "/images/tiffany.png", alt: "Tiffany & Co.", w: 150 },
-  { src: "/images/Pats.png", alt: "New England Patriots", w: 96 },
-  { src: "/images/hrb-white.png", alt: "H&R Block", w: 84 },
-  { src: "/images/bloomberg.png", alt: "Bloomberg", w: 140 },
+  { src: "/images/Pats-white.png", alt: "New England Patriots", w: 100, white: true },
+  { src: "/images/hrb-white.png", alt: "H&R Block", w: 72, white: true },
+  { src: "/images/att-white.png", alt: "AT&T", w: 110, white: true },
   { src: "/images/uscc.png", alt: "US Cellular", w: 100 },
   { src: "/images/united.png", alt: "United Airlines", w: 140 },
 ];
@@ -131,7 +131,7 @@ export default function Sections() {
           <ul className="flex flex-1 flex-wrap items-center gap-x-10 gap-y-6 lg:justify-between">
             {logos.map((l) => (
               <li key={l.alt}>
-                <Image src={l.src} alt={l.alt} width={l.w} height={48} className="h-auto max-h-10 w-auto opacity-90 brightness-0 invert" style={{ maxWidth: l.w }} />
+                <Image src={l.src} alt={l.alt} width={l.w} height={48} className={`h-auto max-h-10 w-auto opacity-90 ${l.white ? "" : "brightness-0 invert"}`} style={{ maxWidth: l.w }} />
               </li>
             ))}
           </ul>
