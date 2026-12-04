@@ -124,6 +124,16 @@ export async function POST(request: Request) {
       `,
     });
 
+    // Resend returns { data, error } instead of throwing, so a rejected send
+    // (bad key, unverified sender or recipient) must be checked explicitly.
+    if (data.error) {
+      console.error('Resend rejected the message:', data.error);
+      return NextResponse.json(
+        { error: 'Failed to send email. Please try again.' },
+        { status: 500 }
+      );
+    }
+
     return NextResponse.json(
       { message: 'Email sent successfully', data },
       { status: 200 }

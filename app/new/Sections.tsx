@@ -76,19 +76,19 @@ const tools = [
 ];
 
 const ai = [
-  { v: "3x", vl: "Leads in 60 days", who: "Boutique financial services firm", t: "A 9 agent AI marketing team", d: "Nine AI agents now handle brand checks, content strategy, website updates, search reporting and video editing, all run by one coordinator. They replaced a four person freelance team at about 80% lower cost. In the first 60 days leads doubled, blog traffic grew 3.2x and visits from AI assistants more than doubled.", tags: ["AI agents", "Google Search Console", "Riverside", "SEO - AEO - GEO"] },
+  { v: "3x", vl: "Leads in 60 days", who: "Boutique financial services firm", t: "A 9 agent AI marketing team", d: "Nine AI agents now handle brand checks, content strategy, website updates, search reporting and video editing, all run by one coordinator. They replaced a four person freelance team at about 80% lower cost. Monthly leads have tripled, blog traffic grew 3.2x and visits from AI assistants more than doubled.", tags: ["AI agents", "Google Search Console", "Riverside", "SEO - AEO - GEO"] },
   { v: "$200K+", vl: "Saved per year", who: "Kadena", t: "Community and developer knowledge system", d: "Trained on company content, brand guidelines and technical docs, then deployed into Telegram and Discord. It handled what used to take a four person team, cut developer support from 10 hours a week to 2 or 3 hours a month, and the savings went back into growth programs.", tags: ["LLM knowledge base", "Discord", "Telegram"] },
   { v: "1", vl: "Person running the whole engine", who: "GetSorted Autos", t: "AI content engine for a small business", d: "An AI voiced animated spokesperson, a scripted content calendar, scheduled posting across four platforms and a Reddit monitoring dashboard. Real client deals become blog posts and videos every week.", tags: ["Resemble AI", "Character Animator", "Python", "Buffer"] },
   { v: "$0", vl: "Monthly software cost", who: "Vince Thomas Basketball", t: "Player CRM and automation", d: "A simple CRM that captures players from the website, tracks alumni status and level of play, and sends segmented email and SMS with automatic confirmations, all on free tools.", tags: ["CRM", "Email and SMS", "Website capture"] },
 ];
 
 const work = [
-  { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", img: "/images/nftiff-tmb.webp", href: "/work/tiffany-nftiff" },
-  { cat: "Turn around & growth", t: "Lukka", img: "/images/lukka-tmb.webp", href: "/work/lukka-unicorn" },
-  { cat: "Sports partnership", t: "New England Patriots", img: "/images/pats-tmb.webp", href: "/work/new-england-patriots" },
-  { cat: "B2C product & inventor", t: "Zero Friction Golf Tees" },
-  { cat: "Brand & identity", t: "#NewKadena", img: "/images/newkadena-tmb.webp", href: "/work/newkadena" },
-  { cat: "Efficiency", t: "US Cellular", img: "/images/uscc-tmb.webp", href: "/work/uscellular-psa" },
+  { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", result: "Sold out in under 15 minutes", img: "/images/nftiff-tmb.webp", href: "/work/tiffany-nftiff" },
+  { cat: "Turnaround & Growth", t: "Lukka", result: "From near shutdown to a $1.3B valuation", img: "/images/lukka-tmb.webp", href: "/work/lukka-unicorn" },
+  { cat: "Sports partnership", t: "Sports Partnerships", result: "Patriots, Miami Heat and Croatian Football", img: "/images/pats-tmb.webp", href: "/work/new-england-patriots" },
+  { cat: "Inventor & Brand Builder", t: "Zero Friction Golf Tees", result: "$200K to $8M in profit in two years" },
+  { cat: "Brand & identity", t: "#NewKadena", result: "A full rebrand of a global blockchain platform", img: "/images/newkadena-tmb.webp", href: "/work/newkadena" },
+  { cat: "Efficiency", t: "US Cellular", result: "Over $2M saved in year one", img: "/images/uscc-tmb.webp", href: "/work/uscellular-psa" },
 ];
 
 const ways = [
@@ -219,8 +219,8 @@ export default function Sections() {
         <div className={`${wrap} grid gap-12 lg:grid-cols-[320px_1fr]`}>
           <div>
             <Eyebrow>Selected work</Eyebrow>
-            <h2 className={`${display} text-[36px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[44px]`}>Building iconic brands. Driving measurable impact.</h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-white/65">A few examples of the campaigns, partnerships, launches, and brand moments I helped create.</p>
+            <h2 className={`${display} text-[36px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[44px]`}>The work behind the numbers.</h2>
+            <p className="mt-6 text-[17px] leading-[1.6] text-white/65">Turnarounds, launches, partnerships and products built from scratch.</p>
             <Link href="/#work" className="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
               View More Work <Arrow />
             </Link>
@@ -230,11 +230,18 @@ export default function Sections() {
               const inner = (
                 <>
                   <div className="relative aspect-[4/3] bg-[#0a1220]">
-                    {w.img && <Image src={w.img} alt={w.t} fill sizes="(min-width:1280px) 280px, (min-width:640px) 45vw, 100vw" className="object-cover" />}
+                    {w.img ? (
+                      <Image src={w.img} alt={w.t} fill sizes="(min-width:1280px) 280px, (min-width:640px) 45vw, 100vw" className="object-cover" />
+                    ) : (
+                      <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-[#16274d] to-[#0a1220]">
+                        <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/35">Image coming soon</span>
+                      </div>
+                    )}
                   </div>
                   <div className="p-5">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{w.cat}</p>
                     <h3 className={`${display} mt-2 text-[21px] font-bold leading-tight`}>{w.t}</h3>
+                    <p className="mt-2 text-[15px] leading-[1.45] text-white/70">{w.result}</p>
                   </div>
                 </>
               );
@@ -272,7 +279,7 @@ export default function Sections() {
       {/* Testimonials */}
       <section className="border-t border-white/10 py-20 lg:py-28">
         <div className={wrap}>
-          <Eyebrow>What clients say</Eyebrow>
+          <Eyebrow>In their words</Eyebrow>
           <H2 white="Trusted by founders" gold="and global brands." />
           <div className="mt-14 grid gap-5 lg:grid-cols-3">
             {quotes.map((q) => (
@@ -338,6 +345,16 @@ export default function Sections() {
             </ol>
           </div>
           <ContactForm />
+        </div>
+      </section>
+
+      {/* Executive opportunities */}
+      <section className="border-t border-white/10 bg-[#0d1830]">
+        <div className={`${wrap} flex flex-col items-start justify-center gap-3 py-5 sm:flex-row sm:items-center sm:gap-5`}>
+          <p className="text-[16px] text-white/85 sm:text-[17px]">Hiring a full time marketing leader?</p>
+          <Link href="/experience" className="inline-flex items-center gap-2 text-[16px] font-semibold sm:text-[17px]" style={{ color: GOLD }}>
+            See my executive experience <Arrow />
+          </Link>
         </div>
       </section>
 

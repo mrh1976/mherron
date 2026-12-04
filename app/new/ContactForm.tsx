@@ -7,7 +7,7 @@ const field =
 const label = "mb-2 block text-[14px] font-semibold text-white";
 
 export default function ContactForm() {
-  const [data, setData] = useState({ name: "", email: "", company: "", help: "", challenge: "", budget: "" });
+  const [data, setData] = useState({ name: "", email: "", company: "", website: "", help: "", challenge: "", budget: "" });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [msg, setMsg] = useState("");
 
@@ -26,16 +26,17 @@ export default function ContactForm() {
           name: data.name,
           email: data.email,
           company: data.company,
+          website: data.website,
           challenge: data.challenge,
           budget: data.budget,
-          message: `Looking for help with: ${data.help}\n\nMarketing Challenge: ${data.challenge}\n\nBudget: ${data.budget}\n\nCompany: ${data.company}`,
+          message: `Looking for help with: ${data.help}\n\nMarketing Challenge: ${data.challenge}\n\nBudget: ${data.budget}\n\nCompany: ${data.company}\n\nWebsite: ${data.website || "not provided"}`,
         }),
       });
       const json = await res.json();
       if (res.ok) {
         setStatus("success");
-        setMsg("Thanks for reaching out. I'll review your note and reply within 24 hours.");
-        setData({ name: "", email: "", company: "", help: "", challenge: "", budget: "" });
+        setMsg("Thanks for reaching out. I'll review your note and reply within one business day.");
+        setData({ name: "", email: "", company: "", website: "", help: "", challenge: "", budget: "" });
       } else {
         setStatus("error");
         setMsg(json.error || "Something went wrong. Please try again.");
@@ -63,6 +64,10 @@ export default function ContactForm() {
       <div className="mt-5">
         <label htmlFor="n-company" className={label}>Company *</label>
         <input id="n-company" name="company" required disabled={busy} value={data.company} onChange={onChange} placeholder="Your company name" className={field} />
+      </div>
+      <div className="mt-5">
+        <label htmlFor="n-website" className={label}>Website</label>
+        <input id="n-website" name="website" type="text" inputMode="url" autoComplete="url" disabled={busy} value={data.website} onChange={onChange} placeholder="yourcompany.com" className={field} />
       </div>
       <div className="mt-5">
         <label htmlFor="n-help" className={label}>What can I help with? *</label>
@@ -94,13 +99,13 @@ export default function ContactForm() {
         disabled={busy}
         className="mt-7 flex w-full items-center justify-center gap-3 rounded-[6px] bg-[#e8a838] px-6 py-4 text-[17px] font-semibold text-[#0a1220] transition-opacity hover:opacity-90 disabled:opacity-60"
       >
-        {busy ? "Sending..." : "Submit Request"}
+        {busy ? "Sending..." : "Start the Conversation"}
         {!busy && (
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         )}
       </button>
       <p role="status" className={`mt-4 text-center text-[14px] ${status === "error" ? "text-red-400" : "text-white/70"}`}>
-        {msg || "I'll reply within 24 hours."}
+        {msg || "I'll reply within one business day."}
       </p>
     </form>
   );
