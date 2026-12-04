@@ -84,12 +84,12 @@ const ai = [
 ];
 
 const work = [
-  { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", result: "Sold out in under 15 minutes", img: "/images/nftiff-tmb.webp", href: "/work/tiffany-nftiff" },
-  { cat: "Turnaround & Growth", t: "Lukka", result: "From near shutdown to a $1.3B valuation", img: "/images/lukka-tmb.webp", href: "/work/lukka-unicorn" },
-  { cat: "Sports partnership", t: "Sports Partnerships", result: "Patriots, Miami Heat and Croatian Football", img: "/images/pats-tmb.webp", href: "/work/new-england-patriots" },
-  { cat: "Inventor & Brand Builder", t: "Zero Friction Golf Tees", result: "$200K to $8M in profit in two years", img: "/images/zero-friction-tmb.webp" },
-  { cat: "Brand & identity", t: "#NewKadena", result: "A full rebrand of a global blockchain platform", img: "/images/newkadena-tmb.webp", href: "/work/newkadena" },
-  { cat: "Efficiency", t: "US Cellular", result: "Over $2M saved in year one", img: "/images/uscc-tmb.webp", href: "/work/uscellular-psa" },
+  { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", result: "Sold out in under 15 minutes", img: "/images/nftiff-tmb.webp", href: "/new/work/tiffany-nftiff" },
+  { cat: "Turnaround & Growth", t: "Lukka", result: "From near shutdown to a $1.3B valuation", img: "/images/lukka-tmb.webp", href: "/new/work/lukka-unicorn" },
+  { cat: "Sports partnership", t: "Sports Partnerships", result: "Patriots, Miami Heat and Croatian Football", img: "/images/pats-tmb.webp", href: "/new/work/sports-partnerships" },
+  { cat: "Inventor & Brand Builder", t: "Zero Friction Golf Tees", result: "$200K to $8M in profit in two years", img: "/images/zero-friction-tmb.webp", href: "/new/work/zero-friction-golf-tees" },
+  { cat: "Brand & identity", t: "#NewKadena", result: "A full rebrand of a global blockchain platform", img: "/images/newkadena-tmb.webp", href: "/new/work/newkadena" },
+  { cat: "Efficiency", t: "US Cellular", result: "Over $2M saved in year one", img: "/images/uscc-tmb.webp", href: "/new/work/uscellular-psa" },
 ];
 
 const ways = [
@@ -224,7 +224,7 @@ export default function Sections() {
             <Eyebrow>Selected work</Eyebrow>
             <h2 className={`${display} text-[36px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[44px]`}>The work behind the numbers.</h2>
             <p className="mt-6 text-[17px] leading-[1.6] text-white/65">Turnarounds, launches, partnerships and products built from scratch.</p>
-            <Link href="/#work" className="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
+            <Link href="/new/work" className="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
               View More Work <Arrow />
             </Link>
           </div>
@@ -313,7 +313,7 @@ export default function Sections() {
               <p>I’ve been doing the same thing in marketing for more than 20 years, with brands, teams, products and now AI systems. I’ve done it for Fortune 500 companies, four person startups and businesses I started myself. I even invented and patented products that helped create a new category and are still used around the world.</p>
               <p>I work with a small number of companies at a time, so every client gets me, not a junior team.</p>
             </div>
-            <Link href="/experience" className="mt-8 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
+            <Link href="/new/experience" className="mt-8 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
               View Full Experience <Arrow />
             </Link>
             <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-white/10 pt-8">
@@ -355,7 +355,7 @@ export default function Sections() {
       <section className="border-t border-white/10 bg-[#0d1830]">
         <div className={`${wrap} flex flex-col items-start justify-center gap-3 py-5 sm:flex-row sm:items-center sm:gap-5`}>
           <p className="text-[16px] text-white/85 sm:text-[17px]">Hiring a full time marketing leader?</p>
-          <Link href="/experience" className="inline-flex items-center gap-2 text-[16px] font-semibold sm:text-[17px]" style={{ color: GOLD }}>
+          <Link href="/new/experience" className="inline-flex items-center gap-2 text-[16px] font-semibold sm:text-[17px]" style={{ color: GOLD }}>
             See my executive experience <Arrow />
           </Link>
         </div>
@@ -374,7 +374,7 @@ export default function Sections() {
             <p className="mt-3 text-[14px] text-white/70">©2026 Michael Herron LLC <span className="mx-2 text-white/30">|</span> Chicago, IL</p>
           </div>
           <nav className="flex flex-wrap items-center gap-x-8 gap-y-4">
-            {[["Services", "#services"], ["Work", "#work"], ["Experience", "/experience"], ["About", "#about"]].map(([l, h]) => (
+            {[["Services", "#services"], ["Work", "#work"], ["Experience", "/new/experience"], ["About", "#about"]].map(([l, h]) => (
               <Link key={l} href={h} className="text-[16px] transition-colors hover:text-[#e8a838]">{l}</Link>
             ))}
             <Link href="#contact" className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]" style={{ borderColor: GOLD, color: GOLD }}>Let’s Talk</Link>

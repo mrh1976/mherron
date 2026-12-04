@@ -8,7 +8,7 @@ const GOLD = "#e8a838";
 const nav = [
   { label: "Services", href: "#services" },
   { label: "Work", href: "#work" },
-  { label: "Experience", href: "/experience" },
+  { label: "Experience", href: "/new/experience" },
   { label: "About", href: "#about" },
 ];
 
@@ -88,7 +88,7 @@ export default function NewHome() {
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
-              href="/experience"
+              href="/new/experience"
               className="inline-flex items-center gap-3 rounded-[6px] px-7 py-4 text-[17px] font-semibold text-[#0a1220] transition-opacity hover:opacity-90"
               style={{ background: GOLD }}
             >

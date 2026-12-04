@@ -1,0 +1,238 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { allCaseStudies, getCaseStudy, featured } from "../caseStudies";
+import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, SiteFooter, SiteHeader, wrap } from "../../chrome";
+
+export function generateStaticParams() {
+  return allCaseStudies.map((c) => ({ slug: c.slug }));
+}
+
+export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const c = getCaseStudy(params.slug);
+  if (!c) return {};
+  return {
+    title: `${c.title} | Michael Herron`,
+    description: c.overview[0]?.slice(0, 160),
+    robots: { index: false, follow: false },
+  };
+}
+
+function Meta({ label, value }: { label: string; value: string }) {
+  if (!value) return null;
+  return (
+    <div>
+      <dt className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/50">{label}</dt>
+      <dd className="mt-2 text-[16px] leading-[1.45] text-white/90">{value}</dd>
+    </div>
+  );
+}
+
+export default function CaseStudyPage({ params }: { params: { slug: string } }) {
+  const c = getCaseStudy(params.slug);
+  if (!c) notFound();
+
+  // Prev / next walks the six featured studies in order; anything else loops through everything.
+  const list = featured.some((f) => f.slug === c.slug) ? featured : allCaseStudies;
+  const i = list.findIndex((x) => x.slug === c.slug);
+  const prev = list[(i - 1 + list.length) % list.length];
+  const next = list[(i + 1) % list.length];
+
+  return (
+    <main className="text-white" style={{ background: NAVY }}>
+      <SiteHeader active="work" />
+
+      {/* Hero */}
+      <section className="border-b border-white/10">
+        <div className={`${wrap} pb-14 pt-10 lg:pb-20 lg:pt-14`}>
+          <nav aria-label="Breadcrumb" className="text-[14px] text-white/55">
+            <Link href="/new" className="hover:text-white">Home</Link>
+            <span className="mx-2 text-white/30">/</span>
+            <Link href="/new/work" className="hover:text-white">Work</Link>
+            <span className="mx-2 text-white/30">/</span>
+            <span className="text-white/85">{c.title}</span>
+          </nav>
+
+          <div className="mt-10 grid gap-10 lg:grid-cols-[1.25fr_1fr] lg:items-end">
+            <div>
+              <Eyebrow>{c.category}</Eyebrow>
+              <h1 className={`${display} text-[40px] font-bold leading-[1.05] tracking-[-0.03em] sm:text-[56px] lg:text-[68px]`}>{c.title}</h1>
+              {c.result && (
+                <p className={`${display} mt-6 text-[22px] font-semibold leading-[1.3] sm:text-[26px]`} style={{ color: GOLD }}>
+                  {c.result}
+                </p>
+              )}
+            </div>
+            <dl className="grid grid-cols-2 gap-x-8 gap-y-6 border-t border-white/15 pt-6 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+              <Meta label="Client" value={c.client} />
+              <Meta label="My role" value={c.role} />
+              <Meta label="Years" value={c.period} />
+              <Meta label="Services" value={c.services.join(", ")} />
+            </dl>
+          </div>
+
+          {c.hero && (
+            <div className="relative mt-12 aspect-[16/9] w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]">
+              <Image src={c.hero} alt={`${c.title} case study`} fill priority sizes="(min-width:1280px) 1184px, 100vw" className="object-cover" />
+            </div>
+          )}
+        </div>
+      </section>
+
+      {/* Results strip */}
+      {c.stats.length > 0 && (
+        <section className="border-b border-white/10 bg-[#080e1a]">
+          <dl
+            className={`${wrap} grid gap-y-10 py-14 sm:grid-cols-2 lg:py-16 ${
+              c.stats.length >= 4 ? "lg:grid-cols-4" : c.stats.length === 3 ? "lg:grid-cols-3" : c.stats.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-1"
+            }`}
+          >
+            {c.stats.map((s) => (
+              <div key={s.l} className="lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0">
+                <dt className={`${display} text-[40px] font-bold leading-none tracking-[-0.02em] sm:text-[48px]`} style={{ color: GOLD }}>{s.v}</dt>
+                <dd className="mt-4 max-w-[260px] text-[15px] leading-[1.5] text-white/70">{s.l}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
+      {/* Story */}
+      <section className="py-16 lg:py-24">
+        <div className={`${wrap} grid gap-12 lg:grid-cols-[320px_1fr] lg:gap-20`}>
+          <div>
+            <Eyebrow>The story</Eyebrow>
+            <p className="text-[15px] leading-[1.6] text-white/55">{c.client}</p>
+          </div>
+          <div className="max-w-[760px] space-y-16">
+            <div>
+              <h2 className={`${display} text-[28px] font-bold tracking-[-0.01em]`}>Overview</h2>
+              <div className="mt-5 space-y-5 text-[18px] leading-[1.7] text-white/75">
+                {c.overview.map((p, k) => (
+                  <p key={k}>{p}</p>
+                ))}
+              </div>
+            </div>
+
+            {c.challenge && (
+              <div>
+                <h2 className={`${display} text-[28px] font-bold tracking-[-0.01em]`}>The challenge</h2>
+                <p className="mt-5 text-[18px] leading-[1.7] text-white/75">{c.challenge}</p>
+              </div>
+            )}
+
+            {c.approach && (
+              <div>
+                <h2 className={`${display} text-[28px] font-bold tracking-[-0.01em]`}>What I did</h2>
+                <ol className="mt-6 divide-y divide-white/10 border-y border-white/10">
+                  {c.approach.map((a, k) => (
+                    <li key={a.t} className="grid gap-3 py-6 sm:grid-cols-[56px_1fr]">
+                      <span className="text-[14px] font-semibold tracking-[0.15em]" style={{ color: GOLD }}>{String(k + 1).padStart(2, "0")}</span>
+                      <div>
+                        <h3 className={`${display} text-[21px] font-bold leading-snug`}>{a.t}</h3>
+                        <p className="mt-2 text-[16px] leading-[1.65] text-white/65">{a.d}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+
+            {c.outcomes && (
+              <div>
+                <h2 className={`${display} text-[28px] font-bold tracking-[-0.01em]`}>The outcome</h2>
+                <ul className="mt-6 space-y-4">
+                  {c.outcomes.map((o) => (
+                    <li key={o} className="flex gap-4 text-[18px] leading-[1.55] text-white/80">
+                      <span className="mt-[11px] h-[7px] w-[7px] shrink-0 rounded-full" style={{ background: GOLD }} />
+                      {o}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* Related (e.g. sports partnerships split out) */}
+      {c.related && (
+        <section className="border-t border-white/10 py-14 lg:py-16">
+          <div className={wrap}>
+            <p className="mb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/55">Related work</p>
+            <ul className="grid gap-4 md:grid-cols-3">
+              {c.related.map((r) => (
+                <li key={r.slug}>
+                  <Link
+                    href={`/new/work/${r.slug}`}
+                    className="group flex items-center justify-between gap-4 rounded-[10px] border border-white/10 bg-[#0f1a2e] p-6 text-[17px] font-semibold transition-colors hover:border-[#e8a838]/60"
+                  >
+                    {r.label}
+                    <span style={{ color: GOLD }} className="transition-transform group-hover:translate-x-1"><Arrow /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* Gallery */}
+      {c.gallery.length > 0 && (
+        <section className="border-t border-white/10 py-16 lg:py-24">
+          <div className={wrap}>
+            <Eyebrow>Selected visuals</Eyebrow>
+            <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {c.gallery.map((src) => (
+                <li key={src} className="relative aspect-[4/3] overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]">
+                  <Image src={src} alt={`${c.title} visual`} fill sizes="(min-width:1024px) 380px, 50vw" className="object-cover" unoptimized={src.endsWith(".gif")} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* Video */}
+      {c.videos.length > 0 && (
+        <section className="border-t border-white/10 py-16 lg:py-24">
+          <div className={wrap}>
+            <Eyebrow>Watch</Eyebrow>
+            <ul className="mt-8 grid gap-5 md:grid-cols-2">
+              {c.videos.map((id) => (
+                <li key={id} className="relative aspect-video overflow-hidden rounded-[10px] border border-white/10 bg-black">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${id}`}
+                    title={`${c.title} video`}
+                    loading="lazy"
+                    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                    className="absolute inset-0 h-full w-full"
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* Prev / next */}
+      <section className="border-t border-white/10 bg-[#080e1a]">
+        <div className={`${wrap} grid divide-white/10 md:grid-cols-2 md:divide-x`}>
+          <Link href={`/new/work/${prev.slug}`} className="group py-10 md:pr-10">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/50">Previous</p>
+            <p className={`${display} mt-3 text-[24px] font-bold leading-snug transition-colors group-hover:text-[#e8a838]`}>{prev.title}</p>
+          </Link>
+          <Link href={`/new/work/${next.slug}`} className="group border-t border-white/10 py-10 md:border-t-0 md:pl-10 md:text-right">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/50">Next</p>
+            <p className={`${display} mt-3 text-[24px] font-bold leading-snug transition-colors group-hover:text-[#e8a838]`}>{next.title}</p>
+          </Link>
+        </div>
+      </section>
+
+      <CtaBand title="Want results like these?" text="Tell me what you are trying to move and I will tell you where I would start. I reply within one business day." />
+      <SiteFooter />
+    </main>
+  );
+}
