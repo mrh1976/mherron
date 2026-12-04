@@ -201,11 +201,11 @@ export default function Sections() {
                   <p className={`${display} text-[44px] font-bold leading-none`} style={{ color: GOLD }}>{a.v}</p>
                   <p className="mt-3 text-[13px] uppercase leading-[1.5] tracking-[0.16em] text-white/70">{a.vl}</p>
                 </div>
-                <div>
+                <div className="flex flex-col">
                   <p className="text-[12px] font-semibold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{a.who}</p>
                   <h3 className={`${display} mt-3 text-[26px] font-bold leading-[1.2]`}>{a.t}</h3>
                   <p className="mt-4 text-[16px] leading-[1.65] text-white/65">{a.d}</p>
-                  <ul className="mt-6 flex flex-wrap gap-2">
+                  <ul className="mt-auto flex flex-wrap gap-2 pt-6">
                     {a.tags.map((g) => (
                       <li key={g} className="rounded-full border border-white/25 px-4 py-1.5 text-[13px]">{g}</li>
                     ))}
