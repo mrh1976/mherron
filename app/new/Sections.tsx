@@ -168,7 +168,7 @@ export default function Sections() {
       <section id="services" className="scroll-mt-8 py-20 lg:py-28">
         <div className={wrap}>
           <SectionHead eyebrow="Services" white="Tools to Deploy." aside="Every engagement starts with your goals. These are some of the tools I use to reach them, and I build them myself." />
-          <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-14 grid gap-5 md:grid-cols-2 lg:auto-rows-fr lg:grid-cols-3">
             {tools.map((t) => (
               <article
                 key={t.t}
@@ -194,7 +194,7 @@ export default function Sections() {
       <section className="border-t border-white/10 py-20 lg:py-28">
         <div className={wrap}>
           <SectionHead eyebrow="AI in practice" white="Real AI work." gold="Real results." aside="Not a slide about AI. These are systems I designed and built, running inside real businesses of every size." />
-          <div className="mt-14 grid gap-5 lg:grid-cols-2">
+          <div className="mt-14 grid gap-5 lg:auto-rows-fr lg:grid-cols-2">
             {ai.map((a) => (
               <article key={a.t} className={`${card} grid gap-6 p-8 sm:grid-cols-[170px_1fr] sm:p-10`}>
                 <div>
