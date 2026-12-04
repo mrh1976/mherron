@@ -1,0 +1,117 @@
+import Image from "next/image";
+import Link from "next/link";
+
+const NAVY = "#0a1220";
+const GOLD = "#e8a838";
+
+const nav = [
+  { label: "Services", href: "/#services" },
+  { label: "Work", href: "/#work" },
+  { label: "Experience", href: "/experience" },
+  { label: "About", href: "/#about" },
+];
+
+const stats = [
+  { value: "$12M → $1.35B", label: "Unicorn valuation" },
+  { value: "$300M+", label: "Funds raised" },
+  { value: "6x", label: "First marketing hire" },
+  { value: "150+", label: "Team members hired" },
+  { value: "30+", label: "Product launches" },
+];
+
+function Arrow() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  );
+}
+
+export default function NewHome() {
+  return (
+    <main className="text-white" style={{ background: NAVY }}>
+      {/* Nav */}
+      <header className="absolute inset-x-0 top-0 z-30">
+        <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-6 lg:px-12 lg:py-8">
+          <Link href="/new" className="flex items-center gap-4" aria-label="Michael Herron home">
+            <span className="font-[family-name:var(--font-display)] text-[32px] font-bold leading-none">MH</span>
+            <span className="h-8 w-px bg-white/25" />
+            <span className="hidden text-[14px] font-medium uppercase tracking-[0.22em] sm:inline">Michael Herron</span>
+          </Link>
+          <nav className="flex items-center gap-10">
+            <ul className="hidden items-center gap-10 lg:flex">
+              {nav.map((n) => (
+                <li key={n.label}>
+                  <Link href={n.href} className="text-[17px] transition-colors hover:text-[#e8a838]">{n.label}</Link>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="/#contact"
+              className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
+              style={{ borderColor: GOLD, color: GOLD }}
+            >
+              Let’s Talk
+            </Link>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section className="relative overflow-hidden">
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[62%]">
+          <Image
+            src="/images/hero-new-placeholder.png"
+            alt="Michael Herron"
+            fill
+            priority
+            sizes="(min-width: 1024px) 62vw, 100vw"
+            className="object-cover object-[60%_20%] opacity-60 lg:opacity-100"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0a1220] via-[#0a1220]/70 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1220] to-transparent" />
+        </div>
+
+        <div className="relative z-10 mx-auto max-w-[1280px] px-6 pb-16 pt-36 lg:px-12 lg:pb-20 lg:pt-44">
+          <p className="mb-6 text-[13px] font-semibold uppercase tracking-[0.2em] sm:text-[15px]" style={{ color: GOLD }}>
+            Marketing Leadership <span className="mx-2">•</span> Strategic Advisory <span className="mx-2">•</span> AI Integration
+          </p>
+          <h1 className="max-w-[900px] font-[family-name:var(--font-display)] text-[44px] font-bold leading-[1.05] tracking-[-0.03em] sm:text-[64px] lg:text-[84px]">
+            Turn Complex <br className="hidden sm:block" />Marketing Ideas Into <br className="hidden sm:block" /><span style={{ color: GOLD }}>Measurable Results.</span>
+          </h1>
+          <p className="mt-8 max-w-[640px] text-[18px] leading-[1.6] text-white/75 sm:text-[22px]">
+            Based in Chicago, I’m a marketing executive with 20+ years of experience and a decade as a CMO helping technology and fintech companies grow.
+          </p>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Link
+              href="/experience"
+              className="inline-flex items-center gap-3 rounded-[6px] px-7 py-4 text-[17px] font-semibold text-[#0a1220] transition-opacity hover:opacity-90"
+              style={{ background: GOLD }}
+            >
+              Explore My Experience <Arrow />
+            </Link>
+            <Link
+              href="/#services"
+              className="inline-flex items-center gap-3 rounded-[6px] border px-7 py-4 text-[17px] font-semibold transition-colors hover:bg-white/5"
+              style={{ borderColor: GOLD }}
+            >
+              Consulting &amp; Advisory <Arrow />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Stats */}
+      <section className="border-t border-white/10">
+        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-6 gap-y-10 px-6 py-12 lg:grid-cols-5 lg:px-12 lg:py-14">
+          {stats.map((s) => (
+            <div key={s.label}>
+              <dd className="font-[family-name:var(--font-display)] text-[34px] font-bold leading-none tracking-[-0.02em] lg:text-[44px]">{s.value}</dd>
+              <dt className="mt-3 text-[13px] font-medium uppercase tracking-[0.18em] text-white/60">{s.label}</dt>
+            </div>
+          ))}
+        </dl>
+      </section>
+    </main>
+  );
+}
