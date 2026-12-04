@@ -1,14 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
+import Sections from "./Sections";
 
 const NAVY = "#0a1220";
 const GOLD = "#e8a838";
 
 const nav = [
-  { label: "Services", href: "/#services" },
-  { label: "Work", href: "/#work" },
+  { label: "Services", href: "#services" },
+  { label: "Work", href: "#work" },
   { label: "Experience", href: "/experience" },
-  { label: "About", href: "/#about" },
+  { label: "About", href: "#about" },
 ];
 
 const stats = [
@@ -47,7 +48,7 @@ export default function NewHome() {
               ))}
             </ul>
             <Link
-              href="/#contact"
+              href="#contact"
               className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
               style={{ borderColor: GOLD, color: GOLD }}
             >
@@ -91,7 +92,7 @@ export default function NewHome() {
               Explore My Experience <Arrow />
             </Link>
             <Link
-              href="/#services"
+              href="#services"
               className="inline-flex items-center gap-3 rounded-[6px] border px-7 py-4 text-[17px] font-semibold transition-colors hover:bg-white/5"
               style={{ borderColor: GOLD }}
             >
@@ -103,15 +104,17 @@ export default function NewHome() {
 
       {/* Stats */}
       <section className="border-t border-white/10">
-        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-6 gap-y-10 px-6 py-12 lg:grid-cols-5 lg:px-12 lg:py-14">
+        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-6 gap-y-10 px-6 py-12 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1fr] lg:px-12 lg:py-14">
           {stats.map((s) => (
             <div key={s.label}>
-              <dd className="font-[family-name:var(--font-display)] text-[34px] font-bold leading-none tracking-[-0.02em] lg:text-[44px]">{s.value}</dd>
+              <dd className="font-[family-name:var(--font-display)] whitespace-nowrap text-[30px] font-bold leading-none tracking-[-0.02em] sm:text-[34px] lg:text-[42px]">{s.value}</dd>
               <dt className="mt-3 text-[13px] font-medium uppercase tracking-[0.18em] text-white/60">{s.label}</dt>
             </div>
           ))}
         </dl>
       </section>
+
+      <Sections />
     </main>
   );
 }
