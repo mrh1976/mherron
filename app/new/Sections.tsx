@@ -293,8 +293,7 @@ export default function Sections() {
       <section id="about" className="scroll-mt-8 border-t border-white/10 py-20 lg:py-28">
         <div className={`${wrap} grid items-start gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20`}>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[10px] border border-white/10 bg-[#13234a]">
-            {/* TODO: replace with the casual or working photo from Figma */}
-            <Image src="/images/hero-new-placeholder.png" alt="Michael Herron" fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover object-[65%_30%]" />
+            <Image src="/images/mike-herron-office.webp" alt="Michael Herron" fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover object-[50%_15%]" />
           </div>
           <div>
             <Eyebrow>About me</Eyebrow>

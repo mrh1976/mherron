@@ -60,16 +60,17 @@ export default function NewHome() {
 
       {/* Hero */}
       <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[62%]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[56%]">
           <Image
-            src="/images/hero-new-placeholder.png"
+            src="/images/mike-herron-office.webp"
             alt="Michael Herron"
             fill
             priority
-            sizes="(min-width: 1024px) 62vw, 100vw"
-            className="object-cover object-[60%_20%] opacity-60 lg:opacity-100"
+            sizes="(min-width: 1024px) 56vw, 100vw"
+            className="object-cover object-[50%_10%] opacity-60 lg:opacity-100"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0a1220] via-[#0a1220]/70 to-transparent" />
+          <div className="absolute inset-0 bg-[#0a1220]/30" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0a1220] via-[#0a1220]/55 via-25% to-transparent" />
           <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1220] to-transparent" />
         </div>
 
