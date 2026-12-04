@@ -127,7 +127,10 @@ export default function ExperiencePage() {
                   <div>
                     <p className="text-[14px] font-semibold uppercase tracking-[0.15em]" style={{ color: GOLD }}>{j.period}</p>
                     <div className="mt-5 flex h-10 items-center">
-                      {logo ? (
+                      {j.id === "xfo" ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src="/images/xfo-white.png" alt={j.company} className="max-h-10 w-auto max-w-[160px] object-contain opacity-95" />
+                      ) : logo ? (
                         // eslint-disable-next-line @next/next/no-img-element
                         <img src={logo} alt={j.company} className="max-h-10 w-auto max-w-[160px] object-contain opacity-90 brightness-0 invert" />
                       ) : j.id === "herron-llc" ? (

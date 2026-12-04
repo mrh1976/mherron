@@ -93,6 +93,20 @@ export const jobs: Job[] = [
       "Produced a Webby Award honoree and a Cannes Lions shortlisted PSA, and ran sports and entertainment activations with MLB, NBA, NCAA, Lucasfilm and Disney.",
     ],
   },
+  {
+    id: "xfo",
+    company: "XFO Mixed Martial Arts",
+    role: "Partner",
+    period: "Jan 2011 to May 2017",
+    tagline: "One of the longest running regional MMA promotions in the United States | Midwest",
+    achievements: [
+      "Helped build the XFO into the Midwest's leading MMA organization, sending more than 100 fighters to the UFC.",
+      "Oversaw attendee experience marketing and audience growth that increased regional visibility and boosted average event attendance by an estimated 30 percent.",
+      "Grew sponsorship and partnership revenue through local and regional brand deals, securing six figure annual commitments.",
+      "Expanded ticket sales year over year through targeted promotion, fighter storytelling, and market specific activations.",
+      "Managed event promotion, sponsorships, and operational planning across more than a decade of live events, culminating in the UFC purchasing the full fight library for exclusive distribution on UFC Fight Pass.",
+    ],
+  },
 ];
 
 export const earlier =
