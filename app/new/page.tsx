@@ -107,11 +107,11 @@ export default function NewHome() {
 
       {/* Stats */}
       <section className="border-t border-white/10">
-        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-6 gap-y-10 px-6 py-12 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1fr] lg:px-12 lg:py-14">
+        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-8 gap-y-12 px-6 py-16 lg:grid-cols-[repeat(5,auto)] lg:justify-between lg:gap-x-0 lg:px-12 lg:py-20">
           {stats.map((s) => (
-            <div key={s.label}>
-              <dd className="font-[family-name:var(--font-display)] whitespace-nowrap text-[30px] font-bold leading-none tracking-[-0.02em] sm:text-[34px] lg:text-[42px]">{s.value}</dd>
-              <dt className="mt-3 text-[13px] font-medium uppercase tracking-[0.18em] text-white/60">{s.label}</dt>
+            <div key={s.label} className="lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0">
+              <dd className="font-[family-name:var(--font-display)] whitespace-nowrap text-[30px] font-bold leading-none tracking-[-0.02em] sm:text-[34px] lg:text-[40px]">{s.value}</dd>
+              <dt className="mt-4 text-[12px] font-medium uppercase leading-[1.7] tracking-[0.14em] text-white/60 lg:whitespace-nowrap">{s.label}</dt>
             </div>
           ))}
         </dl>

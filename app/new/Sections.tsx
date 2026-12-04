@@ -54,9 +54,10 @@ const Icons = {
 
 const logos = [
   { src: "/images/tiffany.png", alt: "Tiffany & Co.", w: 150 },
-  { src: "/images/google.png", alt: "Google", w: 110 },
-  { src: "/images/Pats.png", alt: "New England Patriots", w: 110 },
-  { src: "/images/disney.png", alt: "Disney", w: 110 },
+  { src: "/images/Pats.png", alt: "New England Patriots", w: 96 },
+  { src: "/images/hrb-white.png", alt: "H&R Block", w: 84 },
+  { src: "/images/bloomberg.png", alt: "Bloomberg", w: 140 },
+  { src: "/images/uscc.png", alt: "US Cellular", w: 100 },
   { src: "/images/united.png", alt: "United Airlines", w: 140 },
 ];
 
@@ -123,7 +124,7 @@ export default function Sections() {
     <>
       {/* Trusted by */}
       <section className="border-y border-white/10 bg-[#080e1a]">
-        <div className={`${wrap} flex flex-col items-start gap-6 py-8 lg:flex-row lg:items-center lg:gap-10`}>
+        <div className={`${wrap} flex flex-col items-start gap-6 py-12 lg:flex-row lg:items-center lg:gap-12`}>
           <p className="shrink-0 border-white/20 text-[12px] font-medium uppercase leading-[1.8] tracking-[0.2em] text-white/70 lg:border-r lg:pr-10">
             Trusted by<br />leading brands
           </p>
