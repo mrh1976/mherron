@@ -363,7 +363,8 @@ export default function Sections() {
         <div className={`${wrap} flex flex-col gap-8 py-10 lg:flex-row lg:items-center lg:justify-between`}>
           <div>
             <p className="flex items-center gap-4">
-              <span className={`${display} text-[28px] font-bold leading-none`}>MH</span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-8 w-auto" />
               <span className="h-7 w-px bg-white/25" />
               <span className="text-[14px] font-medium uppercase tracking-[0.22em]">Michael Herron</span>
             </p>

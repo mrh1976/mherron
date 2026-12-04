@@ -35,7 +35,8 @@ export default function NewHome() {
       <header className="absolute inset-x-0 top-0 z-30 bg-[#0a1220]">
         <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-6 lg:px-12 lg:py-8">
           <Link href="/new" className="flex items-center gap-4" aria-label="Michael Herron home">
-            <span className="font-[family-name:var(--font-display)] text-[32px] font-bold leading-none">MH</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-9 w-auto" />
             <span className="h-8 w-px bg-white/25" />
             <span className="hidden text-[14px] font-medium uppercase tracking-[0.22em] sm:inline">Michael Herron</span>
           </Link>
