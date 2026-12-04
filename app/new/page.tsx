@@ -32,7 +32,7 @@ export default function NewHome() {
   return (
     <main className="text-white" style={{ background: NAVY }}>
       {/* Nav */}
-      <header className="absolute inset-x-0 top-0 z-30">
+      <header className="absolute inset-x-0 top-0 z-30 bg-[#0a1220]">
         <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-6 lg:px-12 lg:py-8">
           <Link href="/new" className="flex items-center gap-4" aria-label="Michael Herron home">
             <span className="font-[family-name:var(--font-display)] text-[32px] font-bold leading-none">MH</span>
@@ -60,7 +60,7 @@ export default function NewHome() {
 
       {/* Hero */}
       <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[56%]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 top-20 w-full lg:top-28 lg:w-[56%]">
           <Image
             src="/images/mike-herron-office.webp"
             alt="Michael Herron"
@@ -71,6 +71,7 @@ export default function NewHome() {
           />
           <div className="absolute inset-0 bg-[#0a1220]/30" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0a1220] via-[#0a1220]/55 via-25% to-transparent" />
+          <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#0a1220] to-transparent" />
           <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1220] to-transparent" />
         </div>
 
