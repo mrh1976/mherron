@@ -364,7 +364,7 @@ export default function Sections() {
           <div>
             <p className="flex items-center gap-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-8 w-auto" />
+              <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-10 w-auto" />
               <span className="h-7 w-px bg-white/25" />
               <span className="text-[14px] font-medium uppercase tracking-[0.22em]">Michael Herron</span>
             </p>
