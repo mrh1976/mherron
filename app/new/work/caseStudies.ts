@@ -117,10 +117,10 @@ const sportsChapters: Chapter[] = [
     ],
     story: [
       "Croatia reached the World Cup final in 2018 and the semifinals in 2022, and its supporters are among the most passionate in football. Kadena wanted that audience, and the federation wanted new ways to serve its fans.",
-      "As CMO I negotiated and activated the multi year partnership with the Croatian Football Federation. It ran through the 2026 World Cup and Euro 2028 cycle and was built around fan experience, including the move of the federation's fan token onto Kadena.",
+      "As CMO I negotiated and activated the multi year partnership with the Croatian Football Federation. It ran through the 2026 World Cup and Euro 2028 cycle and was built around fan experience and team visibility, including the move of the federation's fan token onto Kadena.",
     ],
     did: [
-      "Negotiated the partnership and its activation rights, including World Cup visibility",
+      "Negotiated the partnership and its activation rights, including Kadena placement on the national team jerseys and World Cup visibility",
       "Built mobile first fan campaigns and launch assets that drove app downloads and new user activations",
       "Scaled full funnel paid media 400% to turn the audience into developer and partner leads",
       "Grew community engagement 200%+, at rates 6x the industry benchmark",
