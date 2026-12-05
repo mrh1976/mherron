@@ -333,7 +333,7 @@ export default function Sections() {
         <div className={`${wrap} grid items-start gap-14 lg:grid-cols-[1.1fr_1fr]`}>
           <div>
             <Eyebrow>Let’s talk</Eyebrow>
-            <H2 white="Tell me where you want" gold="your business to go." />
+            <H2 white="Where do you want" gold="your business to go?" />
             <p className="mt-6 max-w-[520px] text-[18px] leading-[1.6] text-white/70">Share your goals and where your marketing stands today. If it looks like a fit, we&apos;ll set up a call.</p>
             <ol className="mt-10 space-y-6">
               {process.map((p, i) => (
