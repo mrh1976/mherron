@@ -2,6 +2,20 @@ import { projects } from "@/content/projectsData";
 
 export type Stat = { v: string; l: string };
 export type Step = { t: string; d: string };
+export type Chapter = {
+  id: string;
+  name: string;
+  org: string; // who I did it at
+  period: string;
+  kicker: string; // one line summary
+  stats: Stat[];
+  story: string[];
+  did: string[];
+  result: string;
+  links?: { label: string; url: string }[];
+  images: string[];
+  videos: string[];
+};
 export type PressItem = { outlet: string; headline: string; url: string; date: string; tier?: "top" };
 
 export type CaseStudy = {
@@ -24,11 +38,102 @@ export type CaseStudy = {
   videos: string[];
   related?: { slug: string; label: string }[];
   press?: PressItem[];
+  chapters?: Chapter[];
   /** Sections that currently hold placeholder copy and need real content */
   filler?: string[];
 };
 
 const byId = (id: string) => projects.find((p) => p.id === id)!;
+
+const sportsChapters: Chapter[] = [
+  {
+    id: "patriots",
+    name: "New England Patriots and Revolution",
+    org: "Chain Global",
+    period: "2022",
+    kicker: "A multi year partnership with Kraft Sports + Entertainment, and the relationship that helped close Tiffany.",
+    stats: [
+      { v: "Multi year", l: "Official Web3 and blockchain partner" },
+      { v: "4", l: "Properties: Patriots, Revolution, Gillette Stadium, Patriot Place" },
+      { v: "Tiffany", l: "Deal opened and closed through this relationship" },
+    ],
+    story: [
+      "Chain was a blockchain company most fans had never heard of. The Kraft Group owns one of the most recognizable franchises in professional sports, along with the New England Revolution, Gillette Stadium and the Patriot Place retail and entertainment district.",
+      "I negotiated the partnership with Kraft Sports + Entertainment and built the activation plan: premium brand storytelling, stadium presence and fan facing campaign moments that connected blockchain technology to the game day experience.",
+    ],
+    did: [
+      "Negotiated a multi year deal that covered the Patriots, the Revolution, Gillette Stadium and Patriot Place under one agreement",
+      "Produced branded content and announcement assets for digital and live environments",
+      "Built stadium presence and fan campaigns that gave supporters something to do, not just something to see",
+      "Used the relationship to help open and close the Tiffany & Co. deal",
+    ],
+    result: "A multi year partnership with one of the most recognizable franchises in sports, and the relationship behind the Tiffany deal.",
+    links: [
+      { label: "Chain announces multi year partnership with Kraft Sports + Entertainment", url: "https://finance.yahoo.com/news/chain-announces-multi-partnership-kraft-170100496.html" },
+      { label: "Chain becomes official Web3 sponsor of the Patriots", url: "https://www.cryptotimes.io/chain-becomes-official-web3-sponsor-of-nfls-new-england-patriots/" },
+      { label: "Revolution names Chain official blockchain and Web3 sponsor", url: "https://blockchain.news/news/new-england-revolution-teams-up-with-chain-as-official-blockchain-and-web3-sponsor" },
+    ],
+    images: ["/images/newenglandpatriots-hero.png", "/images/chain1.gif", "/images/chain2.webp", "/images/chain3.webp"],
+    videos: byId("new-england-patriots").videos,
+  },
+  {
+    id: "heat",
+    name: "Miami Heat",
+    org: "Chain Global",
+    period: "2022",
+    kicker: "An exclusive Web3 partnership built around the community, not just the arena.",
+    stats: [
+      { v: "Exclusive", l: "Web3 and blockchain infrastructure partner" },
+      { v: "Oct 2022", l: "Partnership announced, a week after the Patriots" },
+      { v: "STEM", l: "Local school programs at the center of the activation" },
+    ],
+    story: [
+      "Chain became the Heat's exclusive Web3 and blockchain infrastructure partner, with its logo on the players' shooting shirts. The harder question was what the partnership would mean to people who never read a crypto headline.",
+      "I built the program around the community. The Heat work blended sports marketing, local business engagement and charitable initiatives, with a focus on supporting local schools and STEM programs.",
+    ],
+    did: [
+      "Launched with announcement content and in game content across the Heat's channels",
+      "Ran in stadium jumbotron signage for ticket giveaways",
+      "Brought students and families directly into the experience through school and STEM programs",
+      "Connected the partnership to local business engagement and charitable initiatives",
+    ],
+    result: "A partnership that moved past visibility into real engagement at both the fan and community level.",
+    links: [
+      { label: "CoinDesk: Chain inks Web3 sponsorship deal with Miami Heat", url: "https://www.coindesk.com/web3/2022/10/31/blockchain-startup-chain-inks-web3-sponsorship-deal-with-miami-heat" },
+    ],
+    images: ["/images/miamiheat-hero.png", "/images/chainheat1.gif", "/images/chainheat2.webp", "/images/chainheat3.webp"],
+    videos: byId("miami-heat").videos,
+  },
+  {
+    id: "croatia",
+    name: "Croatian National Football Team",
+    org: "Kadena",
+    period: "2025",
+    kicker: "A multi year partnership that put a blockchain in front of a World Cup audience and moved the numbers that matter.",
+    stats: [
+      { v: "200K+", l: "New user activations" },
+      { v: "200%+", l: "Community engagement growth, at 6x the industry benchmark" },
+      { v: "400%", l: "Growth in full funnel paid media" },
+    ],
+    story: [
+      "Croatia reached the World Cup final in 2018 and the semifinals in 2022, and its supporters are among the most passionate in football. Kadena wanted that audience, and the federation wanted new ways to serve its fans.",
+      "As CMO I negotiated and activated the multi year partnership with the Croatian Football Federation. It ran through the 2026 World Cup and Euro 2028 cycle and was built around fan experience, including the move of the federation's fan token onto Kadena.",
+    ],
+    did: [
+      "Negotiated the partnership and its activation rights, including World Cup visibility",
+      "Built mobile first fan campaigns and launch assets that drove app downloads and new user activations",
+      "Scaled full funnel paid media 400% to turn the audience into developer and partner leads",
+      "Grew community engagement 200%+, at rates 6x the industry benchmark",
+    ],
+    result: "200K+ new user activations, and a sports partnership that fed the developer and partner pipeline.",
+    links: [
+      { label: "Inside World Football: Croatian FA looks to Kadena blockchain deal", url: "https://www.insideworldfootball.com/2025/02/12/croatian-fa-looks-kadena-blockchain-deal-upscale-fan-experience/" },
+      { label: "Croatian Football Federation: HNS and Kadena prepare new fan experiences", url: "https://budiponosan.hns-cff.hr/en/news/28963/hns-and-kadena-prepare-new-world-cup-and-euro-fan-experiences-using-ai-and-blockchain" },
+    ],
+    images: ["/images/croatianfootball-hero.png", "/images/croatia1.gif", "/images/croatia2.webp"],
+    videos: byId("croatian-football").videos,
+  },
+];
 
 /* ---------- The six selected work case studies ---------- */
 export const featured: CaseStudy[] = [
@@ -151,6 +256,7 @@ export const featured: CaseStudy[] = [
     hero: "/images/newenglandpatriots-hero.png",
     services: ["Partnership negotiation", "Activation", "Content", "Community"],
     stats: [
+      { v: "4", l: "Teams and federations partnered with" },
       { v: "200K+", l: "New user activations from the Croatian partnership" },
       { v: "200%+", l: "Community engagement growth, at 6x the industry benchmark" },
       { v: "400%", l: "Growth in full funnel paid media" },
@@ -160,32 +266,15 @@ export const featured: CaseStudy[] = [
       "At Kadena I negotiated and activated a multi year partnership with the Croatian National Football Federation, with jersey placement, World Cup visibility and mobile first fan campaigns. It drove 200K+ new user activations, grew community engagement 200%+ at rates 6x the industry benchmark, and scaled full funnel paid media 400% to drive developer and partner lead generation.",
     ],
     challenge:
-      "Technology brands that few fans understand need to earn attention in places where attention is expensive and loyalty is already spoken for.",
-    approach: [
-      { t: "Pick partners that fit the story", d: "Franchises with reach, community roots and room for a technology brand to show up meaningfully." },
-      { t: "Activate across digital and live", d: "Announcement content, in venue presence, giveaways and campaigns that drove real fan actions, including app downloads." },
-      { t: "Give back locally", d: "With the Heat, programs supporting local schools and STEM brought students and families into the experience." },
-    ],
+      "Technology brands that few fans understand need to earn attention in places where attention is expensive and loyalty is already spoken for. Each of these partnerships had to give fans something real, not just a logo, and give the business a reason to exist beyond visibility.",
     outcomes: [
       "Sponsorships with the Patriots, Miami Heat and New England Revolution that helped close the Tiffany deal",
       "200K+ new user activations from the Croatian partnership",
       "Community engagement up 200%+, at 6x the industry benchmark",
     ],
-    gallery: [
-      "/images/chain1.gif",
-      "/images/chainheat1.gif",
-      "/images/croatia1.gif",
-      "/images/chain2.webp",
-      "/images/chainheat2.webp",
-      "/images/croatia2.webp",
-    ],
-    videos: [...byId("new-england-patriots").videos, ...byId("miami-heat").videos, ...byId("croatian-football").videos].slice(0, 6),
-    related: [
-      { slug: "new-england-patriots", label: "New England Patriots" },
-      { slug: "miami-heat", label: "Miami Heat" },
-      { slug: "croatian-football", label: "Croatian Men's National Football Team" },
-    ],
-    filler: ["challenge", "approach"],
+    gallery: [],
+    videos: [],
+    chapters: sportsChapters,
   },
   {
     slug: "zero-friction-golf-tees",
@@ -328,9 +417,9 @@ const overviewOverride: Record<string, string[]> = {
 const extraMeta: Record<string, { category: string; result: string; role: string; period: string; services: string[] }> = {
   "chainweb-evm": { category: "Product Launch", result: "75+ partners and 1,000+ smart contracts in three months", role: "Chief Marketing Officer, Kadena", period: "2023 to 2025", services: ["Product launch", "Partnerships", "Teaser campaign"] },
   "croatian-football": { category: "Sports Partnership", result: "200K+ new user activations from one partnership", role: "Chief Marketing Officer, Kadena", period: "2023 to 2025", services: ["Partnership", "Mobile campaign", "Content"] },
-  "chain-wallet": { category: "Product Launch", result: "A self custody wallet built around clarity and trust", role: "Chief Marketing Officer, Chain", period: "2022 to 2023", services: ["Positioning", "UX direction", "Go to market"] },
-  "miami-heat": { category: "Sports Partnership", result: "A partnership that put local schools first", role: "Chief Marketing Officer, Chain", period: "2022 to 2023", services: ["Partnership", "Community", "In game content"] },
-  "new-england-patriots": { category: "Sports Partnership", result: "Blockchain meets one of sports' biggest franchises", role: "Chief Marketing Officer, Chain", period: "2022 to 2023", services: ["Partnership", "Stadium presence", "Content"] },
+  "chain-wallet": { category: "Product Launch", result: "A self custody wallet built around clarity and trust", role: "Chief Marketing Officer, Chain", period: "2022", services: ["Positioning", "UX direction", "Go to market"] },
+  "miami-heat": { category: "Sports Partnership", result: "A partnership that put local schools first", role: "Chief Marketing Officer, Chain", period: "2022", services: ["Partnership", "Community", "In game content"] },
+  "new-england-patriots": { category: "Sports Partnership", result: "Blockchain meets one of sports' biggest franchises", role: "Chief Marketing Officer, Chain", period: "2022", services: ["Partnership", "Stadium presence", "Content"] },
   "lukka-driven-by-data": { category: "Partnership", result: "Profitable in its first season", role: "Global Head of Marketing, Lukka", period: "2020 to 2022", services: ["Sponsorship", "Campaign", "Lead generation"] },
   hrblock: { category: "Retail & E-Commerce", result: "19 tax seasons and $100M+ in software sales", role: "Group Account Director, Fusion92", period: "2019 to 2020", services: ["Strategy", "Retail", "Product innovation"] },
   "uscellular-activations": { category: "Brand Content", result: "Content that made a carrier feel local", role: "Senior Manager, Digital and Social Media", period: "2013 to 2017", services: ["Content", "Activations", "360 video"] },

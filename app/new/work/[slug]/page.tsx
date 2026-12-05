@@ -156,6 +156,100 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </div>
       </section>
 
+      {/* Chapters: mini case studies */}
+      {c.chapters && c.chapters.length > 0 && (
+        <>
+          <nav aria-label="Partnerships" className="sticky top-0 z-20 border-y border-white/10 bg-[#0a1220]/95 backdrop-blur">
+            <ul className={`${wrap} flex gap-2 overflow-x-auto py-3`}>
+              {c.chapters.map((ch, k) => (
+                <li key={ch.id} className="shrink-0">
+                  <a href={`#${ch.id}`} className="inline-flex items-center gap-3 rounded-full border border-white/20 px-4 py-2 text-[14px] font-semibold transition-colors hover:border-[#e8a838] hover:text-[#e8a838]">
+                    <span style={{ color: GOLD }}>{String(k + 1).padStart(2, "0")}</span>
+                    {ch.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          {c.chapters.map((ch, k) => (
+            <section key={ch.id} id={ch.id} className={`scroll-mt-16 border-b border-white/10 py-16 lg:py-24 ${k % 2 ? "bg-[#080e1a]" : ""}`}>
+              <div className={wrap}>
+                <div className="grid gap-10 lg:grid-cols-[320px_1fr] lg:gap-20">
+                  <div>
+                    <p className={`${display} text-[64px] font-bold leading-none`} style={{ color: GOLD }}>{String(k + 1).padStart(2, "0")}</p>
+                    <p className="mt-6 text-[13px] font-semibold uppercase tracking-[0.18em] text-white/55">{ch.org} · {ch.period}</p>
+                  </div>
+                  <div className="max-w-[820px]">
+                    <h2 className={`${display} text-[34px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[44px]`}>{ch.name}</h2>
+                    <p className="mt-5 text-[20px] leading-[1.5] text-white/75">{ch.kicker}</p>
+
+                    <dl className="mt-10 grid gap-8 border-y border-white/10 py-8 sm:grid-cols-3">
+                      {ch.stats.map((x) => (
+                        <div key={x.l}>
+                          <dt className={`${display} text-[30px] font-bold leading-none tracking-[-0.02em]`} style={{ color: GOLD }}>{x.v}</dt>
+                          <dd className="mt-3 text-[14px] leading-[1.5] text-white/65">{x.l}</dd>
+                        </div>
+                      ))}
+                    </dl>
+
+                    <div className="mt-10 space-y-5 text-[18px] leading-[1.7] text-white/75">
+                      {ch.story.map((p, i) => <p key={i}>{p}</p>)}
+                    </div>
+
+                    <h3 className={`${display} mt-12 text-[22px] font-bold`}>What I did</h3>
+                    <ul className="mt-5 space-y-3">
+                      {ch.did.map((d) => (
+                        <li key={d} className="flex gap-4 text-[17px] leading-[1.6] text-white/80">
+                          <span className="mt-[10px] h-[6px] w-[6px] shrink-0 rounded-full" style={{ background: GOLD }} />
+                          {d}
+                        </li>
+                      ))}
+                    </ul>
+
+                    <p className={`${display} mt-10 border-l-2 pl-5 text-[20px] font-semibold leading-[1.45]`} style={{ borderColor: GOLD }}>{ch.result}</p>
+
+                    {ch.links && ch.links.length > 0 && (
+                      <div className="mt-10">
+                        <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/50">Coverage</p>
+                        <ul className="mt-3 divide-y divide-white/10 border-y border-white/10">
+                          {ch.links.map((l) => (
+                            <li key={l.url}>
+                              <a href={l.url} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between gap-4 py-3 text-[16px] text-white/80 hover:text-white">
+                                {l.label}
+                                <span style={{ color: GOLD }} className="shrink-0 transition-transform group-hover:translate-x-1"><Arrow size={16} /></span>
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                  {ch.images.map((src, i) => (
+                    <li key={src} className={`relative overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e] ${i === 0 ? "aspect-[4/3] sm:col-span-2 lg:row-span-2 lg:aspect-auto" : "aspect-[4/3]"}`}>
+                      <Image src={src} alt={`${ch.name} visual`} fill sizes="(min-width:1024px) 380px, 50vw" className="object-cover" unoptimized={src.endsWith(".gif")} />
+                    </li>
+                  ))}
+                </ul>
+
+                {ch.videos.length > 0 && (
+                  <ul className="mt-5 grid gap-5 md:grid-cols-3">
+                    {ch.videos.map((id) => (
+                      <li key={id} className="relative aspect-video overflow-hidden rounded-[10px] border border-white/10 bg-black">
+                        <iframe src={`https://www.youtube-nocookie.com/embed/${id}`} title={`${ch.name} video`} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen className="absolute inset-0 h-full w-full" />
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </section>
+          ))}
+        </>
+      )}
+
       {/* Related (e.g. sports partnerships split out) */}
       {c.related && (
         <section className="border-t border-white/10 py-14 lg:py-16">
