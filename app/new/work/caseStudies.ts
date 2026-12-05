@@ -2,6 +2,7 @@ import { projects } from "@/content/projectsData";
 
 export type Stat = { v: string; l: string };
 export type Step = { t: string; d: string };
+export type PressItem = { outlet: string; headline: string; url: string; date: string; tier?: "top" };
 
 export type CaseStudy = {
   slug: string;
@@ -22,6 +23,7 @@ export type CaseStudy = {
   gallery: string[];
   videos: string[];
   related?: { slug: string; label: string }[];
+  press?: PressItem[];
   /** Sections that currently hold placeholder copy and need real content */
   filler?: string[];
 };
@@ -34,7 +36,7 @@ export const featured: CaseStudy[] = [
     slug: "tiffany-nftiff",
     title: "Tiffany & Co. NFTiff",
     category: "Luxury & Web3",
-    client: "Tiffany & Co. with Yuga Labs",
+    client: "Tiffany & Co.",
     role: "Chief Marketing Officer, Chain Global",
     period: "2022",
     result: "Sold out in about 20 minutes",
@@ -65,6 +67,28 @@ export const featured: CaseStudy[] = [
     ],
     gallery: [],
     videos: byId("tiffany-nftiff").videos,
+    press: [
+      { outlet: "CNN", headline: "Tiffany's sells out custom CryptoPunk 'NFTiff' pendants for $50,000 each", url: "https://www.cnn.com/style/article/tiffanys-cryptopunk-nft-pendants-trnd/index.html", date: "Aug 2022", tier: "top" },
+      { outlet: "Forbes", headline: "Tiffany & Co Releases Those CryptoPunk Pendants And They Are Expensive, Here's All The Intel", url: "https://www.forbes.com/sites/stephaniehirschmiller/2022/08/01/tiffany--co-releases-those-cryptopunk-pendants/", date: "Aug 2022", tier: "top" },
+      { outlet: "Forbes", headline: "Tiffany Turns NFTs Into Wearable Jewelry", url: "https://www.forbes.com/sites/walterloeb/2022/08/02/tiffany-turns-nfts-into-wearable-jewelry/", date: "Aug 2022", tier: "top" },
+      { outlet: "Fortune", headline: "Tiffany's is using CryptoPunk NFTs to sell $50,000 diamond necklaces", url: "https://fortune.com/crypto/2022/08/01/cryptopunk-nfts-tiffanys-necklaces/", date: "Aug 2022", tier: "top" },
+      { outlet: "WWD", headline: "Tiffany & Co. Launches NFTiff Service to Turn NFTs Into Wearable Jewelry", url: "https://wwd.com/accessories-news/jewelry/tiffany-nft-wearable-jewelry-nftiff-1235265456/", date: "Aug 2022", tier: "top" },
+      { outlet: "CoinDesk", headline: "Jewelry Brand Tiffany and Co. Unveils $50K CryptoPunk Necklaces", url: "https://www.coindesk.com/business/2022/08/01/jewelry-brand-tiffany-and-co-unveils-50k-cryptopunk-necklaces", date: "Aug 2022", tier: "top" },
+      { outlet: "TechCrunch", headline: "Tiffany and Gucci's dip into crypto is a balance of reputation and revenue", url: "https://techcrunch.com/2022/08/02/tiffany-and-guccis-dip-into-crypto-is-a-balance-of-reputation-and-revenue/", date: "Aug 2022" },
+      { outlet: "Blockworks", headline: "Tiffany & Co. Turns CryptoPunks Into $12.5M Luxury Jewelry Sale", url: "https://www.blockworks.com/news/tiffany-co-turns-cryptopunks-into-12-5m-luxury-jewelry-sale", date: "Aug 2022" },
+      { outlet: "The Block", headline: "Tiffany sells out all 250 'NFTiffs' for about $50,000 each", url: "https://www.theblock.co/post/161970/tiffany-sells-out-all-250-nftiffs-for-about-50000-each", date: "Aug 2022" },
+      { outlet: "Investing.com", headline: "Tiffany & Co. NFT drop sells out in an instant", url: "https://www.investing.com/news/cryptocurrency-news/tiffany--co-nft-drop-sells-out-in-an-instant-2865690", date: "Aug 2022" },
+      { outlet: "Crypto Briefing", headline: "Tiffany & Co. NFT Drop Raises $12.5M After Instant Sellout", url: "https://cryptobriefing.com/tiffany-co-nft-drop-raises-12-5m-after-instant-sellout", date: "Aug 2022" },
+      { outlet: "Robb Report", headline: "Tiffany Unveils Limited-Edition 'NFTiff' Line of CryptoPunk Pendants", url: "https://robbreport.com/style/jewelry/tiffany-nftiff-cryptopunk-pendant-collection-1234732784/", date: "Aug 2022" },
+      { outlet: "Artnet", headline: "Tiffany and Co.'s Customized CryptoPunk Pendants Set Off 2,200 Percent Leap in the NFT's Trading Volume", url: "https://news.artnet.com/market/tiffany-co-enters-nfts-with-cryptopunk-pendants-2154890", date: "Aug 2022" },
+      { outlet: "Hypebeast", headline: "Tiffany & Co Announces NFT CryptoPunk Pendants", url: "https://hypebeast.com/2022/7/tiffany-co-crypto-punk-nft-pendant", date: "Jul 2022" },
+      { outlet: "Highsnobiety", headline: "Tiffany & Co. Launches \"NFTiff\" NFTs, Cryptopunk Jewelry", url: "https://www.highsnobiety.com/p/tiffany-co-nft-nftiff-cryptopunk-jewelry/", date: "Aug 2022" },
+      { outlet: "Vogue Singapore", headline: "Tiffany & Co. launches limited edition NFTiff CryptoPunks pendants", url: "https://vogue.sg/tiffany-nftiff-cryptopunks/", date: "Aug 2022" },
+      { outlet: "National Jeweler", headline: "Tiffany & Co.'s CryptoPunk Pendant NFTs Are Sold Out", url: "https://nationaljeweler.com/articles/11159-tiffany-co-s-cryptopunk-pendant-nfts-are-sold-out", date: "Aug 2022" },
+      { outlet: "Designboom", headline: "Tiffany & Co. enters the world of NFTs with exclusive CryptoPunk pendants", url: "https://www.designboom.com/design/cryptopunk-pendants-tiffany-nft-cryptocurrency-08-02-2022/", date: "Aug 2022" },
+      { outlet: "JCK", headline: "For a Growing List of Jewelers, NFTs Add Utility and a Splash of Publicity", url: "https://www.jckonline.com/editorial-article/nfts-add-utility-and-publicity/", date: "2022" },
+      { outlet: "The Block", headline: "Customers receive NFTiff diamond pendants worth $50,000", url: "https://www.theblock.co/post/198632/deepak-thapliyal-says-tiffanys-nftiffs-show-promise-of-luxury-web3-products", date: "Jan 2023" },
+    ],
     filler: ["challenge", "approach"],
   },
   {

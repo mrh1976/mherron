@@ -178,6 +178,50 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </section>
       )}
 
+      {/* Press */}
+      {c.press && c.press.length > 0 && (
+        <section className="border-t border-white/10 bg-[#080e1a] py-16 lg:py-24">
+          <div className={wrap}>
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+              <div>
+                <Eyebrow>In the press</Eyebrow>
+                <h2 className={`${display} text-[32px] font-bold tracking-[-0.02em] sm:text-[40px]`}>
+                  {c.press.length} stories across luxury, tech and finance.
+                </h2>
+              </div>
+              <p className="max-w-[360px] text-[15px] leading-[1.6] text-white/55">A selection of the coverage. Each link opens the original article.</p>
+            </div>
+
+            <ul className="mt-12 grid gap-px overflow-hidden rounded-[10px] border border-white/10 bg-white/10 md:grid-cols-2 lg:grid-cols-3">
+              {c.press.filter((x) => x.tier === "top").map((x) => (
+                <li key={x.url} className="bg-[#0f1a2e]">
+                  <a href={x.url} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col p-7 transition-colors hover:bg-[#13213a]">
+                    <p className={`${display} text-[26px] font-bold leading-none tracking-[-0.01em]`}>{x.outlet}</p>
+                    <p className="mt-5 flex-1 text-[15px] leading-[1.55] text-white/70">{x.headline}</p>
+                    <p className="mt-6 flex items-center justify-between text-[12px] font-semibold uppercase tracking-[0.16em]" style={{ color: GOLD }}>
+                      {x.date}
+                      <span className="transition-transform group-hover:translate-x-1"><Arrow size={16} /></span>
+                    </p>
+                  </a>
+                </li>
+              ))}
+            </ul>
+
+            <ul className="mt-10 divide-y divide-white/10 border-y border-white/10">
+              {c.press.filter((x) => x.tier !== "top").map((x) => (
+                <li key={x.url}>
+                  <a href={x.url} target="_blank" rel="noopener noreferrer" className="group grid gap-1 py-5 sm:grid-cols-[200px_1fr_auto] sm:items-baseline sm:gap-8">
+                    <span className="text-[13px] font-bold uppercase tracking-[0.16em]" style={{ color: GOLD }}>{x.outlet}</span>
+                    <span className="text-[17px] leading-[1.45] text-white/85 transition-colors group-hover:text-white">{x.headline}</span>
+                    <span className="text-[13px] text-white/45">{x.date}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* Gallery */}
       {c.gallery.length > 0 && (
         <section className="border-t border-white/10 py-16 lg:py-24">
