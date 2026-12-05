@@ -156,6 +156,27 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </div>
       </section>
 
+      {/* Playbook */}
+      {c.playbook && c.playbook.length > 0 && (
+        <section className="border-t border-white/10 bg-[#080e1a] py-16 lg:py-24">
+          <div className={wrap}>
+            <Eyebrow>How I use it</Eyebrow>
+            <h2 className={`${display} max-w-[760px] text-[32px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[44px]`}>
+              Six ways sports becomes a <span style={{ color: GOLD }}>business tool.</span>
+            </h2>
+            <ol className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {c.playbook.map((x, k) => (
+                <li key={x.t} className="flex flex-col rounded-[10px] border border-white/10 bg-[#0f1a2e] p-7">
+                  <span className="text-[14px] font-semibold tracking-[0.15em]" style={{ color: GOLD }}>{String(k + 1).padStart(2, "0")}</span>
+                  <h3 className={`${display} mt-4 text-[21px] font-bold leading-snug`}>{x.t}</h3>
+                  <p className="mt-3 text-[16px] leading-[1.65] text-white/65">{x.d}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
+
       {/* Chapters: mini case studies */}
       {c.chapters && c.chapters.length > 0 && (
         <>
@@ -248,6 +269,25 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             </section>
           ))}
         </>
+      )}
+
+      {/* Also work */}
+      {c.alsoWork && c.alsoWork.length > 0 && (
+        <section className="border-t border-white/10 bg-[#080e1a] py-16 lg:py-24">
+          <div className={wrap}>
+            <Eyebrow>And more</Eyebrow>
+            <h2 className={`${display} text-[32px] font-bold tracking-[-0.02em] sm:text-[40px]`}>More sports work.</h2>
+            <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {c.alsoWork.map((w) => (
+                <li key={w.name} className="rounded-[10px] border border-white/10 bg-[#0f1a2e] p-7">
+                  <p className="text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{w.org}</p>
+                  <h3 className={`${display} mt-3 text-[21px] font-bold leading-snug`}>{w.name}</h3>
+                  <p className="mt-3 text-[15px] leading-[1.6] text-white/65">{w.goal}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
       )}
 
       {/* Related (e.g. sports partnerships split out) */}

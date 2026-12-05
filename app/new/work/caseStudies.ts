@@ -39,6 +39,8 @@ export type CaseStudy = {
   related?: { slug: string; label: string }[];
   press?: PressItem[];
   chapters?: Chapter[];
+  playbook?: Step[];
+  alsoWork?: { name: string; org: string; goal: string }[];
   /** Sections that currently hold placeholder copy and need real content */
   filler?: string[];
 };
@@ -81,28 +83,54 @@ const sportsChapters: Chapter[] = [
     name: "Miami Heat",
     org: "Chain Global",
     period: "2022",
-    kicker: "An exclusive Web3 partnership built around the community, not just the arena.",
+    kicker: "The first brand to license the logo on the shooting shirt, and a new kind of inventory for the NBA.",
     stats: [
+      { v: "First", l: "Brand to license the logo on the shooting shirt" },
+      { v: "NBA", l: "Approval secured for a placement nobody had requested" },
       { v: "Exclusive", l: "Web3 and blockchain infrastructure partner" },
-      { v: "Oct 2022", l: "Partnership announced, a week after the Patriots" },
-      { v: "STEM", l: "Local school programs at the center of the activation" },
     ],
     story: [
-      "Chain became the Heat's exclusive Web3 and blockchain infrastructure partner, with its logo on the players' shooting shirts. The harder question was what the partnership would mean to people who never read a crypto headline.",
-      "I built the program around the community. The Heat work blended sports marketing, local business engagement and charitable initiatives, with a focus on supporting local schools and STEM programs.",
+      "Every brand wants the jersey. I went after the shooting shirt, the warm up top players wear on camera before every game. Chain became the first brand to license the logo there, which meant getting approval from the NBA for a placement no one had asked for before.",
+      "It created a new sales opportunity for the league, since not every team offers that inventory, and it made Chain the Heat's exclusive Web3 and blockchain infrastructure partner. Around it I built a program for the community, with local schools, STEM and charitable initiatives.",
     ],
     did: [
+      "Identified the shooting shirt as inventory the brand could own and took it to the NBA for approval",
       "Launched with announcement content and in game content across the Heat's channels",
       "Ran in stadium jumbotron signage for ticket giveaways",
-      "Brought students and families directly into the experience through school and STEM programs",
-      "Connected the partnership to local business engagement and charitable initiatives",
+      "Brought students and families into the experience through school and STEM programs",
     ],
-    result: "A partnership that moved past visibility into real engagement at both the fan and community level.",
+    result: "A trend started, and a new sales opportunity created for the NBA.",
     links: [
       { label: "CoinDesk: Chain inks Web3 sponsorship deal with Miami Heat", url: "https://www.coindesk.com/web3/2022/10/31/blockchain-startup-chain-inks-web3-sponsorship-deal-with-miami-heat" },
     ],
     images: ["/images/miamiheat-hero.png", "/images/chainheat1.gif", "/images/chainheat2.webp", "/images/chainheat3.webp"],
     videos: byId("miami-heat").videos,
+  },
+  {
+    id: "formula-e",
+    name: "Formula E",
+    org: "Lukka",
+    period: "2020 to 2022",
+    kicker: "Motorsport as a lens for data, which turned into a title sponsorship and a way into the series' existing partners.",
+    stats: [
+      { v: "Title", l: "Sponsorship, grown from the first partnership" },
+      { v: "Profitable", l: "In its first season, revenue above the cost of the deal" },
+      { v: "Existing partners", l: "Used to open and close deals" },
+    ],
+    story: [
+      "Lukka sold complex crypto data to institutions, a hard story to tell. Motorsport already tells it: teams analyze data, run models and use simulation to find speed. I launched Driven by Data, a global partnership with Rokit Venturi Racing in Formula E, around that parallel.",
+      "It worked well enough to grow into a title sponsorship. I then used the series itself as a business development channel, since the partners already around Formula E were the kind of companies Lukka wanted as customers.",
+    ],
+    did: [
+      "Created Driven by Data, a campaign that simplified a highly technical story through racing",
+      "Drove qualified business development leads and revenue that exceeded the cost of the partnership in the first season",
+      "Negotiated the multi year title sponsorship that followed",
+      "Used the title sponsorship to close deals with Formula E's existing partners",
+    ],
+    result: "A partnership that paid for itself in season one, then grew into a title sponsorship and a pipeline.",
+    links: [],
+    images: ["/images/lukkadrivenbydata-hero.png", "/images/lukka-driven-1.webp", "/images/lukka-driven-2.webp"],
+    videos: byId("lukka-driven-by-data").videos,
   },
   {
     id: "croatia",
@@ -247,34 +275,44 @@ export const featured: CaseStudy[] = [
   {
     slug: "sports-partnerships",
     title: "Sports Partnerships",
-    category: "Sports Partnership",
-    client: "New England Patriots, Miami Heat and Croatian National Football Team",
-    role: "Chief Marketing Officer, Chain Global and Kadena",
-    period: "2022 to 2025",
-    result: "Patriots, Miami Heat and Croatian Football",
-    thumb: "/images/pats-tmb.webp",
-    hero: "/images/newenglandpatriots-hero.png",
-    services: ["Partnership negotiation", "Activation", "Content", "Community"],
-    stats: [
-      { v: "4", l: "Teams and federations partnered with" },
-      { v: "200K+", l: "New user activations from the Croatian partnership" },
-      { v: "200%+", l: "Community engagement growth, at 6x the industry benchmark" },
-      { v: "400%", l: "Growth in full funnel paid media" },
-    ],
+    category: "Sports Marketing",
+    client: "Chain Global, Kadena, Lukka and U.S. Cellular",
+    role: "Chief Marketing Officer and marketing executive",
+    period: "2013 to 2025",
+    result: "Sports as a business tool, not a logo on a jersey",
+    thumb: "/images/sports-tmb.webp",
+    hero: "/images/sports-hero.png",
+    services: ["Partnership strategy", "Negotiation and licensing", "Activation", "Content", "Business development"],
+    stats: [],
     overview: [
-      "At Chain Global I negotiated sponsorships with the New England Patriots, Miami Heat and New England Revolution. The relationships built through the Patriots partnership helped open and close the Tiffany and Co. deal.",
-      "At Kadena I negotiated and activated a multi year partnership with the Croatian National Football Federation, with jersey placement, World Cup visibility and mobile first fan campaigns. It drove 200K+ new user activations, grew community engagement 200%+ at rates 6x the industry benchmark, and scaled full funnel paid media 400% to drive developer and partner lead generation.",
+      "Over more than a decade, across several companies, I have used sports with dozens of teams, leagues, federations and athletes. The logo on the jersey was never the goal. Every deal started with a business question: who do we need to be in a room with, where is our target market already paying attention, and what do we need people to do once they see us?",
+      "Sometimes the answer was business development. Pick the team or league whose existing partners are the companies you want to work with, then use the deal to get in front of them. Sometimes it was audience, reaching a community in the place it already gathers. Sometimes it was a hard conversion number, such as wallet connects and app downloads. And sometimes it was content, access and proof: athletes, events and moments that tell a story no ad could.",
     ],
     challenge:
-      "Technology brands that few fans understand need to earn attention in places where attention is expensive and loyalty is already spoken for. Each of these partnerships had to give fans something real, not just a logo, and give the business a reason to exist beyond visibility.",
-    outcomes: [
-      "Sponsorships with the Patriots, Miami Heat and New England Revolution that helped close the Tiffany deal",
-      "200K+ new user activations from the Croatian partnership",
-      "Community engagement up 200%+, at 6x the industry benchmark",
+      "Most sponsorship money buys visibility and stops there. The work was designing each partnership around one specific business goal, then building the activation, the content and the measurement to match.",
+    playbook: [
+      { t: "Open doors with existing partners", d: "Choose the team or league because of who already sponsors it. The Patriots relationship helped open and close Tiffany & Co. The Formula E title sponsorship became a way to close deals with the series' existing partners." },
+      { t: "Reach the market where its attention already is", d: "Put the brand where the target audience is already focused, from Croatian football fans to the motorsport audience around data and simulation." },
+      { t: "Drive an action, not an impression", d: "Design the activation around wallet connects, app downloads and new user activations, and measure it that way." },
+      { t: "Create something the league has not sold before", d: "License the asset nobody asked for. At the Heat that meant the shooting shirt, which needed NBA approval and opened a new category of inventory." },
+      { t: "Use athletes and access as content", d: "Player sponsorships, in arena video, events and AMAs that produce proof and stories a media buy never could." },
+      { t: "Show up for the community", d: "Local programs, youth sports and school partnerships that give the brand a reason to be there beyond the signage." },
     ],
     gallery: [],
     videos: [],
     chapters: sportsChapters,
+    alsoWork: [
+      { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Partnership development and proposal work with Formula 1 and Oracle Red Bull Racing. A deal never closed." },
+      { name: "McLaren F1", org: "Through CAA", goal: "Partnership and activation work developed with CAA." },
+      { name: "Chicago White Sox stadium naming rights", org: "U.S. Cellular", goal: "Tasked with creating unique activation ideas for the stadium naming rights partnership." },
+      { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth sports surprise and delight activation." },
+      { name: "NBA and the Oklahoma City Thunder", org: "U.S. Cellular", goal: "A pre game playoff 360 degree video on the court, streamed live." },
+      { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Athlete sponsorships with TV commercials, local activations and a Reddit AMA from the woods on the U.S. Cellular network to prove the product works in the middle of anywhere." },
+      { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "Events at and inside the stadium, built around the fan experience." },
+      { name: "NFL and the Green Bay Packers", org: "U.S. Cellular", goal: "Pre work on a partnership activation." },
+      { name: "PGA Tour", org: "Zero Friction, with Excel", goal: "A PGA Tour rep, events, players, licensing deals, TV coverage and commercial spots to launch a new golf product category." },
+      { name: "Re/Max World Long Drive", org: "Zero Friction, with Excel", goal: "Player sponsorships, event presence, licensing and television coverage around the long drive circuit." },
+    ],
   },
   {
     slug: "zero-friction-golf-tees",

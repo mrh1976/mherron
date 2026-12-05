@@ -86,7 +86,7 @@ const ai = [
 const work = [
   { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", result: "Sold out in about 20 minutes", img: "/images/nftiff-tmb.webp", href: "/new/work/tiffany-nftiff" },
   { cat: "Turnaround & Growth", t: "Lukka", result: "From near shutdown to a $1.3B valuation", img: "/images/lukka-tmb.webp", href: "/new/work/lukka-unicorn" },
-  { cat: "Sports partnership", t: "Sports Partnerships", result: "Patriots, Miami Heat and Croatian Football", img: "/images/pats-tmb.webp", href: "/new/work/sports-partnerships" },
+  { cat: "Sports partnership", t: "Sports Partnerships", result: "Sports as a business tool, from the Patriots and Heat to Formula E", img: "/images/sports-tmb.webp", href: "/new/work/sports-partnerships" },
   { cat: "Inventor & Brand Builder", t: "Zero Friction Golf Tees", result: "$200K to $8M in profit in two years", img: "/images/zero-friction-tmb.webp", href: "/new/work/zero-friction-golf-tees" },
   { cat: "Brand & identity", t: "#NewKadena", result: "A full rebrand of a global blockchain platform", img: "/images/newkadena-tmb.webp", href: "/new/work/newkadena" },
   { cat: "Efficiency", t: "US Cellular", result: "Over $2M saved in year one", img: "/images/uscc-tmb.webp", href: "/new/work/uscellular-psa" },
