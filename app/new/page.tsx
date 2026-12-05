@@ -16,8 +16,8 @@ const stats = [
   { value: "$200M → $1.3B+", label: "Lukka valuation in ten months" },
   { value: "~$178M", label: "Raised across three funding rounds" },
   { value: "6x", label: "Lukka inbound lead growth" },
-  { value: "80%", label: "Production cost cut with an AI system" },
-  { value: "$2M+", label: "Saved in year one by an in house agency" },
+  { value: "150+", label: "Team members hired" },
+  { value: "30+", label: "Product launches" },
 ];
 
 function Arrow() {
