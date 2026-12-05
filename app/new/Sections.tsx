@@ -68,7 +68,7 @@ const steps = [
 ];
 
 const tools = [
-  { icon: Icons.chip, t: "AI Integration and Automation", d: "I build the systems, not just the strategy. Knowledge bots, content engines, CRM automation and workflow tools that save real hours and real money.", v: "4 → 1.5", l: "people on the community team after an AI support system", featured: true },
+  { icon: Icons.chip, t: "AI Integration and Automation", d: "I build the systems, not just the strategy. Knowledge bots, content engines, CRM automation and workflow tools that save real hours and real money.", v: "60%+", l: "fewer human hours on community support", featured: true },
   { icon: Icons.trend, t: "Fractional CMO", d: "Senior marketing leadership without a full time hire. I set the strategy, build the team and the systems, and stay accountable for results.", v: "3x", l: "full time Chief Marketing Officer" },
   { icon: Icons.rocket, t: "Go to Market and Launches", d: "Positioning, messaging, channel plans and sales enablement for launches that need to land the first time.", v: "75+", l: "partners coordinated for a single launch" },
   { icon: Icons.star, t: "Brand and Positioning", d: "Rebrands and repositioning built around your ideal customer, with messaging your sales team will actually use.", v: "15+", l: "rebrands led" },
