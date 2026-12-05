@@ -248,16 +248,35 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                   </div>
                 </div>
 
-                <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                  {ch.images.map((src, i) => (
-                    <li key={src} className={`relative overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e] ${i === 0 ? "aspect-[4/3] sm:col-span-2 lg:row-span-2 lg:aspect-auto" : "aspect-[4/3]"}`}>
-                      <Image src={src} alt={`${ch.name} visual`} fill sizes="(min-width:1024px) 380px, 50vw" className="object-cover" unoptimized={src.endsWith(".gif")} />
-                    </li>
-                  ))}
-                </ul>
+                {(() => {
+                  const wide = ch.images.filter((m) => m.w / m.h >= 4);
+                  const rest = ch.images.filter((m) => m.w / m.h < 4);
+                  const [lead, ...others] = rest;
+                  const frame = "overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]";
+                  const pic = (m: (typeof rest)[number], sizes: string, priority = false) => (
+                    <Image src={m.src} alt={`${ch.name} visual`} width={m.w} height={m.h} sizes={sizes} priority={priority} unoptimized={m.src.endsWith(".gif")} className="h-auto w-full" />
+                  );
+                  return (
+                    <div className="mt-14 space-y-5">
+                      {lead && <div className={frame}>{pic(lead, "(min-width:1280px) 1184px, 100vw")}</div>}
+                      {wide.map((m) => (
+                        <div key={m.src} className={frame}>{pic(m, "(min-width:1280px) 1184px, 100vw")}</div>
+                      ))}
+                      {others.length > 0 && (
+                        <ul className="grid gap-5 sm:grid-cols-2">
+                          {others.map((m) => (
+                            <li key={m.src} className={`${frame} relative aspect-video`}>
+                              <Image src={m.src} alt={`${ch.name} visual`} fill sizes="(min-width:640px) 580px, 100vw" unoptimized={m.src.endsWith(".gif")} className="object-contain" />
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  );
+                })()}
 
                 {ch.videos.length > 0 && (
-                  <ul className="mt-5 grid gap-5 md:grid-cols-3">
+                  <ul className={`mt-5 grid gap-5 ${ch.videos.length === 1 ? "" : ch.videos.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
                     {ch.videos.map((id) => (
                       <li key={id} className="relative aspect-video overflow-hidden rounded-[10px] border border-white/10 bg-black">
                         <iframe src={`https://www.youtube-nocookie.com/embed/${id}`} title={`${ch.name} video`} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen className="absolute inset-0 h-full w-full" />

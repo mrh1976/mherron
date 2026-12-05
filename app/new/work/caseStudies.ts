@@ -2,6 +2,7 @@ import { projects } from "@/content/projectsData";
 
 export type Stat = { v: string; l: string };
 export type Step = { t: string; d: string };
+export type Img = { src: string; w: number; h: number };
 export type Chapter = {
   id: string;
   name: string;
@@ -13,7 +14,7 @@ export type Chapter = {
   did: string[];
   result: string;
   links?: { label: string; url: string }[];
-  images: string[];
+  images: Img[];
   videos: string[];
 };
 export type PressItem = { outlet: string; headline: string; url: string; date: string; tier?: "top" };
@@ -75,7 +76,7 @@ const sportsChapters: Chapter[] = [
       { label: "Chain becomes official Web3 sponsor of the Patriots", url: "https://www.cryptotimes.io/chain-becomes-official-web3-sponsor-of-nfls-new-england-patriots/" },
       { label: "Revolution names Chain official blockchain and Web3 sponsor", url: "https://blockchain.news/news/new-england-revolution-teams-up-with-chain-as-official-blockchain-and-web3-sponsor" },
     ],
-    images: ["/images/newenglandpatriots-hero.png", "/images/chain1.gif", "/images/chain2.webp", "/images/chain3.webp"],
+    images: [{ src: "/images/newenglandpatriots-hero.png", w: 2048, h: 1152 }, { src: "/images/chain1.gif", w: 984, h: 56 }, { src: "/images/chain2.webp", w: 800, h: 450 }, { src: "/images/chain3.webp", w: 800, h: 800 }],
     videos: byId("new-england-patriots").videos,
   },
   {
@@ -103,7 +104,7 @@ const sportsChapters: Chapter[] = [
     links: [
       { label: "CoinDesk: Chain inks Web3 sponsorship deal with Miami Heat", url: "https://www.coindesk.com/web3/2022/10/31/blockchain-startup-chain-inks-web3-sponsorship-deal-with-miami-heat" },
     ],
-    images: ["/images/miamiheat-hero.png", "/images/chainheat1.gif", "/images/chainheat2.webp", "/images/chainheat3.webp"],
+    images: [{ src: "/images/miamiheat-hero.png", w: 2048, h: 1152 }, { src: "/images/chainheat1.gif", w: 1380, h: 64 }, { src: "/images/chainheat2.webp", w: 800, h: 533 }, { src: "/images/chainheat3.webp", w: 800, h: 600 }],
     videos: byId("miami-heat").videos,
   },
   {
@@ -129,7 +130,7 @@ const sportsChapters: Chapter[] = [
     ],
     result: "A partnership that paid for itself in season one, then grew into a title sponsorship and a pipeline.",
     links: [],
-    images: ["/images/lukkadrivenbydata-hero.png", "/images/lukka-driven-1.webp", "/images/lukka-driven-2.webp"],
+    images: [{ src: "/images/lukkadrivenbydata-hero.png", w: 2048, h: 1152 }, { src: "/images/lukka-driven-1.webp", w: 800, h: 448 }, { src: "/images/lukka-driven-2.webp", w: 800, h: 439 }],
     videos: byId("lukka-driven-by-data").videos,
   },
   {
@@ -158,7 +159,7 @@ const sportsChapters: Chapter[] = [
       { label: "Inside World Football: Croatian FA looks to Kadena blockchain deal", url: "https://www.insideworldfootball.com/2025/02/12/croatian-fa-looks-kadena-blockchain-deal-upscale-fan-experience/" },
       { label: "Croatian Football Federation: HNS and Kadena prepare new fan experiences", url: "https://budiponosan.hns-cff.hr/en/news/28963/hns-and-kadena-prepare-new-world-cup-and-euro-fan-experiences-using-ai-and-blockchain" },
     ],
-    images: ["/images/croatianfootball-hero.png", "/images/croatia1.gif", "/images/croatia2.webp"],
+    images: [{ src: "/images/croatianfootball-hero.png", w: 2048, h: 1152 }, { src: "/images/croatia1.gif", w: 960, h: 90 }, { src: "/images/croatia2.webp", w: 800, h: 450 }],
     videos: byId("croatian-football").videos,
   },
 ];
