@@ -36,7 +36,7 @@ export const featured: CaseStudy[] = [
     slug: "tiffany-nftiff",
     title: "Tiffany & Co. NFTiff",
     category: "Luxury & Web3",
-    client: "Tiffany & Co.",
+    client: "Tiffany & Co., with Alexandre Arnault and his team",
     role: "Chief Marketing Officer, Chain Global",
     period: "2022",
     result: "Sold out in about 20 minutes",
@@ -51,7 +51,7 @@ export const featured: CaseStudy[] = [
     ],
     overview: [
       "NFTiff was Tiffany & Co.'s first Web3 initiative, built in collaboration with Yuga Labs and the CryptoPunks community. 250 limited edition digital passes let CryptoPunk holders convert their NFTs into custom luxury pendants.",
-      "I led marketing and sales planning for the launch. All 250 passes sold out in about 20 minutes and generated about $12.5 million. Coverage ran across Forbes, Bloomberg, The Wall Street Journal, WWD, Vogue Business, CoinDesk and The New York Times, and the project became a reference point for how legacy luxury brands can enter Web3 while protecting craftsmanship and brand equity.",
+      "I worked directly with Alexandre Arnault, Tiffany & Co. Executive Vice President, and his team, and led marketing and sales planning for the launch. All 250 passes sold out in about 20 minutes and generated about $12.5 million. Coverage ran across Forbes, Bloomberg, The Wall Street Journal, WWD, Vogue Business, CoinDesk and The New York Times, and the project became a reference point for how legacy luxury brands can enter Web3 while protecting craftsmanship and brand equity.",
     ],
     challenge:
       "Bring a heritage luxury house into Web3 without cheapening the brand or alienating a community that is quick to spot anything inauthentic.",
