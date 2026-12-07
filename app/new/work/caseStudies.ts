@@ -286,7 +286,7 @@ export const featured: CaseStudy[] = [
     period: "2013 to 2025",
     result: "Sports as a business tool, not a logo on a jersey",
     thumb: "/images/sports-tmb.webp",
-    hero: "/images/sports-hero.webp",
+    hero: "/images/sports-hero.png",
     services: ["Partnership strategy", "Negotiation and licensing", "Activation", "Content", "Business development"],
     stats: [],
     overview: [
