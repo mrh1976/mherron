@@ -283,10 +283,10 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                         <div key={m.src} className={frame}>{pic(m, "(min-width:1280px) 1184px, 100vw")}</div>
                       ))}
                       {others.length > 0 && (
-                        <ul className="grid gap-5 sm:grid-cols-2">
+                        <ul className="gap-5 sm:columns-2">
                           {others.map((m) => (
-                            <li key={m.src} className={`${frame} relative aspect-video`}>
-                              <Image src={m.src} alt={`${ch.name} visual`} fill sizes="(min-width:640px) 580px, 100vw" unoptimized={m.src.endsWith(".gif")} className="object-contain" />
+                            <li key={m.src} className={`${frame} mb-5 break-inside-avoid`}>
+                              <Image src={m.src} alt={`${ch.name} visual`} width={m.w} height={m.h} sizes="(min-width:640px) 580px, 100vw" unoptimized={m.src.endsWith(".gif")} className="h-auto w-full" />
                             </li>
                           ))}
                         </ul>
@@ -318,10 +318,21 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <h2 className={`${display} text-[32px] font-bold tracking-[-0.02em] sm:text-[40px]`}>More sports work.</h2>
             <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {c.alsoWork.map((w) => (
-                <li key={w.name} className="rounded-[10px] border border-white/10 bg-[#0f1a2e] p-7">
+                <li key={w.name} className="overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]">
+                  {w.imgs && w.imgs.length > 0 && (
+                    <div className={`grid gap-px bg-white/10 ${w.imgs.length > 1 ? "grid-cols-2" : ""}`}>
+                      {w.imgs.map((m) => (
+                        <div key={m.src} className={`relative ${w.imgs!.length > 1 ? "aspect-[4/3]" : "aspect-[16/9]"}`}>
+                          <Image src={m.src} alt={w.name} fill sizes="(min-width:1024px) 380px, (min-width:768px) 50vw, 100vw" className="object-cover" />
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                  <div className="p-7">
                   <p className="text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{w.org}</p>
                   <h3 className={`${display} mt-3 text-[21px] font-bold leading-snug`}>{w.name}</h3>
                   <p className="mt-3 text-[15px] leading-[1.6] text-white/65">{w.goal}</p>
+                  </div>
                 </li>
               ))}
             </ul>

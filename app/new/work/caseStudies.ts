@@ -43,7 +43,7 @@ export type CaseStudy = {
   playbook?: Step[];
   logos?: { name: string; src?: string }[];
   logosTitle?: string;
-  alsoWork?: { name: string; org: string; goal: string }[];
+  alsoWork?: { name: string; org: string; goal: string; imgs?: Img[] }[];
   /** Sections that currently hold placeholder copy and need real content */
   filler?: string[];
 };
@@ -78,7 +78,7 @@ const sportsChapters: Chapter[] = [
       { label: "Chain becomes official Web3 sponsor of the Patriots", url: "https://www.cryptotimes.io/chain-becomes-official-web3-sponsor-of-nfls-new-england-patriots/" },
       { label: "Revolution names Chain official blockchain and Web3 sponsor", url: "https://blockchain.news/news/new-england-revolution-teams-up-with-chain-as-official-blockchain-and-web3-sponsor" },
     ],
-    images: [{ src: "/images/newenglandpatriots-hero.png", w: 2048, h: 1152 }, { src: "/images/chain1.gif", w: 984, h: 56 }, { src: "/images/chain2.webp", w: 450, h: 800 }, { src: "/images/chain3.webp", w: 800, h: 800 }],
+    images: [{ src: "/images/newenglandpatriots-hero.png", w: 2048, h: 1152 }, { src: "/images/chain1.gif", w: 984, h: 56 }, { src: "/images/sports/photos/pats-helmet.gif", w: 502, h: 668 }, { src: "/images/chain2.webp", w: 450, h: 800 }, { src: "/images/chain3.webp", w: 800, h: 800 }],
     videos: byId("new-england-patriots").videos,
   },
   {
@@ -106,7 +106,7 @@ const sportsChapters: Chapter[] = [
     links: [
       { label: "CoinDesk: Chain inks Web3 sponsorship deal with Miami Heat", url: "https://www.coindesk.com/web3/2022/10/31/blockchain-startup-chain-inks-web3-sponsorship-deal-with-miami-heat" },
     ],
-    images: [{ src: "/images/miamiheat-hero.png", w: 2048, h: 1152 }, { src: "/images/chainheat1.gif", w: 1380, h: 64 }, { src: "/images/chainheat2.webp", w: 800, h: 533 }, { src: "/images/chainheat3.webp", w: 800, h: 600 }],
+    images: [{ src: "/images/miamiheat-hero.png", w: 2048, h: 1152 }, { src: "/images/chainheat1.gif", w: 1380, h: 64 }, { src: "/images/sports/photos/heat-court.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/heat-patch.webp", w: 1284, h: 722 }, { src: "/images/sports/photos/heat-scoreboard.webp", w: 1284, h: 838 }, { src: "/images/sports/photos/heat-students.webp", w: 1800, h: 1350 }, { src: "/images/chainheat2.webp", w: 800, h: 533 }, { src: "/images/chainheat3.webp", w: 800, h: 600 }],
     videos: byId("miami-heat").videos,
   },
   {
@@ -134,7 +134,7 @@ const sportsChapters: Chapter[] = [
     ],
     result: "A content series that reached more than a million viewers, a title sponsorship, and two deals closed from the series' partner network.",
     links: [],
-    images: [{ src: "/images/lukkadrivenbydata-hero.png", w: 2048, h: 1152 }, { src: "/images/lukka-driven-1.webp", w: 800, h: 448 }, { src: "/images/lukka-driven-2.webp", w: 800, h: 439 }],
+    images: [{ src: "/images/sports/photos/fe-grid.webp", w: 1800, h: 1013 }, { src: "/images/lukkadrivenbydata-hero.png", w: 2048, h: 1152 }, { src: "/images/sports/photos/fe-car-lukka.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sim-control.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sim-tub.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-behind-scenes.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sponsor-wall.webp", w: 1013, h: 1800 }, { src: "/images/sports/photos/fe-car-room.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-mexico-track.webp", w: 1800, h: 1013 }, { src: "/images/lukka-driven-1.webp", w: 800, h: 448 }, { src: "/images/lukka-driven-2.webp", w: 800, h: 439 }],
     videos: byId("lukka-driven-by-data").videos,
   },
   {
@@ -163,7 +163,7 @@ const sportsChapters: Chapter[] = [
       { label: "Inside World Football: Croatian FA looks to Kadena blockchain deal", url: "https://www.insideworldfootball.com/2025/02/12/croatian-fa-looks-kadena-blockchain-deal-upscale-fan-experience/" },
       { label: "Croatian Football Federation: HNS and Kadena prepare new fan experiences", url: "https://budiponosan.hns-cff.hr/en/news/28963/hns-and-kadena-prepare-new-world-cup-and-euro-fan-experiences-using-ai-and-blockchain" },
     ],
-    images: [{ src: "/images/croatianfootball-hero.png", w: 2048, h: 1152 }, { src: "/images/croatia1.gif", w: 960, h: 90 }, { src: "/images/croatia2.webp", w: 800, h: 450 }],
+    images: [{ src: "/images/croatianfootball-hero.png", w: 2048, h: 1152 }, { src: "/images/croatia1.gif", w: 960, h: 90 }, { src: "/images/sports/photos/cro-boards.webp", w: 1800, h: 1350 }, { src: "/images/sports/photos/cro-corner.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/cro-sleeve.webp", w: 1125, h: 1361 }, { src: "/images/sports/photos/cro-anthem.webp", w: 1800, h: 1350 }, { src: "/images/sports/photos/cro-stadium.webp", w: 1800, h: 1350 }, { src: "/images/croatia2.webp", w: 800, h: 450 }],
     videos: byId("croatian-football").videos,
   },
 ];
@@ -286,7 +286,7 @@ export const featured: CaseStudy[] = [
     period: "2013 to 2025",
     result: "Sports as a business tool, not a logo on a jersey",
     thumb: "/images/sports-tmb.webp",
-    hero: "/images/sports-hero.png",
+    hero: "/images/sports-hero.webp",
     services: ["Partnership strategy", "Negotiation and licensing", "Activation", "Content", "Business development"],
     stats: [],
     overview: [
@@ -328,13 +328,13 @@ export const featured: CaseStudy[] = [
       { name: "Re/Max World Long Drive", src: "/images/sports/remax-white.png" },
     ],
     alsoWork: [
-      { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Conversations about using blockchain for fan engagement. A deal never closed." },
+      { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Conversations about using blockchain for fan engagement. A deal never closed.", imgs: [{ src: "/images/sports/photos/rb-garage.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/rb-max.webp", w: 1800, h: 1800 }] },
       { name: "McLaren F1", org: "Through CAA", goal: "Global activation events for one of their partners." },
-      { name: "Chicago White Sox stadium naming rights", org: "U.S. Cellular", goal: "Tasked with creating unique activation ideas for the stadium naming rights partnership." },
-      { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth sports surprise and delight activation." },
-      { name: "NBA and the Oklahoma City Thunder", org: "U.S. Cellular", goal: "A pre game playoff 360 degree video on the court, streamed live." },
-      { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Sponsored both players and used them across every channel: TV, radio, local and regional, out of home, social, fan engagement and surprise and delight, plus a Reddit AMA from the woods on the U.S. Cellular network to prove the product works in the middle of anywhere." },
-      { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "Sponsor of the Cornhuskers, with on site activations and surprise and delight events at and inside the stadium." },
+      { name: "Chicago White Sox stadium naming rights", org: "U.S. Cellular", goal: "Tasked with creating unique activation ideas for the stadium naming rights partnership.", imgs: [{ src: "/images/sports/photos/whitesox.webp", w: 1800, h: 1344 }] },
+      { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth sports surprise and delight activation.", imgs: [{ src: "/images/sports/photos/brewers.webp", w: 1080, h: 608 }] },
+      { name: "NBA and the Oklahoma City Thunder", org: "U.S. Cellular", goal: "A pre game playoff 360 degree video on the court, streamed live.", imgs: [{ src: "/images/sports/photos/thunder.webp", w: 1080, h: 608 }] },
+      { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Sponsored both players and used them across every channel: TV, radio, local and regional, out of home, social, fan engagement and surprise and delight, plus a Reddit AMA from the woods on the U.S. Cellular network to prove the product works in the middle of anywhere.", imgs: [{ src: "/images/sports/photos/westbrook.webp", w: 605, h: 369 }] },
+      { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "Sponsor of the Cornhuskers, with on site activations and surprise and delight events at and inside the stadium.", imgs: [{ src: "/images/sports/photos/nebraska.webp", w: 1080, h: 760 }] },
       { name: "NFL and the Green Bay Packers", org: "U.S. Cellular", goal: "Preliminary partnership activation work. The deal closed after I left." },
       { name: "PGA Tour and Re/Max World Long Drive", org: "Excel (Zero Friction Golf Tees)", goal: "Official golf tee of the Re/Max World Long Drive Championship, with a PGA Tour rep, event presence, player sponsorships, licensing deals, TV coverage and commercial spots." },
     ],
