@@ -352,7 +352,7 @@ export const featured: CaseStudy[] = [
       { name: "Nebraska Cornhuskers", src: "/images/sports/nebraska-white.png" },
       { name: "Green Bay Packers", src: "/images/sports/green-bay-packers-white.png" },
       { name: "PGA Tour", src: "/images/sports/pga-tour-white.png" },
-      { name: "Re/Max World Long Drive", src: "/images/sports/remax-white.png" },
+      { name: "Re/Max World Long Drive Championship", src: "/images/sports/remax-white.png" },
     ],
     credits: "McLaren photo by Timfilbert, CC BY-SA 4.0, via Wikimedia Commons.",
     alsoWork: [
