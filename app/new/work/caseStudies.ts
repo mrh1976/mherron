@@ -67,13 +67,13 @@ const sportsChapters: Chapter[] = [
     ],
     story: [
       "Chain was a blockchain company most fans had never heard of. The Kraft Group owns one of the most recognizable franchises in professional sports, along with the New England Revolution, Gillette Stadium and the Patriot Place retail and entertainment district.",
-      "I negotiated the partnership with Kraft Sports + Entertainment and built the activation plan: premium brand storytelling, stadium presence and fan facing campaign moments that connected blockchain technology to the game day experience. The relationship also did something no sponsorship line item shows. It put Chain in front of the people who helped close the Tiffany & Co. deal.",
+      "I negotiated the partnership with Kraft Sports + Entertainment and built the activation plan: premium brand storytelling, stadium presence and fan facing campaign moments that connected blockchain technology to the game day experience. The relationships built through the partnership also helped close the NFTiff project with Tiffany & Co.",
     ],
     did: [
       "Negotiated a multi year deal that covered the Patriots, the Revolution, Gillette Stadium and Patriot Place under one agreement",
       "Produced branded content and announcement assets for digital and live environments",
       "Built stadium presence and fan campaigns that gave supporters something to do, not just something to see",
-      "Used the relationship to help close the Tiffany & Co. deal",
+      "Leveraged the partnership relationship to help close the NFTiff project with Tiffany & Co.",
     ],
     result: "A multi year partnership with one of the most recognizable franchises in sports, and the relationship behind the Tiffany deal.",
     links: [
