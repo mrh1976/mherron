@@ -366,14 +366,14 @@ export const featured: CaseStudy[] = [
       { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Two NBA stars, one brand story. We sponsored both and put them to work across every channel: television, radio, local and regional, out of home, social, fan engagement and surprise and delight. A Reddit AMA from the woods, on the U.S. Cellular network, proved the product works in the middle of nowhere, and it caught SportsCenter's attention.", imgs: [{ src: "/images/sports/photos/westbrook-team.webp", w: 1056, h: 594 }] },
       { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "As a Cornhuskers sponsor, we turned the stadium into a stage for on site activations and surprise and delight moments for fans.", imgs: [{ src: "/images/sports/photos/nebraska.webp", w: 1080, h: 760 }] },
       { name: "NFL and the Green Bay Packers", org: "U.S. Cellular", goal: "Shaped the early activation strategy for a U.S. Cellular partnership with the Packers.", imgs: [{ src: "/images/sports/photos/packers.webp", w: 1600, h: 1067 }] },
-      { name: "PGA Tour and Re/Max World Long Drive", org: "Excel (Zero Friction Golf Tees)", goal: "Through Zero Friction Golf Tees, the official golf tee of the Re/Max World Long Drive Championship, I worked inside the professional golf ecosystem: a PGA Tour rep, event presence, player sponsorships, licensing deals, television coverage and commercial spots.", imgs: [{ src: "/images/sports/photos/longdrive.webp", w: 1600, h: 1063 }] },
+      { name: "PGA Tour and Re/Max World Long Drive", org: "Excel Golf Products (Zero Friction Golf Tees)", goal: "Through Zero Friction Golf Tees, the official golf tee of the Re/Max World Long Drive Championship, I worked inside the professional golf ecosystem: a PGA Tour rep, event presence, player sponsorships, licensing deals, television coverage and commercial spots.", imgs: [{ src: "/images/sports/photos/longdrive.webp", w: 1600, h: 1063 }] },
     ],
   },
   {
     slug: "zero-friction-golf-tees",
     title: "Zero Friction Golf Tees",
     category: "Inventor & Brand Builder",
-    client: "Excel Golf Tee and Zero Friction Golf Tees",
+    client: "Excel Golf Products (formerly Excel Golf Tee)",
     role: "Inventor and brand builder",
     period: "20+ years, still sold today",
     result: "40x profit growth in two years",
@@ -395,7 +395,7 @@ export const featured: CaseStudy[] = [
     approach: [
       {
         t: "Question the oldest product on the course",
-        d: "USGA equipment rules prohibit a tee that unduly influences the movement of the ball. My hypothesis was that the traditional wooden tee already did. At impact the ball flattens into an egg shape, and every golfer has seen the front lip of a wooden tee snap off on a good drive. If the ball can break the tee, the tee is pushing back on the ball.",
+        d: "The USGA's equipment rules (Rule 6.2 of the Equipment Rules today) say a tee must not unduly influence the movement of the ball. My hypothesis was that the traditional wooden tee already did. At impact the ball flattens into an egg shape, and every golfer has seen the front lip of a wooden tee snap off on a good drive. If the ball can break the tee, the tee is pushing back on the ball.",
       },
       {
         t: "Build it, then prove it",
@@ -424,7 +424,7 @@ export const featured: CaseStudy[] = [
       "Winner and runner up on the PGA Tour both used the tee in its first week",
       "Created the performance tee category, with competitors following with similar products",
       "Played by thousands of professional golfers, and still the winningest non wooden tee in PGA Tour history",
-      "Still sold today, with the original design intact after more than 20 years",
+      "Still sold today with the original design intact after more than 20 years, and the brand has since grown into Zero Friction Golf, with balls and gloves alongside the tee",
     ],
     gallery: [],
     videos: [],
