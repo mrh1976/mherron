@@ -387,11 +387,11 @@ export const featured: CaseStudy[] = [
       { v: "Week 1", l: "Winner and runner up on the PGA Tour both teed up with it" },
     ],
     overview: [
-      "In a category as old as the game, I found a flaw nobody had questioned and built a business around it. Zero Friction Golf Tees started as a joke over lunch. It became a patented product, a new category and the winningest non wooden tee in PGA Tour history, and it grew profit 40x in two years.",
+      "In a category as old as the game, I found a flaw nobody had questioned and built a business around it. Zero Friction Golf Tees started as a joke over lunch. It became a patented product, the one that created the performance tee category, and the winningest non wooden tee in PGA Tour history. Profit grew 40x in two years, and every competitor that followed was chasing what we built.",
       "I was working at Excel Golf Tee, then the second largest golf tee manufacturer in the United States. At lunch, one of our distributors mentioned a product he had started carrying, a golf glove with a magnet in it that the USGA had ruled non conforming. We laughed about making a tee that could not pass USGA standards. Back at the office, the joke turned into research.",
     ],
     challenge:
-      "A golf tee is the most commoditized product in golf: a sliver of wood, sold by the bag, with no reason to choose one over another. The challenge was to find a real, provable difference, then prove it to the people who test equipment, the players who make a living on it and the buyers who decide what reaches the shelf.",
+      "Most golfers cannot remember the last time they bought a golf tee. In an industry where every driver, ball and glove arrived with a technology story, the tee had none: a sliver of wood, sold by the bag, with no reason to choose one over another. A few alternative tees existed, but they were novelties. The challenge was to find a real, provable difference, then prove it to the people who test equipment, the players who make a living on it and the buyers who decide what reaches the shelf.",
     approach: [
       {
         t: "Question the oldest product on the course",
@@ -413,11 +413,16 @@ export const featured: CaseStudy[] = [
         t: "Let the proof scale",
         d: "Thousands of professional golfers around the world put it in play. Zero Friction still holds the record as the winningest non wooden golf tee in PGA Tour history.",
       },
+      {
+        t: "Create the category, and let the market follow",
+        d: "The alternative tees that came before us were gimmicks. Zero Friction gave the category a credible technology story and pushed it into its next phase. Within a few years, competitors were rushing out similar tees to keep up. We turned a commodity most golfers never think about into one of the most talked about products in golf.",
+      },
     ],
     outcomes: [
       "40x profit growth in two years",
       "4 yards longer and 5 yards tighter dispersion than a wooden tee, independently tested at a 100 mph swing speed",
       "Winner and runner up on the PGA Tour both used the tee in its first week",
+      "Created the performance tee category, with competitors following with similar products",
       "Played by thousands of professional golfers, and still the winningest non wooden tee in PGA Tour history",
       "Still sold today, with the original design intact after more than 20 years",
     ],
