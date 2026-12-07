@@ -119,8 +119,9 @@ const sportsChapters: Chapter[] = [
     rows: [
       [{ src: "/images/sports/photos/heat-partner.webp", w: 1400, h: 700 }],
       [{ src: "/images/chainheat1.gif", w: 1380, h: 64 }],
-      [{ src: "/images/sports/photos/heat-court.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/heat-haslem.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/heat-scoreboard.webp", w: 1284, h: 838, ar: 1.5 }],
-      [{ src: "/images/chainheat2.webp", w: 800, h: 533, ar: 1.5 }, { src: "/images/sports/photos/heat-students.webp", w: 1800, h: 1350, ar: 1.5 }],
+      [{ src: "/images/sports/photos/heat-warmup-tee.webp", w: 1200, h: 1200 }, { src: "/images/sports/photos/heat-warmup-hoodie.webp", w: 1200, h: 600 }],
+      [{ src: "/images/sports/photos/heat-court.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/heat-haslem.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/heat-smile.webp", w: 739, h: 415 }],
+      [{ src: "/images/sports/photos/heat-scoreboard.webp", w: 1284, h: 838, ar: 1.5 }, { src: "/images/chainheat2.webp", w: 800, h: 533, ar: 1.5 }, { src: "/images/sports/photos/heat-students.webp", w: 1800, h: 1350, ar: 1.5 }],
     ],
     videos: byId("miami-heat").videos,
   },
