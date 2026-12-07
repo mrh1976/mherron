@@ -317,7 +317,7 @@ export const featured: CaseStudy[] = [
     services: ["Partnership strategy", "Negotiation and licensing", "Activation", "Content", "Business development"],
     stats: [],
     overview: [
-      "Across more than a decade and five companies, I have used sports to solve business problems, working with dozens of teams, leagues, federations and athletes. A logo on a jersey was never the point. Every partnership started with a question: who do we need to be in a room with, where is our audience already paying attention, and what do we need people to do once they see us?",
+      "Across two decades and multiple companies, I have used sports to solve business problems, working with dozens of teams, leagues, federations and athletes. A logo on a jersey was never the point. Every partnership started with a question: who do we need to be in a room with, where is our audience already paying attention, and what do we need people to do once they see us?",
       "Sometimes the answer was business development: choose the team or league whose existing partners are the companies you want to work with, then use the deal to get in front of them. Sometimes it was audience, meeting a community where it already gathers. Sometimes it was a hard conversion goal, like wallet connects and app downloads. And sometimes it was content and access, athletes, events and moments that tell a story no ad could.",
     ],
     challenge:
