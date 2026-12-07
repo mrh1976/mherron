@@ -360,27 +360,6 @@ export default function Sections() {
           </Link>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="border-t border-white/10 bg-[#080e1a]">
-        <div className={`${wrap} flex flex-col gap-8 py-10 lg:flex-row lg:items-center lg:justify-between`}>
-          <div>
-            <p className="flex items-center gap-4">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-10 w-auto" />
-              <span className="h-7 w-px bg-white/25" />
-              <span className="text-[14px] font-medium uppercase tracking-[0.22em]">Michael Herron</span>
-            </p>
-            <p className="mt-3 text-[14px] text-white/70">©2026 Michael Herron LLC <span className="mx-2 text-white/30">|</span> Chicago, IL</p>
-          </div>
-          <nav className="flex flex-wrap items-center gap-x-8 gap-y-4">
-            {[["Services", "#services"], ["Work", "#work"], ["Experience", "/new/experience"], ["About", "#about"]].map(([l, h]) => (
-              <Link key={l} href={h} className="text-[16px] transition-colors hover:text-[#e8a838]">{l}</Link>
-            ))}
-            <Link href="#contact" className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]" style={{ borderColor: GOLD, color: GOLD }}>Let’s Talk</Link>
-          </nav>
-        </div>
-      </footer>
     </>
   );
 }

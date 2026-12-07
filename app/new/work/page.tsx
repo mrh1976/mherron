@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { featured, more } from "./caseStudies";
-import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, SiteFooter, SiteHeader, wrap } from "../chrome";
+import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../chrome";
 
 export const metadata: Metadata = {
   title: "Work | Michael Herron",
@@ -13,7 +13,6 @@ export const metadata: Metadata = {
 export default function WorkIndex() {
   return (
     <main className="text-white" style={{ background: NAVY }}>
-      <SiteHeader active="work" />
 
       <section className="border-b border-white/10">
         <div className={`${wrap} grid gap-8 pb-14 pt-14 lg:grid-cols-[1.3fr_1fr] lg:items-end lg:pb-20 lg:pt-20`}>
@@ -88,7 +87,6 @@ export default function WorkIndex() {
       </section>
 
       <CtaBand title="Have something like this in mind?" text="Tell me what you are trying to move and I will tell you where I would start." />
-      <SiteFooter />
     </main>
   );
 }

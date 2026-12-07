@@ -25,48 +25,12 @@ export function Eyebrow({ children }: { children: React.ReactNode }) {
 /* Navigation map.
    Anchors (#...) live on the homepage, so from inner pages they must be /new#...
    Work and Experience are real pages. */
-const links = [
+export const links = [
   { label: "Services", href: "/new#services", key: "services" },
   { label: "Work", href: "/new/work", key: "work" },
   { label: "Experience", href: "/new/experience", key: "experience" },
   { label: "About", href: "/new#about", key: "about" },
 ];
-
-export function SiteHeader({ active }: { active?: "work" | "experience" }) {
-  return (
-    <header className="border-b border-white/10 bg-[#0a1220]">
-      <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-5 lg:px-12 lg:py-6">
-        <Link href="/new" className="flex items-center gap-4" aria-label="Michael Herron home">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-12 w-auto" />
-          <span className="h-8 w-px bg-white/25" />
-          <span className="hidden text-[14px] font-medium uppercase tracking-[0.22em] sm:inline">Michael Herron</span>
-        </Link>
-        <nav className="flex items-center gap-10">
-          <ul className="hidden items-center gap-10 lg:flex">
-            {links.map((n) => (
-              <li key={n.label}>
-                <Link
-                  href={n.href}
-                  className={`text-[17px] transition-colors hover:text-[#e8a838] ${active === n.key ? "text-[#e8a838]" : ""}`}
-                >
-                  {n.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <Link
-            href="/new#contact"
-            className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
-            style={{ borderColor: GOLD, color: GOLD }}
-          >
-            Let’s Talk
-          </Link>
-        </nav>
-      </div>
-    </header>
-  );
-}
 
 export function ExecBand() {
   return (

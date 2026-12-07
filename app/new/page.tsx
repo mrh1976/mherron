@@ -5,13 +5,6 @@ import Sections from "./Sections";
 const NAVY = "#0a1220";
 const GOLD = "#e8a838";
 
-const nav = [
-  { label: "Services", href: "#services" },
-  { label: "Work", href: "#work" },
-  { label: "Experience", href: "/new/experience" },
-  { label: "About", href: "#about" },
-];
-
 const stats = [
   { value: "$200M → $1.3B+", label: "Lukka valuation in ten months" },
   { value: "~$178M", label: "Raised across three funding rounds" },
@@ -31,37 +24,9 @@ function Arrow() {
 export default function NewHome() {
   return (
     <main className="text-white" style={{ background: NAVY }}>
-      {/* Nav */}
-      <header className="absolute inset-x-0 top-0 z-30 bg-[#0a1220]">
-        <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-6 lg:px-12 lg:py-8">
-          <Link href="/new" className="flex items-center gap-4" aria-label="Michael Herron home">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-12 w-auto" />
-            <span className="h-8 w-px bg-white/25" />
-            <span className="hidden text-[14px] font-medium uppercase tracking-[0.22em] sm:inline">Michael Herron</span>
-          </Link>
-          <nav className="flex items-center gap-10">
-            <ul className="hidden items-center gap-10 lg:flex">
-              {nav.map((n) => (
-                <li key={n.label}>
-                  <Link href={n.href} className="text-[17px] transition-colors hover:text-[#e8a838]">{n.label}</Link>
-                </li>
-              ))}
-            </ul>
-            <Link
-              href="#contact"
-              className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
-              style={{ borderColor: GOLD, color: GOLD }}
-            >
-              Let’s Talk
-            </Link>
-          </nav>
-        </div>
-      </header>
-
       {/* Hero */}
       <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute inset-y-0 right-0 top-20 w-full lg:top-28 lg:w-[56%]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[56%]">
           <Image
             src="/images/mike-herron-office.webp"
             alt="Michael Herron"
@@ -76,7 +41,7 @@ export default function NewHome() {
           <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1220] to-transparent" />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-[1280px] px-6 pb-16 pt-36 lg:px-12 lg:pb-20 lg:pt-44">
+        <div className="relative z-10 mx-auto max-w-[1280px] px-6 pb-16 pt-14 lg:px-12 lg:pb-20 lg:pt-20">
           <p className="mb-6 text-[13px] font-semibold uppercase tracking-[0.2em] sm:text-[15px]" style={{ color: GOLD }}>
             Marketing Leadership <span className="mx-2">•</span> Strategic Advisory <span className="mx-2">•</span> AI Integration
           </p>

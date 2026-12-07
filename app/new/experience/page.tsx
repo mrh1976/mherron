@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { jobs, earlier, strengths, education } from "./jobs";
-import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, SiteFooter, SiteHeader, wrap } from "../chrome";
+import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../chrome";
 
 export const metadata: Metadata = {
   title: "Executive Experience | Michael Herron",
@@ -41,7 +41,6 @@ const logoFor = (id: string) => (["kadena", "chain", "lukka", "fusion92", "mcs",
 export default function ExperiencePage() {
   return (
     <main className="text-white" style={{ background: NAVY }}>
-      <SiteHeader active="experience" />
 
       {/* Hero */}
       <section className="border-b border-white/10">
@@ -188,7 +187,6 @@ export default function ExperiencePage() {
       </section>
 
       <CtaBand title="Hiring a marketing leader?" text="Send me the role and what success looks like in the first year. I will tell you honestly whether I am the right person." button="Let's Talk" />
-      <SiteFooter />
     </main>
   );
 }

@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allCaseStudies, getCaseStudy, featured } from "../caseStudies";
-import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, SiteFooter, SiteHeader, wrap } from "../../chrome";
+import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../../chrome";
 
 export function generateStaticParams() {
   return allCaseStudies.map((c) => ({ slug: c.slug }));
@@ -41,7 +41,6 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
   return (
     <main className="text-white" style={{ background: NAVY }}>
-      <SiteHeader active="work" />
 
       {/* Hero */}
       <section className="border-b border-white/10">
@@ -429,7 +428,6 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       </section>
 
       <CtaBand title="Want results like these?" text="Tell me what you are trying to move and I will tell you where I would start. I reply within one business day." />
-      <SiteFooter />
     </main>
   );
 }
