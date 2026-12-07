@@ -44,7 +44,7 @@ export type CaseStudy = {
   playbook?: Step[];
   logos?: { name: string; src?: string }[];
   logosTitle?: string;
-  alsoWork?: { name: string; org: string; goal: string; imgs?: Img[] }[];
+  alsoWork?: { name: string; org: string; goal: string; imgs?: Img[]; /** YouTube id, shown in place of photos */ video?: string }[];
   /** Small attribution line shown under the partner cards (licensed stock photos) */
   credits?: string;
   /** Sections that currently hold placeholder copy and need real content */
@@ -359,7 +359,7 @@ export const featured: CaseStudy[] = [
       { name: "CAA / McLaren F1", org: "Global activation events", goal: "Brought one of McLaren's partners to life through a series of activation events around the world.", imgs: [{ src: "/images/sports/photos/mclaren.webp", w: 1600, h: 1067 }] },
       { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Opened conversations with Formula 1 and Oracle Red Bull Racing about using blockchain to deepen fan engagement.", imgs: [{ src: "/images/sports/photos/rb-garage.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/rb-max.webp", w: 1800, h: 1800 }] },
       { name: "Chicago White Sox stadium naming rights", org: "U.S. Cellular", goal: "U.S. Cellular held the naming rights to a stadium in a market it no longer served. I developed original activation concepts to keep a major asset delivering value.", imgs: [{ src: "/images/sports/photos/whitesox.webp", w: 1800, h: 1344 }] },
-      { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth baseball surprise and delight activation with MLB and the Brewers, built around the community and captured on video.", imgs: [{ src: "/images/sports/photos/brewers.webp", w: 1080, h: 608 }] },
+      { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth baseball surprise and delight activation with MLB and the Brewers, built around the community and captured on video.", video: "4625JJ-h0rw" },
       { name: "NBA and the Oklahoma City Thunder", org: "U.S. Cellular", goal: "A live, pre game 360 degree video shot on the court before an NBA playoff game and streamed to fans in real time.", imgs: [{ src: "/images/sports/photos/thunder.webp", w: 1080, h: 608 }] },
       { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Two NBA stars, one brand story. We sponsored both and put them to work across every channel: television, radio, local and regional, out of home, social, fan engagement and surprise and delight. A Reddit AMA from the woods, on the U.S. Cellular network, proved the product works in the middle of nowhere, and it caught SportsCenter's attention.", imgs: [{ src: "/images/sports/photos/westbrook-team.webp", w: 1080, h: 810 }, { src: "/images/sports/photos/westbrook.webp", w: 605, h: 369 }] },
       { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "As a Cornhuskers sponsor, we turned the stadium into a stage for on site activations and surprise and delight moments for fans.", imgs: [{ src: "/images/sports/photos/nebraska.webp", w: 1080, h: 760 }] },
