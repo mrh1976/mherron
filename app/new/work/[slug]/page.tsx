@@ -268,32 +268,33 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                   </div>
                 </div>
 
-                {(() => {
-                  const wide = ch.images.filter((m) => m.w / m.h >= 4);
-                  const rest = ch.images.filter((m) => m.w / m.h < 4);
-                  const [lead, ...others] = rest;
-                  const frame = "overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]";
-                  const pic = (m: (typeof rest)[number], sizes: string, priority = false) => (
-                    <Image src={m.src} alt={`${ch.name} visual`} width={m.w} height={m.h} sizes={sizes} priority={priority} unoptimized={m.src.endsWith(".gif")} className="h-auto w-full" />
-                  );
-                  return (
-                    <div className="mt-14 space-y-5">
-                      {lead && <div className={frame}>{pic(lead, "(min-width:1280px) 1184px, 100vw")}</div>}
-                      {wide.map((m) => (
-                        <div key={m.src} className={frame}>{pic(m, "(min-width:1280px) 1184px, 100vw")}</div>
-                      ))}
-                      {others.length > 0 && (
-                        <ul className="gap-5 sm:columns-2">
-                          {others.map((m) => (
-                            <li key={m.src} className={`${frame} mb-5 break-inside-avoid`}>
-                              <Image src={m.src} alt={`${ch.name} visual`} width={m.w} height={m.h} sizes="(min-width:640px) 580px, 100vw" unoptimized={m.src.endsWith(".gif")} className="h-auto w-full" />
-                            </li>
-                          ))}
-                        </ul>
-                      )}
+                <div className="mt-14 space-y-5">
+                  {ch.rows.map((row, ri) => (
+                    <div key={ri} className="flex flex-col gap-5 sm:flex-row">
+                      {row.map((m) => {
+                        const ar = m.ar ?? m.w / m.h;
+                        return (
+                          <div
+                            key={m.src}
+                            style={{ aspectRatio: ar, ["--ar" as string]: ar }}
+                            className="relative w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e] sm:w-auto sm:[flex:var(--ar)_1_0%]"
+                          >
+                            <Image
+                              src={m.src}
+                              alt={`${ch.name} visual`}
+                              fill
+                              sizes={row.length > 1 ? "(min-width:1024px) 590px, 100vw" : "(min-width:1280px) 1184px, 100vw"}
+                              priority={ri === 0}
+                              unoptimized={m.src.endsWith(".gif")}
+                              className="object-cover"
+                              style={m.pos ? { objectPosition: m.pos } : undefined}
+                            />
+                          </div>
+                        );
+                      })}
                     </div>
-                  );
-                })()}
+                  ))}
+                </div>
 
                 {ch.videos.length > 0 && (
                   <ul className={`mt-5 grid gap-5 ${ch.videos.length === 1 ? "" : ch.videos.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
@@ -336,6 +337,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                 </li>
               ))}
             </ul>
+            {c.credits && <p className="mt-6 text-[12px] text-white/35">{c.credits}</p>}
           </div>
         </section>
       )}

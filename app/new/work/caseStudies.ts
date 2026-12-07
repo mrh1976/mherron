@@ -2,7 +2,7 @@ import { projects } from "@/content/projectsData";
 
 export type Stat = { v: string; l: string };
 export type Step = { t: string; d: string };
-export type Img = { src: string; w: number; h: number };
+export type Img = { src: string; w: number; h: number; /** displayed aspect ratio (crops the photo) */ ar?: number; /** object-position for the crop */ pos?: string };
 export type Chapter = {
   id: string;
   name: string;
@@ -14,7 +14,8 @@ export type Chapter = {
   did: string[];
   result: string;
   links?: { label: string; url: string }[];
-  images: Img[];
+  /** Photos laid out in rows; images in a row share one height and fill the width */
+  rows: Img[][];
   videos: string[];
 };
 export type PressItem = { outlet: string; headline: string; url: string; date: string; tier?: "top" };
@@ -44,6 +45,8 @@ export type CaseStudy = {
   logos?: { name: string; src?: string }[];
   logosTitle?: string;
   alsoWork?: { name: string; org: string; goal: string; imgs?: Img[] }[];
+  /** Small attribution line shown under the partner cards (licensed stock photos) */
+  credits?: string;
   /** Sections that currently hold placeholder copy and need real content */
   filler?: string[];
 };
@@ -60,17 +63,17 @@ const sportsChapters: Chapter[] = [
     stats: [
       { v: "Multi year", l: "Official Web3 and blockchain partner" },
       { v: "4", l: "Properties: Patriots, Revolution, Gillette Stadium, Patriot Place" },
-      { v: "Tiffany", l: "Deal opened and closed through this relationship" },
+      { v: "1", l: "Deal closed through this relationship" },
     ],
     story: [
       "Chain was a blockchain company most fans had never heard of. The Kraft Group owns one of the most recognizable franchises in professional sports, along with the New England Revolution, Gillette Stadium and the Patriot Place retail and entertainment district.",
-      "I negotiated the partnership with Kraft Sports + Entertainment and built the activation plan: premium brand storytelling, stadium presence and fan facing campaign moments that connected blockchain technology to the game day experience.",
+      "I negotiated the partnership with Kraft Sports + Entertainment and built the activation plan: premium brand storytelling, stadium presence and fan facing campaign moments that connected blockchain technology to the game day experience. The relationship also did something no sponsorship line item shows. It put Chain in front of the people who helped close the Tiffany & Co. deal.",
     ],
     did: [
       "Negotiated a multi year deal that covered the Patriots, the Revolution, Gillette Stadium and Patriot Place under one agreement",
       "Produced branded content and announcement assets for digital and live environments",
       "Built stadium presence and fan campaigns that gave supporters something to do, not just something to see",
-      "Used the relationship to help open and close the Tiffany & Co. deal",
+      "Used the relationship to help close the Tiffany & Co. deal",
     ],
     result: "A multi year partnership with one of the most recognizable franchises in sports, and the relationship behind the Tiffany deal.",
     links: [
@@ -78,7 +81,12 @@ const sportsChapters: Chapter[] = [
       { label: "Chain becomes official Web3 sponsor of the Patriots", url: "https://www.cryptotimes.io/chain-becomes-official-web3-sponsor-of-nfls-new-england-patriots/" },
       { label: "Revolution names Chain official blockchain and Web3 sponsor", url: "https://blockchain.news/news/new-england-revolution-teams-up-with-chain-as-official-blockchain-and-web3-sponsor" },
     ],
-    images: [{ src: "/images/newenglandpatriots-hero.png", w: 2048, h: 1152 }, { src: "/images/chain1.gif", w: 984, h: 56 }, { src: "/images/sports/photos/pats-helmet.gif", w: 502, h: 668 }, { src: "/images/chain2.webp", w: 450, h: 800 }, { src: "/images/chain3.webp", w: 800, h: 800 }],
+    rows: [
+      [{ src: "/images/newenglandpatriots-hero.png", w: 2048, h: 1152 }],
+      [{ src: "/images/chain1.gif", w: 984, h: 56 }],
+      [{ src: "/images/sports/photos/pats-helmet.gif", w: 502, h: 668 }, { src: "/images/chain2.webp", w: 450, h: 800, ar: 502 / 668, pos: "50% 0%" }],
+      [{ src: "/images/chain3.webp", w: 800, h: 800, ar: 16 / 9, pos: "50% 38%" }],
+    ],
     videos: byId("new-england-patriots").videos,
   },
   {
@@ -86,27 +94,34 @@ const sportsChapters: Chapter[] = [
     name: "Miami Heat",
     org: "Chain Global",
     period: "2022",
-    kicker: "The first brand to license the logo on the shooting shirt, and a new kind of inventory for the NBA.",
+    kicker: "Miami was the home base of the blockchain boom, so we built a partnership around the community, not just the logo.",
     stats: [
-      { v: "First", l: "Brand to license the logo on the shooting shirt" },
-      { v: "NBA", l: "Approval secured for a placement nobody had requested" },
-      { v: "Exclusive", l: "Web3 and blockchain infrastructure partner" },
+      { v: "First", l: "Brand with its logo on the Heat's shooting shirts and warm ups" },
+      { v: "Global", l: "Warm ups sold through NBA outlets, logo included, just like the jerseys" },
+      { v: "101", l: "Blockchain education series for Heat fans" },
     ],
     story: [
-      "Every brand wants the jersey. I went after the shooting shirt, the warm up top players wear on camera before every game. Chain became the first brand to license the logo there, which meant getting approval from the NBA for a placement no one had asked for before.",
-      "It created a new sales opportunity for the league, since not every team offers that inventory, and it made Chain the Heat's exclusive Web3 and blockchain infrastructure partner. Around it I built a program for the community, with local schools, STEM and charitable initiatives.",
+      "When we looked at the Heat, the crypto and blockchain industry was booming and Miami was its home base. It was the right city, with the right audience and the right companies, for a brand that wanted to be part of that community.",
+      "The negotiation started where most do, with the jersey. We wanted the visibility without the jersey price tag, so we asked about the shooting shirt and warm ups instead, the apparel players wear on camera before every game. The Heat recognized it was a first and took it to the NBA, which approved it. The same warm ups then sold globally through NBA outlets with the Chain logo on them, just like the jerseys.",
+      "The apparel opened the door, and the real work happened around it. We ran events, in arena signage and virtual in game logo placement, built a Blockchain 101 education series to explain the technology to Heat fans, worked alongside local blockchain businesses and partnered with local organizations to celebrate kids in STEM.",
     ],
     did: [
-      "Identified the shooting shirt as inventory the brand could own and took it to the NBA for approval",
-      "Launched with announcement content and in game content across the Heat's channels",
-      "Ran in stadium jumbotron signage for ticket giveaways",
-      "Brought students and families into the experience through school and STEM programs",
+      "Negotiated a first of its kind logo placement on the Heat's shooting shirts and warm ups and took it through NBA approval",
+      "Put the brand on warm up apparel sold globally through NBA outlets",
+      "Activated in the arena with signage, virtual in game logo placement and fan events",
+      "Built a Blockchain 101 education series that taught Heat fans what the technology does",
+      "Worked with local blockchain businesses and with organizations celebrating kids in STEM",
     ],
-    result: "A trend started, and a new sales opportunity created for the NBA.",
+    result: "A first for the NBA, and a partnership built around Miami's blockchain community and the fans who were just learning about it.",
     links: [
       { label: "CoinDesk: Chain inks Web3 sponsorship deal with Miami Heat", url: "https://www.coindesk.com/web3/2022/10/31/blockchain-startup-chain-inks-web3-sponsorship-deal-with-miami-heat" },
     ],
-    images: [{ src: "/images/miamiheat-hero.png", w: 2048, h: 1152 }, { src: "/images/chainheat1.gif", w: 1380, h: 64 }, { src: "/images/sports/photos/heat-court.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/heat-patch.webp", w: 1284, h: 722 }, { src: "/images/sports/photos/heat-scoreboard.webp", w: 1284, h: 838 }, { src: "/images/sports/photos/heat-students.webp", w: 1800, h: 1350 }, { src: "/images/chainheat2.webp", w: 800, h: 533 }, { src: "/images/chainheat3.webp", w: 800, h: 600 }],
+    rows: [
+      [{ src: "/images/miamiheat-hero.png", w: 2048, h: 1152 }],
+      [{ src: "/images/chainheat1.gif", w: 1380, h: 64 }],
+      [{ src: "/images/sports/photos/heat-court.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/heat-patch.webp", w: 1284, h: 722, ar: 0.75, pos: "75% 50%" }],
+      [{ src: "/images/sports/photos/heat-scoreboard.webp", w: 1284, h: 838, ar: 1.4 }, { src: "/images/chainheat2.webp", w: 800, h: 533, ar: 1.4 }, { src: "/images/sports/photos/heat-students.webp", w: 1800, h: 1350, ar: 1.4 }],
+    ],
     videos: byId("miami-heat").videos,
   },
   {
@@ -134,7 +149,13 @@ const sportsChapters: Chapter[] = [
     ],
     result: "A content series that reached more than a million viewers, a title sponsorship, and two deals closed from the series' partner network.",
     links: [],
-    images: [{ src: "/images/sports/photos/fe-grid.webp", w: 1800, h: 1013 }, { src: "/images/lukkadrivenbydata-hero.png", w: 2048, h: 1152 }, { src: "/images/sports/photos/fe-car-lukka.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sim-control.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sim-tub.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-behind-scenes.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sponsor-wall.webp", w: 1013, h: 1800 }, { src: "/images/sports/photos/fe-car-room.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-mexico-track.webp", w: 1800, h: 1013 }, { src: "/images/lukka-driven-1.webp", w: 800, h: 448 }, { src: "/images/lukka-driven-2.webp", w: 800, h: 439 }],
+    rows: [
+      [{ src: "/images/sports/photos/fe-grid.webp", w: 1800, h: 1013 }],
+      [{ src: "/images/sports/photos/fe-car-lukka.webp", w: 1800, h: 1013 }, { src: "/images/lukka-driven-1.webp", w: 800, h: 448, ar: 1800 / 1013 }],
+      [{ src: "/images/sports/photos/fe-sim-control.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sim-tub.webp", w: 1800, h: 1013 }],
+      [{ src: "/images/sports/photos/fe-behind-scenes.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/fe-sponsor-wall.webp", w: 1013, h: 1800, ar: 1800 / 1013, pos: "50% 44%" }],
+      [{ src: "/images/lukka-driven-2.webp", w: 800, h: 439, ar: 1800 / 1013 }, { src: "/images/lukkadrivenbydata-hero.png", w: 2048, h: 1152, ar: 1800 / 1013 }],
+    ],
     videos: byId("lukka-driven-by-data").videos,
   },
   {
@@ -163,7 +184,13 @@ const sportsChapters: Chapter[] = [
       { label: "Inside World Football: Croatian FA looks to Kadena blockchain deal", url: "https://www.insideworldfootball.com/2025/02/12/croatian-fa-looks-kadena-blockchain-deal-upscale-fan-experience/" },
       { label: "Croatian Football Federation: HNS and Kadena prepare new fan experiences", url: "https://budiponosan.hns-cff.hr/en/news/28963/hns-and-kadena-prepare-new-world-cup-and-euro-fan-experiences-using-ai-and-blockchain" },
     ],
-    images: [{ src: "/images/croatianfootball-hero.png", w: 2048, h: 1152 }, { src: "/images/croatia1.gif", w: 960, h: 90 }, { src: "/images/sports/photos/cro-boards.webp", w: 1800, h: 1350 }, { src: "/images/sports/photos/cro-corner.webp", w: 1350, h: 1800 }, { src: "/images/sports/photos/cro-sleeve.webp", w: 1125, h: 1361 }, { src: "/images/sports/photos/cro-anthem.webp", w: 1800, h: 1350 }, { src: "/images/sports/photos/cro-stadium.webp", w: 1800, h: 1350 }, { src: "/images/croatia2.webp", w: 800, h: 450 }],
+    rows: [
+      [{ src: "/images/croatianfootball-hero.png", w: 2048, h: 1152 }],
+      [{ src: "/images/croatia1.gif", w: 960, h: 90 }],
+      [{ src: "/images/sports/photos/cro-boards.webp", w: 1800, h: 1350 }, { src: "/images/sports/photos/cro-anthem.webp", w: 1800, h: 1350 }],
+      [{ src: "/images/sports/photos/cro-sleeve.webp", w: 1125, h: 1361 }, { src: "/images/sports/photos/cro-corner.webp", w: 1350, h: 1800, ar: 1125 / 1361, pos: "50% 45%" }],
+      [{ src: "/images/croatia2.webp", w: 800, h: 450, ar: 16 / 9 }, { src: "/images/sports/photos/cro-stadium.webp", w: 1800, h: 1350, ar: 16 / 9, pos: "50% 55%" }],
+    ],
     videos: byId("croatian-football").videos,
   },
 ];
@@ -290,16 +317,16 @@ export const featured: CaseStudy[] = [
     services: ["Partnership strategy", "Negotiation and licensing", "Activation", "Content", "Business development"],
     stats: [],
     overview: [
-      "Over more than a decade, across several companies, I have used sports with dozens of teams, leagues, federations and athletes. The logo on the jersey was never the goal. Every deal started with a business question: who do we need to be in a room with, where is our target market already paying attention, and what do we need people to do once they see us?",
-      "Sometimes the answer was business development. Pick the team or league whose existing partners are the companies you want to work with, then use the deal to get in front of them. Sometimes it was audience, reaching a community in the place it already gathers. Sometimes it was a hard conversion number, such as wallet connects and app downloads. And sometimes it was content, access and proof: athletes, events and moments that tell a story no ad could.",
+      "Across more than a decade and five companies, I have used sports to solve business problems, working with dozens of teams, leagues, federations and athletes. A logo on a jersey was never the point. Every partnership started with a question: who do we need to be in a room with, where is our audience already paying attention, and what do we need people to do once they see us?",
+      "Sometimes the answer was business development: choose the team or league whose existing partners are the companies you want to work with, then use the deal to get in front of them. Sometimes it was audience, meeting a community where it already gathers. Sometimes it was a hard conversion goal, like wallet connects and app downloads. And sometimes it was content and access, athletes, events and moments that tell a story no ad could.",
     ],
     challenge:
       "Most sponsorship money buys visibility and stops there. The work was designing each partnership around one specific business goal, then building the activation, the content and the measurement to match.",
     playbook: [
-      { t: "Open doors with existing partners", d: "Choose the team or league because of who already sponsors it. The Patriots relationship helped open and close Tiffany & Co. The Formula E title sponsorship became a way to close deals with the series' existing partners." },
+      { t: "Open doors with existing partners", d: "Choose the team or league because of who already sponsors it. The Patriots relationship helped close Tiffany & Co., and the Formula E title sponsorship became a way into the series' existing partners." },
       { t: "Reach the market where its attention already is", d: "Put the brand where the target audience is already focused, from Croatian football fans to the motorsport audience around data and simulation." },
       { t: "Drive an action, not an impression", d: "Design the activation around wallet connects, app downloads and new user activations, and measure it that way." },
-      { t: "Create something the league has not sold before", d: "License the asset nobody asked for. At the Heat that meant the shooting shirt, which needed NBA approval and opened a new category of inventory." },
+      { t: "Create something the league has not sold before", d: "Go after the asset nobody asked for. At the Heat that meant the shooting shirt and warm ups, a first that needed NBA approval and gave the league a new kind of inventory to sell." },
       { t: "Use athletes and access as content", d: "Player sponsorships, in arena video, events and AMAs that produce proof and stories a media buy never could." },
       { t: "Show up for the community", d: "Local programs, youth sports and school partnerships that give the brand a reason to be there beyond the signage." },
     ],
@@ -311,32 +338,33 @@ export const featured: CaseStudy[] = [
       { name: "New England Patriots", src: "/images/Pats-white.png" },
       { name: "Miami Heat", src: "/images/sports/miami-heat-white.png" },
       { name: "New England Revolution", src: "/images/sports/new-england-revolution-white.png" },
-      { name: "Croatian Football Federation", src: "/images/sports/hns-croatia-white.png" },
+      { name: "Croatian Football Federation", src: "/images/sports/hns-crest-white.png" },
       { name: "Formula E", src: "/images/sports/formula-e-white.png" },
       { name: "Formula 1", src: "/images/sports/formula-1-white.png" },
       { name: "McLaren", src: "/images/sports/mclaren-white.png" },
-      { name: "Oracle Red Bull Racing" },
+      { name: "Oracle Red Bull Racing", src: "/images/sports/red-bull-racing-white.png" },
       { name: "Chicago White Sox", src: "/images/sports/chicago-white-sox-white.png" },
       { name: "MLB", src: "/images/sports/mlb-white.png" },
-      { name: "Milwaukee Brewers", src: "/images/sports/milwaukee-brewers-white.png" },
+      { name: "Milwaukee Brewers", src: "/images/sports/milwaukee-brewers-roundel-white.png" },
       { name: "NBA", src: "/images/sports/nba-white.png" },
       { name: "Oklahoma City Thunder", src: "/images/sports/okc-thunder-white.png" },
       { name: "NCAA", src: "/images/sports/ncaa-white.png" },
       { name: "Nebraska Cornhuskers", src: "/images/sports/nebraska-white.png" },
       { name: "Green Bay Packers", src: "/images/sports/green-bay-packers-white.png" },
-      { name: "PGA Tour" },
+      { name: "PGA Tour", src: "/images/sports/pga-tour-white.png" },
       { name: "Re/Max World Long Drive", src: "/images/sports/remax-white.png" },
     ],
+    credits: "McLaren photo by Timfilbert, CC BY-SA 4.0, via Wikimedia Commons.",
     alsoWork: [
-      { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Conversations about using blockchain for fan engagement. A deal never closed.", imgs: [{ src: "/images/sports/photos/rb-garage.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/rb-max.webp", w: 1800, h: 1800 }] },
-      { name: "McLaren F1", org: "Through CAA", goal: "Global activation events for one of their partners." },
-      { name: "Chicago White Sox stadium naming rights", org: "U.S. Cellular", goal: "Tasked with creating unique activation ideas for the stadium naming rights partnership.", imgs: [{ src: "/images/sports/photos/whitesox.webp", w: 1800, h: 1344 }] },
-      { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth sports surprise and delight activation.", imgs: [{ src: "/images/sports/photos/brewers.webp", w: 1080, h: 608 }] },
-      { name: "NBA and the Oklahoma City Thunder", org: "U.S. Cellular", goal: "A pre game playoff 360 degree video on the court, streamed live.", imgs: [{ src: "/images/sports/photos/thunder.webp", w: 1080, h: 608 }] },
-      { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Sponsored both players and used them across every channel: TV, radio, local and regional, out of home, social, fan engagement and surprise and delight, plus a Reddit AMA from the woods on the U.S. Cellular network to prove the product works in the middle of anywhere.", imgs: [{ src: "/images/sports/photos/westbrook.webp", w: 605, h: 369 }] },
-      { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "Sponsor of the Cornhuskers, with on site activations and surprise and delight events at and inside the stadium.", imgs: [{ src: "/images/sports/photos/nebraska.webp", w: 1080, h: 760 }] },
-      { name: "NFL and the Green Bay Packers", org: "U.S. Cellular", goal: "Preliminary partnership activation work. The deal closed after I left." },
-      { name: "PGA Tour and Re/Max World Long Drive", org: "Excel (Zero Friction Golf Tees)", goal: "Official golf tee of the Re/Max World Long Drive Championship, with a PGA Tour rep, event presence, player sponsorships, licensing deals, TV coverage and commercial spots." },
+      { name: "CAA / McLaren F1", org: "Global activation events", goal: "Brought one of McLaren's partners to life through a series of activation events around the world.", imgs: [{ src: "/images/sports/photos/mclaren.webp", w: 1600, h: 1067 }] },
+      { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Opened conversations with Formula 1 and Oracle Red Bull Racing about using blockchain to deepen fan engagement.", imgs: [{ src: "/images/sports/photos/rb-garage.webp", w: 1800, h: 1013 }, { src: "/images/sports/photos/rb-max.webp", w: 1800, h: 1800 }] },
+      { name: "Chicago White Sox stadium naming rights", org: "U.S. Cellular", goal: "U.S. Cellular held the naming rights to a stadium in a market it no longer served. I developed original activation concepts to keep a major asset delivering value.", imgs: [{ src: "/images/sports/photos/whitesox.webp", w: 1800, h: 1344 }] },
+      { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth baseball surprise and delight activation with MLB and the Brewers, built around the community and captured on video.", imgs: [{ src: "/images/sports/photos/brewers.webp", w: 1080, h: 608 }] },
+      { name: "NBA and the Oklahoma City Thunder", org: "U.S. Cellular", goal: "A live, pre game 360 degree video shot on the court before an NBA playoff game and streamed to fans in real time.", imgs: [{ src: "/images/sports/photos/thunder.webp", w: 1080, h: 608 }] },
+      { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Two NBA stars, one brand story. We sponsored both and put them to work across every channel: television, radio, local and regional, out of home, social, fan engagement and surprise and delight. A Reddit AMA from the woods, on the U.S. Cellular network, proved the product works in the middle of nowhere, and it caught SportsCenter's attention.", imgs: [{ src: "/images/sports/photos/westbrook.webp", w: 605, h: 369 }] },
+      { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "As a Cornhuskers sponsor, we turned the stadium into a stage for on site activations and surprise and delight moments for fans.", imgs: [{ src: "/images/sports/photos/nebraska.webp", w: 1080, h: 760 }] },
+      { name: "NFL and the Green Bay Packers", org: "U.S. Cellular", goal: "Shaped the early activation strategy for a U.S. Cellular partnership with the Packers.", imgs: [{ src: "/images/sports/photos/packers.webp", w: 1600, h: 1067 }] },
+      { name: "PGA Tour and Re/Max World Long Drive", org: "Excel (Zero Friction Golf Tees)", goal: "Through Zero Friction Golf Tees, the official golf tee of the Re/Max World Long Drive Championship, I worked inside the professional golf ecosystem: a PGA Tour rep, event presence, player sponsorships, licensing deals, television coverage and commercial spots.", imgs: [{ src: "/images/sports/photos/longdrive.webp", w: 1600, h: 1063 }] },
     ],
   },
   {
