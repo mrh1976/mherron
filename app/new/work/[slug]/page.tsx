@@ -325,9 +325,9 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                       <iframe src={`https://www.youtube-nocookie.com/embed/${w.video}`} title={w.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen className="absolute inset-0 h-full w-full" />
                     </div>
                   ) : w.imgs && w.imgs.length > 0 && (
-                    <div className={`grid gap-px bg-white/10 ${w.imgs.length > 1 ? "grid-cols-2" : ""}`}>
+                    <div className={`grid aspect-[16/9] gap-px bg-white/10 ${w.imgs.length > 1 ? "grid-cols-2" : ""}`}>
                       {w.imgs.map((m) => (
-                        <div key={m.src} className={`relative ${w.imgs!.length > 1 ? "aspect-[4/3]" : "aspect-[16/9]"}`}>
+                        <div key={m.src} className="relative h-full">
                           <Image src={m.src} alt={w.name} fill sizes="(min-width:1024px) 380px, (min-width:768px) 50vw, 100vw" className="object-cover" />
                         </div>
                       ))}
