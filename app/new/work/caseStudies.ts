@@ -41,6 +41,8 @@ export type CaseStudy = {
   press?: PressItem[];
   chapters?: Chapter[];
   playbook?: Step[];
+  logos?: { name: string; src?: string }[];
+  logosTitle?: string;
   alsoWork?: { name: string; org: string; goal: string }[];
   /** Sections that currently hold placeholder copy and need real content */
   filler?: string[];
@@ -76,7 +78,7 @@ const sportsChapters: Chapter[] = [
       { label: "Chain becomes official Web3 sponsor of the Patriots", url: "https://www.cryptotimes.io/chain-becomes-official-web3-sponsor-of-nfls-new-england-patriots/" },
       { label: "Revolution names Chain official blockchain and Web3 sponsor", url: "https://blockchain.news/news/new-england-revolution-teams-up-with-chain-as-official-blockchain-and-web3-sponsor" },
     ],
-    images: [{ src: "/images/newenglandpatriots-hero.png", w: 2048, h: 1152 }, { src: "/images/chain1.gif", w: 984, h: 56 }, { src: "/images/chain2.webp", w: 800, h: 450 }, { src: "/images/chain3.webp", w: 800, h: 800 }],
+    images: [{ src: "/images/newenglandpatriots-hero.png", w: 2048, h: 1152 }, { src: "/images/chain1.gif", w: 984, h: 56 }, { src: "/images/chain2.webp", w: 450, h: 800 }, { src: "/images/chain3.webp", w: 800, h: 800 }],
     videos: byId("new-england-patriots").videos,
   },
   {
@@ -304,17 +306,37 @@ export const featured: CaseStudy[] = [
     gallery: [],
     videos: [],
     chapters: sportsChapters,
+    logosTitle: "Teams, leagues and partners I have worked with",
+    logos: [
+      { name: "New England Patriots", src: "/images/Pats-white.png" },
+      { name: "Miami Heat", src: "/images/sports/miami-heat-white.png" },
+      { name: "New England Revolution", src: "/images/sports/new-england-revolution-white.png" },
+      { name: "Croatian Football Federation", src: "/images/sports/hns-croatia-white.png" },
+      { name: "Formula E", src: "/images/sports/formula-e-white.png" },
+      { name: "Formula 1", src: "/images/sports/formula-1-white.png" },
+      { name: "McLaren", src: "/images/sports/mclaren-white.png" },
+      { name: "Oracle Red Bull Racing" },
+      { name: "Chicago White Sox", src: "/images/sports/chicago-white-sox-white.png" },
+      { name: "MLB", src: "/images/sports/mlb-white.png" },
+      { name: "Milwaukee Brewers", src: "/images/sports/milwaukee-brewers-white.png" },
+      { name: "NBA", src: "/images/sports/nba-white.png" },
+      { name: "Oklahoma City Thunder", src: "/images/sports/okc-thunder-white.png" },
+      { name: "NCAA", src: "/images/sports/ncaa-white.png" },
+      { name: "Nebraska Cornhuskers", src: "/images/sports/nebraska-white.png" },
+      { name: "Green Bay Packers", src: "/images/sports/green-bay-packers-white.png" },
+      { name: "PGA Tour" },
+      { name: "Re/Max World Long Drive", src: "/images/sports/remax-white.png" },
+    ],
     alsoWork: [
-      { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Partnership development and proposal work with Formula 1 and Oracle Red Bull Racing. A deal never closed." },
-      { name: "McLaren F1", org: "Through CAA", goal: "Partnership and activation work developed with CAA." },
+      { name: "Formula 1 and Oracle Red Bull Racing", org: "Chain Global", goal: "Conversations about using blockchain for fan engagement. A deal never closed." },
+      { name: "McLaren F1", org: "Through CAA", goal: "Global activation events for one of their partners." },
       { name: "Chicago White Sox stadium naming rights", org: "U.S. Cellular", goal: "Tasked with creating unique activation ideas for the stadium naming rights partnership." },
       { name: "MLB and the Milwaukee Brewers", org: "U.S. Cellular", goal: "A youth sports surprise and delight activation." },
       { name: "NBA and the Oklahoma City Thunder", org: "U.S. Cellular", goal: "A pre game playoff 360 degree video on the court, streamed live." },
-      { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Athlete sponsorships with TV commercials, local activations and a Reddit AMA from the woods on the U.S. Cellular network to prove the product works in the middle of anywhere." },
-      { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "Events at and inside the stadium, built around the fan experience." },
-      { name: "NFL and the Green Bay Packers", org: "U.S. Cellular", goal: "Pre work on a partnership activation." },
-      { name: "PGA Tour", org: "Excel (Zero Friction Golf Tees)", goal: "A PGA Tour rep, events, players, licensing deals, TV coverage and commercial spots to launch a new golf product category." },
-      { name: "Re/Max World Long Drive", org: "Excel (Zero Friction Golf Tees)", goal: "Player sponsorships, event presence, licensing and television coverage around the long drive circuit." },
+      { name: "Russell Westbrook and Victor Oladipo", org: "U.S. Cellular", goal: "Sponsored both players and used them across every channel: TV, radio, local and regional, out of home, social, fan engagement and surprise and delight, plus a Reddit AMA from the woods on the U.S. Cellular network to prove the product works in the middle of anywhere." },
+      { name: "NCAA and the Nebraska Cornhuskers", org: "U.S. Cellular", goal: "Sponsor of the Cornhuskers, with on site activations and surprise and delight events at and inside the stadium." },
+      { name: "NFL and the Green Bay Packers", org: "U.S. Cellular", goal: "Preliminary partnership activation work. The deal closed after I left." },
+      { name: "PGA Tour and Re/Max World Long Drive", org: "Excel (Zero Friction Golf Tees)", goal: "Official golf tee of the Re/Max World Long Drive Championship, with a PGA Tour rep, event presence, player sponsorships, licensing deals, TV coverage and commercial spots." },
     ],
   },
   {

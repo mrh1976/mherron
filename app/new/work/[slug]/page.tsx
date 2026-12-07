@@ -97,6 +97,27 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </section>
       )}
 
+      {/* Logo wall */}
+      {c.logos && c.logos.length > 0 && (
+        <section className="border-b border-white/10 bg-[#080e1a]">
+          <div className={`${wrap} py-14 lg:py-16`}>
+            <p className="text-center text-[13px] font-semibold uppercase tracking-[0.2em] text-white/55">{c.logosTitle ?? "Partners"}</p>
+            <ul className="mt-10 grid grid-cols-2 items-center gap-x-8 gap-y-10 sm:grid-cols-3 lg:grid-cols-6">
+              {c.logos.map((l) => (
+                <li key={l.name} className="flex h-14 items-center justify-center">
+                  {l.src ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={l.src} alt={l.name} loading="lazy" className="max-h-12 w-auto max-w-[150px] object-contain opacity-85" />
+                  ) : (
+                    <span className="text-center text-[13px] font-bold uppercase leading-tight tracking-[0.14em] text-white/75">{l.name}</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* Story */}
       <section className="py-16 lg:py-24">
         <div className={`${wrap} grid gap-12 lg:grid-cols-[320px_1fr] lg:gap-20`}>
