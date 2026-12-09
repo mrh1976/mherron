@@ -34,9 +34,9 @@ function Shot({ a, ratio = 16 / 9, sizes = "(min-width:1024px) 580px, 100vw", fi
 
 const h2 = `${display} max-w-[860px] text-[32px] font-extrabold leading-[1.08] tracking-[-0.02em] sm:text-[44px]`;
 
-function Stat({ v, l, todo }: { v: string; l: string; todo?: boolean }) {
+function Stat({ v, l }: { v: string; l: string }) {
   return (
-    <div data-todo={todo ? "confirm-number" : undefined} className="lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0">
+    <div className="lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0">
       <dt className={`${display} text-[40px] font-extrabold leading-none tracking-[-0.02em] sm:text-[48px]`} style={{ color: GOLD }}>{v}</dt>
       <dd className="mt-4 max-w-[260px] text-[15px] leading-[1.5] text-white/70">{l}</dd>
     </div>
@@ -129,8 +129,8 @@ export default function NewKadenaPage() {
         <dl className={`${wrap} grid gap-y-10 py-14 sm:grid-cols-2 lg:grid-cols-4 lg:py-16`}>
           <Stat v="0 to 1" l="First brand guidelines in company history" />
           <Stat v="3" l="Audiences served by one brand, led by institutional finance" />
-          <Stat v="3 months" l="For the new site to pass all of 2023's traffic" todo />
-          <Stat v="4x" l="Engagement rate on X after the rebrand" todo />
+          <Stat v="3 months" l="For the new site to pass all of 2023's traffic" />
+          <Stat v="4x" l="Engagement rate on X after the rebrand" />
         </dl>
       </section>
 
@@ -330,8 +330,8 @@ export default function NewKadenaPage() {
               ["159K", "Website users in Q1 2024, more than all of 2023.", true],
               ["59M", "Impressions on X in Q1 2024 alone, up from 22M in all of H1 2023.", true],
               ["19", "Press pickups for the Chainweb EVM launch, including Forbes, Messari and a Blockworks exclusive.", false],
-            ].map(([v, l, todo]) => (
-              <div key={v as string} data-todo={todo ? "confirm-number" : undefined} className="rounded-[12px] border border-white/10 bg-[#101B30] p-7">
+            ].map(([v, l]) => (
+              <div key={v as string} className="rounded-[12px] border border-white/10 bg-[#101B30] p-7">
                 <dt className={`${display} text-[38px] font-extrabold leading-none tracking-[-0.02em]`} style={{ color: GOLD }}>{v as string}</dt>
                 <dd className="mt-4 text-[15px] leading-[1.55] text-white/70">{l as string}</dd>
               </div>

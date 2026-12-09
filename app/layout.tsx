@@ -7,11 +7,11 @@ import { SiteFooter } from "./chrome";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mherron.com"),
-  title: "Michael Herron | Marketing Leadership and Strategic Advisory",
+  title: "Michael Herron | Marketing Leader, Fractional CMO and Consultant",
   description:
-    "Chicago-based fractional CMO offering free marketing audits for SaaS, FinTech, and blockchain companies. 25+ years experience. Former CMO at Kadena, Chain, Lukka. Request your free audit today.",
+    "Michael Herron is a Chicago marketing leader, fractional CMO and freelance marketing consultant for SaaS, fintech and blockchain companies. 25+ years of experience. Former CMO at Kadena, Chain and Lukka.",
   keywords:
-    "Fractional CMO, Free Marketing Audit, Marketing Consultant, Chicago Marketing, Michael Herron, SaaS Marketing, FinTech Marketing, Blockchain Marketing, Marketing Strategy Audit, Free Marketing Assessment",
+    "Fractional CMO, Marketing Leader, Freelance Marketing Consultant, Marketing Consultant, Chicago Marketing, Michael Herron, SaaS Marketing, FinTech Marketing, Blockchain Marketing, Brand Strategy, Go to Market",
 };
 
 const display = Plus_Jakarta_Sans({
