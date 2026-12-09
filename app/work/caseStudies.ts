@@ -75,7 +75,7 @@ const usccChapters: Chapter[] = [
     ],
     result: "Real stories from real towns that earned industry awards, including the TOPS award from the chairman of U.S. Cellular's parent company.",
     rows: [],
-    videos: ["gTAk6zBPOVc", "EhanWit0WqE", "xTJpMsldiMc", "646nq8IdeNs", "ttsjAJe5MRA"],
+    videos: ["gTAk6zBPOVc", "EhanWit0WqE", "xTJpMsldiMc", "646nq8IdeNs", "f5f0SdWtJBI", "ttsjAJe5MRA"],
   },
   {
     id: "future-of-good",
@@ -115,7 +115,7 @@ const usccChapters: Chapter[] = [
     ],
     result: "Community storytelling that put local stores at the center of their towns.",
     rows: [],
-    videos: ["0WqJNRvaEdw", "Eqx1aUx9RPE", "kzTvpe0e5Kg", "TkeMzInkZP8"],
+    videos: ["0WqJNRvaEdw", "Eqx1aUx9RPE", "kzTvpe0e5Kg", "TkeMzInkZP8", "Snc_nI89Dsc", "ha9jS3RqfR0"],
   },
   {
     id: "middle-of-anywhere",
@@ -135,7 +135,7 @@ const usccChapters: Chapter[] = [
     ],
     result: "Content that answered a real coverage concern by showing the brand everywhere.",
     rows: [],
-    videos: ["34peid89W18", "wGixKvEWXKw", "zkFUYBp1hBg", "qSsrQek9gyQ", "dFa4cRvH7Vs", "69ngW5vnnOc", "K8rH6ZE2Tec"],
+    videos: ["34peid89W18", "ZJZIO7SdjvM", "Lv88nw4tZHg", "wGixKvEWXKw", "zkFUYBp1hBg", "qSsrQek9gyQ", "dFa4cRvH7Vs", "69ngW5vnnOc", "K8rH6ZE2Tec"],
   },
   {
     id: "summerfest",
@@ -156,7 +156,45 @@ const usccChapters: Chapter[] = [
     ],
     result: "Live content produced entirely in house, part of over $2M saved in year one.",
     rows: [],
-    videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw"],
+    videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw", "WTTaKzoON-k"],
+  },
+  {
+    id: "mysteries",
+    name: "Mysteries of the Middle of Anywhere",
+    org: "In house studio",
+    period: "Halloween",
+    kicker: "A three part Halloween series on the haunted places hiding in our own footprint.",
+    stats: [],
+    story: [
+      "Every small town has a story people tell after dark. For Halloween we went looking for the haunted places across the U.S. Cellular footprint, from an old school in Maxwell, Iowa to a Wisconsin winery, and turned them into a three part series.",
+      "It was the Middle of Anywhere idea with the lights turned off, built to give our communities something fun to share in October.",
+    ],
+    did: [
+      "Developed a seasonal series rooted in local legends from our markets",
+      "Released three episodes across social for Halloween",
+    ],
+    result: "A seasonal series that kept the brand local, even in October.",
+    rows: [],
+    videos: ["cTFhc0oYlEU", "Lg_rs8Y9T7U", "3YBzth_xAjU"],
+  },
+  {
+    id: "longest-pre-roll",
+    name: "The World's Longest Pre-Roll",
+    org: "With MullenLowe",
+    period: "2016",
+    kicker: "Seven hours of grass growing, running as a pre-roll ad.",
+    stats: [{ v: "7 hrs", l: "Running time" }],
+    story: [
+      "Pre-roll is the ad everyone wants to skip. So we made one nobody could finish. With MullenLowe we ran a seven hour pre-roll of grass growing, and it became one of the most talked about pieces of the partnership.",
+    ],
+    did: [
+      "Partnered with MullenLowe on a pre-roll built to be noticed rather than skipped",
+      "Turned a seven hour video into a press story",
+    ],
+    result: "A stunt that earned national press pickup and is still cited in coverage of the brand's agency history.",
+    links: [{ label: "Adweek on the MullenLowe and U.S. Cellular relationship, including the seven hour pre-roll", url: "https://www.adweek.com/agencies/u-s-cellular-sends-40-million-creative-account-to-leo-burnett/" }],
+    rows: [],
+    videos: [],
   },
   {
     id: "distracted-driving",
