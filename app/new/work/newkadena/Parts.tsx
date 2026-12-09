@@ -74,6 +74,37 @@ export function HeroSlides({ slides }: { slides: Asset[] }) {
 export function CompareSlider({ before, after }: { before: Asset; after: Asset }) {
   const [pos, setPos] = useState(50);
   const [focus, setFocus] = useState(false);
+  const boxRef = useRef<HTMLDivElement>(null);
+  const userTookOver = useRef(false);
+
+  /* Auto demo: sweep left to reveal the full after, hold, return to the middle, hold, repeat.
+     Runs only while on screen, stops for good once the visitor touches the slider,
+     and never runs with reduced motion. */
+  useEffect(() => {
+    const el = boxRef.current;
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const steps: [number, number][] = [[50, 900], [0, 1400], [0, 1600], [50, 1400], [50, 2200]];
+    const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    let raf = 0, visible = false, i = 0, from = 50, start = 0;
+    const tick = (now: number) => {
+      if (userTookOver.current || !visible) { raf = 0; return; }
+      if (!start) start = now;
+      const [to, dur] = steps[i];
+      const t = Math.min(1, (now - start) / dur);
+      setPos(from + (to - from) * ease(t));
+      if (t >= 1) { from = to; i = (i + 1) % steps.length; start = now; }
+      raf = requestAnimationFrame(tick);
+    };
+    const io = new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible && !raf && !userTookOver.current) { start = 0; raf = requestAnimationFrame(tick); }
+    }, { threshold: 0.4 });
+    io.observe(el);
+    return () => { io.disconnect(); cancelAnimationFrame(raf); };
+  }, []);
+
+  const takeOver = () => { userTookOver.current = true; };
+
   if (!before.src || !after.src) {
     return (
       <div className="grid gap-4 md:grid-cols-2">
@@ -83,7 +114,7 @@ export function CompareSlider({ before, after }: { before: Asset; after: Asset }
     );
   }
   return (
-    <div className="relative w-full select-none overflow-hidden rounded-[10px] border border-white/10 bg-[#0B1D2E]" style={{ aspectRatio: 1357 / 879 }}>
+    <div ref={boxRef} onPointerDown={takeOver} className="relative w-full select-none overflow-hidden rounded-[10px] border border-white/10 bg-[#0B1D2E]" style={{ aspectRatio: 1357 / 879 }}>
       <Image src={after.src} alt={after.alt} fill sizes="(min-width:1280px) 1184px, 100vw" className="object-cover object-top" />
       <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
         <Image src={before.src} alt={before.alt} fill sizes="(min-width:1280px) 1184px, 100vw" className="object-cover object-top" />
@@ -103,11 +134,11 @@ export function CompareSlider({ before, after }: { before: Asset; after: Asset }
         min={0}
         max={100}
         step={1}
-        value={pos}
-        onChange={(e) => setPos(Number(e.target.value))}
-        onFocus={() => setFocus(true)}
+        value={Math.round(pos)}
+        onChange={(e) => { takeOver(); setPos(Number(e.target.value)); }}
+        onFocus={() => { takeOver(); setFocus(true); }}
         onBlur={() => setFocus(false)}
-        aria-label="Drag to compare the 2023 and 2024 kadena.io homepages"
+        aria-label="Drag to compare the 2023 and 2025 kadena.io homepages"
         className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
         style={{ touchAction: "pan-y" }}
       />
