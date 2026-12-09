@@ -10,6 +10,7 @@ const nextConfig = {
     return [
       { source: '/new', destination: '/', permanent: true },
       { source: '/new/:path*', destination: '/:path*', permanent: true },
+      { source: '/work/uscellular-activations', destination: '/work/uscellular-psa', permanent: true },
     ];
   },
 };

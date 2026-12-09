@@ -250,7 +250,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       {/* Chapters: mini case studies */}
       {c.chapters && c.chapters.length > 0 && (
         <>
-          <nav aria-label="Partnerships" className="sticky top-0 z-20 border-y border-white/10 bg-[#0a1220]/95 backdrop-blur">
+          <nav aria-label="Chapters" className="sticky top-0 z-20 border-y border-white/10 bg-[#0a1220]/95 backdrop-blur">
             <ul className={`${wrap} flex gap-2 overflow-x-auto py-3`}>
               {c.chapters.map((ch, k) => (
                 <li key={ch.id} className="shrink-0">
@@ -275,14 +275,14 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                     <h2 className={`${display} text-[34px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[44px]`}>{ch.name}</h2>
                     <p className="mt-5 text-[20px] leading-[1.5] text-white/75">{ch.kicker}</p>
 
-                    <dl className="mt-10 grid gap-8 border-y border-white/10 py-8 sm:grid-cols-3">
+                    {ch.stats.length > 0 && <dl className="mt-10 grid gap-8 border-y border-white/10 py-8 sm:grid-cols-3">
                       {ch.stats.map((x) => (
                         <div key={x.l}>
                           <dt className={`${display} text-[30px] font-bold leading-none tracking-[-0.02em]`} style={{ color: GOLD }}>{x.v}</dt>
                           <dd className="mt-3 text-[14px] leading-[1.5] text-white/65">{x.l}</dd>
                         </div>
                       ))}
-                    </dl>
+                    </dl>}
 
                     <div className="mt-10 space-y-5 text-[18px] leading-[1.7] text-white/75">
                       {ch.story.map((p, i) => <p key={i}>{p}</p>)}

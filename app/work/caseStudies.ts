@@ -55,6 +55,130 @@ export type CaseStudy = {
 
 const byId = (id: string) => projects.find((p) => p.id === id)!;
 
+const usccChapters: Chapter[] = [
+  {
+    id: "30-days-of-good",
+    name: "30 Days of Good",
+    org: "With MullenLowe",
+    period: "Holiday season",
+    kicker: "An RV, a bag with $100,000 in cash and one instruction. Go find people doing good and help them do more.",
+    stats: [],
+    story: [
+      "It started with a colleague on the events team who had budget left to spend before the end of the year. My first thought was how to tie the spirit of the season to content that moved the brand forward and gave back to the communities we served.",
+      "With our partners at MullenLowe we built the idea. We put a micro influencer in an RV with $100,000 in cash and sent them across our markets to find people doing good deeds, record their stories and give them money to make their holidays better. No catch and no hidden agenda, just doing good in our communities.",
+      "The first run was a smash hit. Rough cuts would land in my inbox the weeks before Christmas while my parents were in town, and we would sit together and cry over them. We still talk about them today.",
+    ],
+    did: [
+      "Turned leftover year end event budget into a full holiday content series",
+      "Built the concept with MullenLowe around real people in real U.S. Cellular markets",
+      "Released the stories as an episodic series across social through the holiday season",
+    ],
+    result: "Real stories from real towns that earned industry awards, including the TOPS award from the chairman of U.S. Cellular's parent company.",
+    rows: [],
+    videos: ["gTAk6zBPOVc", "EhanWit0WqE", "xTJpMsldiMc", "646nq8IdeNs", "ttsjAJe5MRA"],
+  },
+  {
+    id: "future-of-good",
+    name: "The Future of Good",
+    org: "With MullenLowe",
+    period: "The following year",
+    kicker: "The natural next step. Young people doing good in their communities, and the funding to help them keep going.",
+    stats: [],
+    story: [
+      "The next year we focused on the younger generation. We traveled the country with MullenLowe capturing the stories of kids and teens doing good where they live, then funded their causes and gave scholarships to the young people behind them.",
+      "Once again the rough cuts became family viewing at our house, with my wife and kids gathered around them.",
+    ],
+    did: [
+      "Extended the 30 Days of Good platform to a younger audience",
+      "Funded causes and awarded scholarships to the young people featured",
+      "Captured stories across the U.S. Cellular footprint",
+    ],
+    result: "A second season that turned a holiday idea into a lasting brand platform.",
+    rows: [],
+    videos: ["bjc7Gp3YLhQ", "4bYUeSm-U-o"],
+  },
+  {
+    id: "season-of-traditions",
+    name: "A Season of Traditions",
+    org: "U.S. Cellular",
+    period: "Football season",
+    kicker: "High school football as the story in towns where Friday night is the biggest thing happening.",
+    stats: [],
+    story: [
+      "Our towns do not have big college teams. Most of them are in the middle of nowhere, or what we called the Middle of Anywhere, which was our tagline. The coaches, the players and the way our local stores showed up for their schools were stories worth telling.",
+      "We supported the teams, the players and the coaches, and used football as the storytelling vehicle for the communities behind them.",
+    ],
+    did: [
+      "Built a series around high school football programs in U.S. Cellular markets",
+      "Connected local retail stores with the teams and schools they served",
+      "Supported the programs, players and coaches featured",
+    ],
+    result: "Community storytelling that put local stores at the center of their towns.",
+    rows: [],
+    videos: ["0WqJNRvaEdw", "Eqx1aUx9RPE", "kzTvpe0e5Kg", "TkeMzInkZP8"],
+  },
+  {
+    id: "middle-of-anywhere",
+    name: "The Middle of Anywhere",
+    org: "In house studio",
+    period: "CES and beyond",
+    kicker: "Proving a U.S. Cellular phone works far beyond the city limits, with tech most brands had not heard of yet.",
+    stats: [],
+    story: [
+      "Our data showed people did not believe they could take their U.S. Cellular phone outside their city or state. So we went to the most remote places we could find to show them otherwise.",
+      "At CES we partnered with Garmin, DJI and others to test their devices in the middle of anywhere. That push led to our 360 adventures, filmed in wild locations with brand new camera technology. We were one of the first brands to publish 360 video on Facebook, which was the biggest social channel in the world at the time.",
+    ],
+    did: [
+      "Partnered with Garmin, DJI and other tech brands to field test their products",
+      "Produced 360 video adventures, among the first by any brand on Facebook",
+      "Built the Anywhere Explored series, from dog sledding to remote waterfalls",
+    ],
+    result: "Content that answered a real coverage concern by showing the brand everywhere.",
+    rows: [],
+    videos: ["34peid89W18", "wGixKvEWXKw", "zkFUYBp1hBg", "qSsrQek9gyQ", "dFa4cRvH7Vs", "69ngW5vnnOc", "K8rH6ZE2Tec"],
+  },
+  {
+    id: "summerfest",
+    name: "Summerfest and live moments",
+    org: "In house studio",
+    period: "14 days on the ground",
+    kicker: "Two weeks at the world's largest music festival, produced entirely by my team.",
+    stats: [],
+    story: [
+      "U.S. Cellular had a stage at Summerfest in Milwaukee, and my team was on the ground for all 14 days. We listened on social, engaged the crowd, looked for surprise and delight moments and told the story of Summerfest, Milwaukee and why U.S. Cellular was part of it. We even interviewed Walk the Moon when Shut Up and Dance was the number one song in the country, with our radio partners.",
+      "The same in house team produced our CES and Pokémon Go work, and all of it counted toward the $2M in first year savings.",
+      "With our Milwaukee Brewers partnership we also created a one of a kind surprise and delight experience for a group of kids from small rural towns.",
+    ],
+    did: [
+      "Ran 14 days of on site social listening, content and crowd engagement",
+      "Produced every Summerfest, CES and Pokémon Go piece in house",
+      "Used the Brewers partnership to surprise kids from rural communities",
+    ],
+    result: "Live content produced entirely in house, part of over $2M saved in year one.",
+    rows: [],
+    videos: ["CEiiL7CPiAU", "lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw"],
+  },
+  {
+    id: "distracted-driving",
+    name: "Distracted Driving PSA",
+    org: "With MullenLowe",
+    period: "Cannes Lions shortlist",
+    kicker: "Drivers are seven times more likely to crash while texting than while driving under the influence.",
+    stats: [],
+    story: [
+      "That NHTSA statistic became the creative spark for this public service announcement, developed with our partners at MullenLowe.",
+      "The PSA sparked national conversation, was shortlisted for a Cannes Lions award and was donated to the Roadside Safety Alliance for broader public impact.",
+    ],
+    did: [
+      "Built the PSA with MullenLowe around a single, startling statistic",
+      "Donated the finished work to the Roadside Safety Alliance",
+    ],
+    result: "Shortlisted for a Cannes Lions award.",
+    rows: [],
+    videos: ["L-ddhlBMFz0"],
+  },
+];
+
 const sportsChapters: Chapter[] = [
   {
     id: "patriots",
@@ -509,40 +633,40 @@ export const featured: CaseStudy[] = [
   {
     slug: "uscellular-psa",
     title: "U.S. Cellular",
-    category: "Efficiency",
+    category: "Brand Content",
     client: "U.S. Cellular",
     role: "Senior Manager, Digital and Social Media",
     period: "Dec 2013 to Nov 2017",
     result: "Over $2M saved in year one",
     thumb: "/images/uscc-tmb.webp",
     hero: "/images/uscellularpsa-hero.png",
-    services: ["Media mix", "In house creative agency", "Video", "Public service"],
+    services: ["In house creative studio", "Content series", "360 video", "Activations"],
     stats: [
-      { v: "$2M+", l: "Saved in the in house agency's first year" },
+      { v: "$2M+", l: "Saved in the in house studio's first year" },
       { v: "50M+", l: "Views from 200+ videos" },
       { v: "9 pt", l: "Lift in brand consideration" },
       { v: "Cannes", l: "Lions shortlisted PSA" },
     ],
     overview: [
-      "I directed national digital, social and brand programs with a $20M+ annual budget and an 11 person team, growing annual revenue 14% through new partner acquisition programs.",
-      "I led the marketing mix analysis that moved budget from television to digital, then built an in house creative agency that saved over $2 million in its first year while producing 200+ videos, 50M+ views and a 9 point lift in brand consideration.",
-      "That team also produced a Webby Award honoree and a Cannes Lions shortlisted PSA. An NHTSA statistic showing drivers are seven times more likely to crash while texting than while driving under the influence became its creative spark. It was developed with our partners at MullenLowe, sparked national conversation, and was donated to the Roadside Safety Alliance for broader public impact.",
+      "U.S. Cellular was the big player in a lot of small markets. Our job was to make a national carrier feel local, and the best way to do that was to tell the stories of the towns we served.",
+      "I directed national digital, social and brand programs with a $20M+ annual budget and an 11 person team. A marketing mix analysis moved budget from television to digital, and I built an in house creative studio that saved over $2 million in its first year while producing 200+ videos, 50M+ views and a 9 point lift in brand consideration.",
+      "Some of the work was built with our partners at MullenLowe, and some was produced entirely by my team. Below are the series and moments that defined it.",
     ],
     challenge:
-      "A national carrier was spending heavily on television and outside agencies while its customers were moving to digital and social.",
+      "A national carrier was spending heavily on television and outside agencies while its customers were moving to digital and social, and many of them did not believe a regional brand could reach them outside their own town.",
     approach: [
       { t: "Follow the data", d: "A marketing mix analysis showed where budget should move, and television dollars shifted to digital." },
-      { t: "Build the agency in house", d: "An internal creative team replaced outside spend, saving over $2M in its first year while producing 200+ videos." },
-      { t: "Make work worth sharing", d: "Content and activations with MLB, NBA, NCAA, Lucasfilm and Disney, plus a distracted driving PSA that earned a Cannes Lions shortlist." },
+      { t: "Build the studio in house", d: "An internal creative team replaced outside spend, saving over $2M in its first year while producing 200+ videos." },
+      { t: "Tell local stories at national scale", d: "Content series built around the people and places in our footprint, released across social as episodic storytelling." },
     ],
     outcomes: [
       "Over $2M saved in year one",
       "200+ videos and 50M+ views, with a 9 point lift in brand consideration",
-      "A Webby Award honoree and a Cannes Lions shortlisted PSA",
+      "Industry awards including the TOPS award, plus a Webby Award honoree and a Cannes Lions shortlisted PSA",
     ],
     gallery: [],
-    videos: byId("uscellular-psa").videos,
-    related: [{ slug: "uscellular-activations", label: "U.S. Cellular brand activations" }],
+    videos: [],
+    chapters: usccChapters,
   },
 ];
 
@@ -594,7 +718,7 @@ const extraMeta: Record<string, { category: string; result: string; role: string
 };
 
 const featuredSlugs = new Set(featured.map((f) => f.slug));
-const folded = new Set(["tiffany-nftiff", "lukka-unicorn", "newkadena", "uscellular-psa"]);
+const folded = new Set(["tiffany-nftiff", "lukka-unicorn", "newkadena", "uscellular-psa", "uscellular-activations"]);
 
 export const more: CaseStudy[] = projects
   .filter((p) => !folded.has(p.id) && !featuredSlugs.has(p.id))
