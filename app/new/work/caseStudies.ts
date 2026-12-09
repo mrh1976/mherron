@@ -42,6 +42,8 @@ export type CaseStudy = {
   press?: PressItem[];
   chapters?: Chapter[];
   playbook?: Step[];
+  /** Before and after pairs shown as a large visual section near the top */
+  beforeAfter?: { title: string; intro?: string; items: { src: string; w: number; h: number; tag: string; label: string; caption: string }[] };
   logos?: { name: string; src?: string }[];
   logosTitle?: string;
   alsoWork?: { name: string; org: string; goal: string; imgs?: Img[]; /** YouTube id, shown in place of photos */ video?: string }[];
@@ -436,29 +438,84 @@ export const featured: CaseStudy[] = [
     client: "Kadena",
     role: "Chief Marketing Officer",
     period: "2023 to 2025",
-    result: "A full rebrand of a global blockchain platform",
+    result: "From hoodies to suits, a full rebrand from retail crypto to institutional finance",
     thumb: "/images/newkadena-tmb.webp",
     hero: "/images/newkadena-hero.png",
-    services: ["Brand identity", "Website", "Messaging and positioning", "Campaign"],
-    stats: [],
+    services: ["Brand strategy", "Brand identity and guidelines", "Messaging and positioning", "Website", "Launch campaign"],
+    stats: [
+      { v: "3", l: "Audiences served by one brand, retail, builders and institutions" },
+      { v: "6 days", l: "Of site glitching, with a hidden letter each day spelling out the new brand idea" },
+      { v: "0 to 1", l: "From no brand guidelines to a complete brand system" },
+      { v: "100,000s", l: "Of social impressions from the logo teaser campaign" },
+    ],
     overview: [
-      "#NewKadena was a full rebrand and relaunch of the platform, built to reset how the community and the market understood Kadena's vision, technology and future. It covered a new logo and visual identity, a brand system, a website redesign, a messaging and positioning framework and refined ICPs.",
-      "The campaign launched with a deliberate moment of disruption. Parts of the website began to glitch, signaling change before it was explained. That visual language carried across social channels, including individual profile imagery and coordinated community participation.",
-      "The result was immediate attention, widespread discussion and strong organic reach. The momentum went past awareness: Kadena's token price broke out of its usual correlation with BTC and ETH, showing how a brand led narrative can shape perception, engagement and market behavior.",
+      "Kadena was changing what kind of company it was. It had been a crypto company working to promote a token inside the government regulations of the time. It was becoming a blockchain technology and infrastructure company, built for traditional financial institutions to build financial systems for the digital world. That meant a completely different buyer, and the brand had to change with the business.",
+      "The old brand was bright pink with heavy gradients, built by builders for the retail crypto crowd. There were no brand guidelines, colors changed from one asset to the next, the type was hard to read and the look was far from ADA compliance. It was loud, playful and very degen. #NewKadena was the full rebrand, from hoodies to suits. It covered a brand strategy, a new positioning and messaging framework, a logo and visual identity, the company's first brand guidelines, a redesigned website and a launch the community could take part in.",
+      "The launch opened with a deliberate moment of disruption. For a week the homepage glitched with growing urgency, hiding a new clue in its source code each day, while teasers on social revealed the new logo a sliver at a time. That visual language carried across social, including coordinated profile takeovers by the community, and it drove hundreds of thousands of impressions. Like any bold rebrand it divided part of the community, but the audience it was built for responded the way we hoped. The financial institutions we showed it to reacted very positively. We went on to close institutional buyers and hire a full team around the brand to sell. It worked.",
     ],
     challenge:
-      "Reposition a platform for institutional trust and developer adoption, and bring a skeptical community along instead of announcing a new look at them.",
+      "The business was pivoting, and the brand had to serve three audiences at once. The retail investor, the traditional crypto buyer looking for returns, was still part of the community. The developer and software engineer, the builder layer, was the heart of the ecosystem. And the infrastructure arm of traditional finance was the key target for the new strategy. The old look told institutional buyers this was not for them, with no guidelines no two assets looked alike, and accessibility had never been a consideration. I had to build one brand that earned institutional trust without losing the builders or the community, and without announcing it at them.",
     approach: [
-      { t: "Reset the story", d: "A new positioning and messaging framework, sharper ICPs and a fundamentally new way of thinking about the Kadena brand." },
-      { t: "Build the identity", d: "New logo, visual identity, brand system and a redesigned website that worked together." },
-      { t: "Launch with disruption", d: "Glitching site elements and coordinated profile takeovers made the change feel like an event the community took part in." },
+      {
+        t: "Diagnose where we were, and name where we were going",
+        d: "I opened the work by framing the shift for the whole company. Past: pink, builder focused, technology first, everything to everyone and siloed. Future: green, investor and institution focused, marketing first, goal oriented and transparent. Getting leadership to agree on that contrast made every later decision easier.",
+      },
+      {
+        t: "Build a brand platform, From Hoodies to Suits",
+        d: "Working through a mission, vision, purpose, positioning and personality, we landed on a mission to be the infrastructure for the world's infrastructure, and a purpose to provide the foundation for global business. The personality was four words, smart, direct, visionary and mature. The positioning was clear: for businesses leaning into blockchain, Kadena is the infrastructure for your infrastructure, because we have the support, stability and security you and the world need.",
+      },
+      {
+        t: "Design one brand for three ICPs, and aim marketing at one",
+        d: "The brand had to work for retail investors, for developers and for traditional finance, so the system was built to flex across all three. Marketing then focused on the buyer who mattered most to the pivot. Within institutions, the Digital Asset Manager became the primary persona, with the CTO, analyst and institutional investor as secondary. We mapped their mindset and the funnel from awareness through to a blockchain project on their roadmap, and set the message to match, Kadena Means Business.",
+      },
+      {
+        t: "Design an identity that says stability, focus and balance",
+        d: "The new mark was built from three ideas, stability, focus and balance, with progress as the direction. The pink gave way to a restrained navy and green palette, and the logo came in a controlled set of lockups and color pairings. Readability and accessibility were designed in from the start, alongside the credibility the new look needed to carry with institutions. For the first time, Kadena had real brand guidelines, carried through the website, decks, merchandise and community channels.",
+      },
+      {
+        t: "Launch it as a mystery the community could solve",
+        d: "Before anything was explained, the homepage began to glitch. Each day for a week the glitch arrived sooner, after 45 seconds on the page on day one and after just 5 seconds on the last. Each day a single letter, drawn as ASCII art, was hidden in the homepage source code. Over six days the letters spelled out Powering the Human Layer of Blockchain, the idea behind Layer H, and the team tied community quests to every discovery. On launch day the glitch resolved into a new headline, Welcome to the #NewKadena, replacing the pink starry hero image for good.",
+      },
+      {
+        t: "Tease the logo, one sliver at a time",
+        d: "Alongside the glitching site, we posted teasers across social that revealed the new logo a little at a time. A pink cloth swayed in the wind as the camera slowly pushed in, showed a hint of what was underneath, then faded out. The old brand's color became the curtain, and the audience leaned in to see what was behind it. The campaign drove hundreds of thousands of impressions on social.",
+      },
+      {
+        t: "Turn the last old Campfire into the reveal",
+        d: "Kadena's regular community livestream was called Campfire, and I made the last one of the old era part of the story. Our host, Tyler, recorded a normal open. In post, the stream glitched over to me at my desk, where I spoke for ten minutes about the changes and what was coming next. It then glitched back to Tyler for the close. It told the community the old Kadena was ending and that #NewKadena was on the way.",
+      },
+      {
+        t: "Build the full system behind the mystery",
+        d: "The takeover bought time to build everything behind it. The website, style guide, brand book, messaging, swag and launch materials moved forward in parallel. The new site went live in early January, followed by a livestream that officially introduced the new brand to the community. Many people praised the direction right away. Others pushed back, as people do when something they love changes. What mattered most was the reaction from the financial institutions we showed the new brand to, which was very positive.",
+      },
+      {
+        t: "Move the whole company, not just the logo",
+        d: "A rebrand only works if the company behaves differently. I laid out the shift as T-shirts to button-ups, X to LinkedIn and Discord to HubSpot, so the channels, the tools and the way we showed up moved with the identity.",
+      },
     ],
     outcomes: [
-      "Immediate attention and widespread community discussion",
-      "Strong organic reach across social channels",
-      "Token price broke from its typical correlation with BTC and ETH",
+      "Closed institutional buyers, the customers the pivot was built to win",
+      "Hired a full team around the brand to sell it",
+      "A very positive response from the financial institutions the new brand was shown to",
+      "The company's first brand guidelines and a consistent brand system with readability and accessibility built in",
+      "A clear brand platform, positioning and message built for institutional buyers",
+      "Hundreds of thousands of social impressions from the logo teaser campaign, plus active community discussion with strong support and honest pushback",
     ],
-    gallery: byId("newkadena").images.slice(1),
+    beforeAfter: {
+      title: "From pink gradients to institutional trust.",
+      intro: "The same company, the same technology, and a very different message to the market.",
+      items: [
+        { src: "/images/newkadena/logo-before-after.webp", w: 1100, h: 619, tag: "Identity", label: "The mark", caption: "The pink wordmark and gradient K gave way to a navy and green identity built on stability, focus and balance." },
+        { src: "/images/newkadena/before-website-2023.webp", w: 1165, h: 856, tag: "Before", label: "kadena.io, June 2023", caption: "A pink gradient hero, white type on pale pink and a builder and grants message. Nothing here was written for a bank." },
+      ],
+    },
+    gallery: [
+      "/images/newkadena/logo-system.webp",
+      "/images/newkadena/merch-hoodies.webp",
+      "/images/newkadena/merch-caps.webp",
+      "/images/newkadena/merch-bottles.webp",
+      ...byId("newkadena").images.slice(1),
+    ],
     videos: byId("newkadena").videos,
     related: [{ slug: "chainweb-evm", label: "Chainweb EVM launch" }],
     filler: ["challenge", "approach"],

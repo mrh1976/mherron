@@ -97,6 +97,31 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </section>
       )}
 
+      {/* Before and after */}
+      {c.beforeAfter && (
+        <section className="border-b border-white/10">
+          <div className={`${wrap} py-16 lg:py-24`}>
+            <Eyebrow>Before and after</Eyebrow>
+            <h2 className={`${display} max-w-[820px] text-[32px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[44px]`}>{c.beforeAfter.title}</h2>
+            {c.beforeAfter.intro && <p className="mt-5 max-w-[700px] text-[18px] leading-[1.6] text-white/70">{c.beforeAfter.intro}</p>}
+            <ul className="mt-12 space-y-10">
+              {c.beforeAfter.items.map((it) => (
+                <li key={it.src} className="grid gap-6 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+                  <div className="relative w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]" style={{ aspectRatio: it.w / it.h }}>
+                    <Image src={it.src} alt={`${it.label}, ${c.title}`} fill sizes="(min-width:1280px) 700px, 100vw" className="object-cover" />
+                  </div>
+                  <div>
+                    <p className="text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{it.tag}</p>
+                    <h3 className={`${display} mt-3 text-[24px] font-bold leading-snug`}>{it.label}</h3>
+                    <p className="mt-3 text-[16px] leading-[1.65] text-white/65">{it.caption}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* Logo wall */}
       {c.logos && c.logos.length > 0 && (
         <section className="border-b border-white/10 bg-[#080e1a]">
