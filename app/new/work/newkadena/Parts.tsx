@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { K } from "./palette";
 
 export type Asset = { name: string; src: string | null; alt: string };
@@ -125,22 +125,34 @@ export function AudienceMap() {
   useEffect(() => {
     const rm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setReduced(rm);
+    // Reduced motion: show the end state straight away
+    if (rm) {
+      setFocused(true);
+      return;
+    }
     const el = ref.current;
     if (!el) return;
-    if (rm || !("IntersectionObserver" in window)) {
+    if (!("IntersectionObserver" in window)) {
       setFocused(true);
       return;
     }
     const io = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting) {
-          setTimeout(() => setFocused(true), 600);
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setFocused(true);
           io.disconnect();
         }
       },
-      { threshold: 0.5 },
+      { threshold: 0.4 },
     );
     io.observe(el);
+    // Already on screen when the page loads: do not wait for a scroll event
+    const r = el.getBoundingClientRect();
+    const visible = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+    if (r.height > 0 && visible >= r.height * 0.4) {
+      setFocused(true);
+      io.disconnect();
+    }
     return () => io.disconnect();
   }, []);
   return (
@@ -177,6 +189,33 @@ export function BrandGallery({ items }: { items: GalleryItem[] }) {
   const [open, setOpen] = useState<number | null>(null);
   const dlg = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLElement | null>(null);
+  const [cols, setCols] = useState(3);
+
+  useEffect(() => {
+    const m3 = window.matchMedia("(min-width: 1024px)");
+    const m2 = window.matchMedia("(min-width: 640px)");
+    const f = () => setCols(m3.matches ? 3 : m2.matches ? 2 : 1);
+    f();
+    m3.addEventListener("change", f);
+    m2.addEventListener("change", f);
+    return () => {
+      m3.removeEventListener("change", f);
+      m2.removeEventListener("change", f);
+    };
+  }, []);
+
+  // Masonry that keeps left to right reading order: each item goes to the shortest column,
+  // so tall assets like the one pagers naturally take about two tiles of height.
+  const columns = useMemo(() => {
+    const c = Array.from({ length: cols }, () => ({ h: 0, items: [] as { it: GalleryItem; i: number }[] }));
+    items.forEach((it, i) => {
+      let k = 0;
+      for (let j = 1; j < cols; j++) if (c[j].h < c[k].h - 0.001) k = j;
+      c[k].items.push({ it, i });
+      c[k].h += 1 / it.ratio + 0.1;
+    });
+    return c.map((x) => x.items);
+  }, [items, cols]);
 
   useEffect(() => {
     const d = dlg.current;
@@ -194,28 +233,32 @@ export function BrandGallery({ items }: { items: GalleryItem[] }) {
 
   return (
     <>
-      <ul className="columns-1 gap-5 sm:columns-2 lg:columns-3 [&>li]:mb-5">
-        {items.map((it, i) => (
-          <li key={it.name} className="break-inside-avoid">
-            <button
-              type="button"
-              onClick={(e) => {
-                opener.current = e.currentTarget;
-                setOpen(i);
-              }}
-              aria-label={`Open ${it.caption}: ${it.alt}`}
-              className="group block w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#101B30] text-left transition-colors hover:border-[#E8A93A]/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8A93A]"
-            >
-              {it.src ? (
-                <Image src={it.src} alt={it.alt} width={1200} height={Math.round(1200 / it.ratio)} sizes="(min-width:1024px) 380px, (min-width:640px) 50vw, 100vw" style={{ width: "100%", height: "auto" }} />
-              ) : (
-                <Placeholder name={it.name} ratio={it.ratio} className="!rounded-none !border-0" />
-              )}
-              <span className="block px-4 py-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-white/70">{it.caption}</span>
-            </button>
-          </li>
+      <div className="grid items-start gap-5" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
+        {columns.map((col, ci) => (
+          <ul key={ci} className="flex flex-col gap-5">
+            {col.map(({ it, i }) => (
+              <li key={it.name}>
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    opener.current = e.currentTarget;
+                    setOpen(i);
+                  }}
+                  aria-label={`Open ${it.caption}: ${it.alt}`}
+                  className="group block w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#101B30] text-left transition-colors hover:border-[#E8A93A]/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8A93A]"
+                >
+                  {it.src ? (
+                    <Image src={it.src} alt={it.alt} width={1200} height={Math.round(1200 / it.ratio)} sizes="(min-width:1024px) 380px, (min-width:640px) 50vw, 100vw" style={{ width: "100%", height: "auto" }} />
+                  ) : (
+                    <Placeholder name={it.name} ratio={it.ratio} className="!rounded-none !border-0" />
+                  )}
+                  <span className="block px-4 py-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-white/70">{it.caption}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
         ))}
-      </ul>
+      </div>
 
       <dialog
         ref={dlg}
@@ -255,5 +298,35 @@ export function BrandGallery({ items }: { items: GalleryItem[] }) {
         )}
       </dialog>
     </>
+  );
+}
+
+/* ---------- Video poster, loads the YouTube embed only after a click ---------- */
+export function VideoPoster({ poster, id, title }: { poster: Asset; id: string; title: string }) {
+  const [on, setOn] = useState(false);
+  return (
+    <div className="relative aspect-video overflow-hidden rounded-[10px] border border-white/10 bg-black">
+      {on ? (
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
+          title={title}
+          allow="autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          className="absolute inset-0 h-full w-full"
+        />
+      ) : (
+        <button type="button" onClick={() => setOn(true)} aria-label={`Play video: ${title}`} className="group absolute inset-0 block h-full w-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-[#E8A93A]">
+          {poster.src ? (
+            <Image src={poster.src} alt="" fill sizes="(min-width:1024px) 640px, 100vw" className="object-cover" />
+          ) : (
+            <Placeholder name={poster.name} className="!h-full !rounded-none !border-0" />
+          )}
+          <span className="absolute inset-0 bg-black/25 transition-colors group-hover:bg-black/10" aria-hidden="true" />
+          <span className="absolute left-1/2 top-1/2 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full text-white shadow-[0_8px_30px_rgba(0,0,0,0.45)] transition-transform group-hover:scale-105 motion-reduce:transition-none" style={{ background: K.green }} aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+          </span>
+        </button>
+      )}
+    </div>
   );
 }

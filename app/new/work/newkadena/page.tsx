@@ -5,7 +5,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { featured } from "../caseStudies";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../../chrome";
-import { AudienceMap, BrandGallery, CompareSlider, HeroSlides, Placeholder, type Asset, type GalleryItem } from "./Parts";
+import { AudienceMap, BrandGallery, CompareSlider, HeroSlides, Placeholder, VideoPoster, type Asset, type GalleryItem } from "./Parts";
+import { HexPattern } from "./HexPattern";
 import { K } from "./palette";
 
 export const metadata: Metadata = {
@@ -50,18 +51,23 @@ export default function NewKadenaPage() {
     asset("after-slide-purpose-built", "Kadena sales deck slide reading Purpose-built infrastructure and innovative solutions"),
     asset("after-slide-250-years", "Kadena sales deck slide reading Combining 250 Years of Blockchain and Traditional Financial Experience, with partner logos"),
   ];
-  const hex = find("hex-pattern");
 
+  const R = 16 / 9;
   const gallery: GalleryItem[] = [
-    { ...asset("after-slide-blockchain-for-business", "Sales deck cover, The Blockchain for Business"), caption: "Sales deck", ratio: 16 / 9 },
-    { ...asset("blog-header-rwa-compliance", "Blog header about real world asset compliance in the new Kadena style"), caption: "Blog header", ratio: 16 / 9 },
-    { ...asset("quote-card-25m-fund", "Quote card announcing a 25 million dollar fund"), caption: "Quote card", ratio: 1 },
-    { ...asset("after-istanbul-blockchain-week", "Kadena event graphic for Istanbul Blockchain Week 2025"), caption: "Event graphic", ratio: 16 / 9 },
-    { ...asset("event-why-web3", "Kadena event graphic titled Why Web3"), caption: "Event graphic", ratio: 4 / 5 },
-    { ...asset("after-slide-tech-specs", "Sales deck slide listing Kadena technical specifications on a dark blue background"), caption: "Sales deck", ratio: 16 / 9 },
-    { ...asset("slide-meet-the-visionaries", "Sales deck slide introducing Kadena's founders"), caption: "Sales deck", ratio: 16 / 9 },
-    { ...asset("after-slide-build-your-future", "Sales deck closing slide reading Build Your Future on Kadena"), caption: "Sales deck", ratio: 16 / 9 },
-    { ...asset("slide-building-the-foundation-light", "Sales deck slide, Building the Foundation, light version"), caption: "Sales deck", ratio: 16 / 9 },
+    { ...asset("after-slide-blockchain-for-business", "Sales deck cover, The Blockchain for Business"), caption: "Sales deck", ratio: R },
+    { ...asset("after-istanbul-blockchain-week", "Kadena event graphic for Istanbul Blockchain Week 2025"), caption: "Event graphic", ratio: R },
+    { ...asset("blog-header-rwa-compliance", "Blog header about real world asset compliance in the Kadena brand"), caption: "Blog header", ratio: 2000 / 1021 },
+    { ...asset("quote-card-25m-fund", "Quote card announcing a 25 million dollar fund"), caption: "Quote card", ratio: R },
+    { ...asset("slide-meet-the-visionaries", "Sales deck slide introducing Kadena's founders"), caption: "Sales deck", ratio: R },
+    { ...asset("event-why-web3", "Social graphic titled Why Web3"), caption: "Social", ratio: 1601 / 1600 },
+    { ...asset("one-pager-we-are-kadena-dark", "One pager titled We Are Kadena, dark version"), caption: "One pager", ratio: 1347 / 1800 },
+    { ...asset("slide-building-the-foundation-light", "Sales deck slide, Building the Foundation, light version"), caption: "Sales deck", ratio: R },
+    { ...asset("social-480k-tps", "Social graphic about 480 thousand transactions per second"), caption: "Social", ratio: 1601 / 1600 },
+    { ...asset("blog-header-rwa-compliance-dark", "Blog header about real world asset compliance, dark version"), caption: "Blog header", ratio: 2000 / 1021 },
+    { ...asset("swag-tee-vegas", "Kadena event t-shirt made for Las Vegas"), caption: "Event swag", ratio: 1 },
+    { ...asset("after-slide-tech-specs", "Sales deck slide listing Kadena technical specifications on a dark blue background"), caption: "Sales deck", ratio: R },
+    { ...asset("social-ethdenver", "Social graphic for ETHDenver"), caption: "Social", ratio: 1601 / 1600 },
+    { ...asset("one-pager-we-are-kadena-light", "One pager titled We Are Kadena, light version"), caption: "One pager", ratio: 1347 / 1800 },
   ];
 
   const swatches = [
@@ -82,20 +88,7 @@ export default function NewKadenaPage() {
     <main className="text-white" style={{ background: NAVY }}>
       {/* 1. Hero */}
       <section className="relative isolate overflow-hidden border-b border-white/10" style={{ background: K.dark }}>
-        {hex && (
-          <Image src={hex} alt="" fill sizes="100vw" priority className="-z-10 object-cover opacity-[0.08]" aria-hidden="true" />
-        )}
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-          {[
-            ["44%", "9%", 0], ["38%", "88%", 0.8], ["54%", "14%", 1.6], ["70%", "92%", 0.4], ["88%", "12%", 1.2], ["95%", "70%", 2], ["3%", "92%", 1],
-          ].map(([l, t, d], k) => (
-            <span
-              key={k}
-              className="absolute h-2.5 w-2.5 animate-pulse rounded-full motion-reduce:animate-none"
-              style={{ left: l as string, top: t as string, background: K.green, animationDuration: "3.2s", animationDelay: `${d}s`, boxShadow: `0 0 18px ${K.green}` }}
-            />
-          ))}
-        </div>
+        <HexPattern variant="dark" animate className="pointer-events-none absolute inset-0 -z-10 h-full w-full opacity-[0.3]" />
         <div className={`${wrap} grid items-center gap-14 pb-20 pt-10 lg:grid-cols-[1.05fr_1fr] lg:pb-28 lg:pt-14`}>
           <div>
             <nav aria-label="Breadcrumb" className="mb-10 text-[14px] text-white/55">
@@ -156,6 +149,13 @@ export default function NewKadenaPage() {
               after={asset("site-2024", "The kadena.io homepage in March 2024, with the headline Powering the Human Layer of Blockchain on a navy background")}
             />
           </div>
+          <figure className="mt-8 grid items-center gap-6 rounded-[10px] border border-white/10 bg-[#101B30] p-5 md:grid-cols-[1.2fr_1fr] md:p-6">
+            <Shot a={asset("site-2025-home", "The kadena.io homepage in 2025, in the refined Kadena brand")} ratio={2000 / 1450} sizes="(min-width:1024px) 640px, 100vw" fit="object-cover object-top" />
+            <figcaption>
+              <p className="text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: K.altGreen }}>Later</p>
+              <p className={`${display} mt-3 text-[24px] font-bold leading-snug`}>2025 homepage</p>
+            </figcaption>
+          </figure>
           <div className="mt-8 grid gap-8 md:grid-cols-2">
             {[
               {
@@ -293,16 +293,7 @@ export default function NewKadenaPage() {
               For six days the Kadena homepage glitched a little sooner each day, with a hidden piece of code dropped in the source every morning for the community to find. On day seven the new brand took over the page and #NewKadena went live. Geletka+ built the foundation with us, from the logo to the glitch campaign.
             </p>
           </div>
-          <div className="relative aspect-video overflow-hidden rounded-[10px] border border-white/10 bg-black">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/T4Dmpk3Q_mE"
-              title="New Kadena teaser video"
-              loading="lazy"
-              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-              className="absolute inset-0 h-full w-full"
-            />
-          </div>
+          <VideoPoster poster={asset("after-slide-blockchain-for-business", "Kadena sales deck cover, The Blockchain for Business")} id="T4Dmpk3Q_mE" title="New Kadena teaser video" />
         </div>
       </section>
 
@@ -348,30 +339,29 @@ export default function NewKadenaPage() {
             </div>
 
             <div className="mt-5 grid gap-5 md:grid-cols-2">
-              {[
-                ["hex-pattern", "Hexagon line pattern on a light background", K.white],
-                ["hex-pattern", "Hexagon line pattern on a dark background", K.dark],
-              ].map(([n, alt, bg], k) => {
-                const a = asset(n, alt);
-                return a.src ? (
-                  <div key={k} className="relative aspect-[16/9] overflow-hidden rounded-[10px] border" style={{ background: bg, borderColor: K.gainsboro }}>
-                    <Image src={a.src} alt={a.alt} fill sizes="(min-width:1024px) 580px, 100vw" className="object-cover" />
-                  </div>
-                ) : (
-                  <Placeholder key={k} name={`${a.name} (${k === 0 ? "light" : "dark"})`} />
-                );
-              })}
+              {(["light", "dark"] as const).map((v) => (
+                <div key={v} className="overflow-hidden rounded-[10px] border" style={{ borderColor: K.gainsboro }}>
+                  <HexPattern variant={v} bg className="block aspect-[16/9] h-full w-full" />
+                </div>
+              ))}
+            </div>
+
+            <div className="mx-auto mt-5 grid max-w-[760px] grid-cols-2 gap-5">
               {[
                 asset("icon-grid-light", "Grid of Kadena brand icons on a light background"),
                 asset("icon-grid-dark", "Grid of Kadena brand icons on a dark background"),
               ].map((a) => (
-                <Shot key={a.name} a={a} fit="object-contain" />
+                <Shot key={a.name} a={a} ratio={985 / 1800} sizes="(min-width:1024px) 370px, 45vw" fit="object-cover" />
               ))}
+            </div>
+
+            <div className="mt-5 grid gap-5 md:grid-cols-3">
               {[
-                asset("infographic-1", "Kadena infographic in the new brand style"),
-                asset("infographic-2", "A second Kadena infographic in the new brand style"),
+                asset("infographic-1", "Kadena infographic in the Kadena brand style"),
+                asset("infographic-2", "A second Kadena infographic in the Kadena brand style"),
+                asset("infographic-3", "A third Kadena infographic in the Kadena brand style"),
               ].map((a) => (
-                <Shot key={a.name} a={a} fit="object-contain" />
+                <Shot key={a.name} a={a} ratio={1601 / 1600} sizes="(min-width:1024px) 380px, 100vw" fit="object-cover" />
               ))}
             </div>
           </div>
