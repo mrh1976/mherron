@@ -5,8 +5,12 @@ import { notFound } from "next/navigation";
 import { allCaseStudies, getCaseStudy, featured } from "../caseStudies";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../../chrome";
 
+// newkadena has its own dedicated page at app/new/work/newkadena, so it must not be prerendered here
+// (a prerendered newkadena.html from this route would shadow the dedicated page on the host).
+const DEDICATED = new Set(["newkadena"]);
+
 export function generateStaticParams() {
-  return allCaseStudies.map((c) => ({ slug: c.slug }));
+  return allCaseStudies.filter((c) => !DEDICATED.has(c.slug)).map((c) => ({ slug: c.slug }));
 }
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
@@ -31,7 +35,7 @@ function Meta({ label, value }: { label: string; value: string }) {
 
 export default function CaseStudyPage({ params }: { params: { slug: string } }) {
   const c = getCaseStudy(params.slug);
-  if (!c) notFound();
+  if (!c || DEDICATED.has(c.slug)) notFound();
 
   // Prev / next walks the six featured studies in order; anything else loops through everything.
   const list = featured.some((f) => f.slug === c.slug) ? featured : allCaseStudies;
