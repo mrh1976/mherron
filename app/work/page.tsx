@@ -7,7 +7,6 @@ import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../chrome";
 export const metadata: Metadata = {
   title: "Work | Michael Herron",
   description: "Case studies in turnarounds, launches, partnerships and products built from scratch.",
-  robots: { index: false, follow: false },
 };
 
 export default function WorkIndex() {
@@ -36,7 +35,7 @@ export default function WorkIndex() {
             {featured.map((c) => (
               <li key={c.slug}>
                 <Link
-                  href={`/new/work/${c.slug}`}
+                  href={`/work/${c.slug}`}
                   className="group flex h-full flex-col overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e] transition-colors hover:border-[#e8a838]/60"
                 >
                   <div className="relative aspect-[4/3] bg-[#0a1220]">
@@ -68,7 +67,7 @@ export default function WorkIndex() {
             {more.map((c) => (
               <li key={c.slug}>
                 <Link
-                  href={`/new/work/${c.slug}`}
+                  href={`/work/${c.slug}`}
                   className="group flex h-full flex-col overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e] transition-colors hover:border-[#e8a838]/60"
                 >
                   <div className="relative aspect-[4/3] bg-[#0a1220]">

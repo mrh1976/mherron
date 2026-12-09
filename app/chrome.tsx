@@ -26,10 +26,10 @@ export function Eyebrow({ children }: { children: React.ReactNode }) {
    Anchors (#...) live on the homepage, so from inner pages they must be /new#...
    Work and Experience are real pages. */
 export const links = [
-  { label: "Services", href: "/new#services", key: "services" },
-  { label: "Work", href: "/new/work", key: "work" },
-  { label: "Experience", href: "/new/experience", key: "experience" },
-  { label: "About", href: "/new#about", key: "about" },
+  { label: "Services", href: "/#services", key: "services" },
+  { label: "Work", href: "/work", key: "work" },
+  { label: "Experience", href: "/experience", key: "experience" },
+  { label: "About", href: "/#about", key: "about" },
 ];
 
 export function ExecBand() {
@@ -37,7 +37,7 @@ export function ExecBand() {
     <section className="border-t border-white/10 bg-[#0d1830]">
       <div className={`${wrap} flex flex-col items-start justify-center gap-3 py-5 sm:flex-row sm:items-center sm:gap-5`}>
         <p className="text-[16px] text-white/85 sm:text-[17px]">Hiring a full time marketing leader?</p>
-        <Link href="/new/experience" className="inline-flex items-center gap-2 text-[16px] font-semibold sm:text-[17px]" style={{ color: GOLD }}>
+        <Link href="/experience" className="inline-flex items-center gap-2 text-[16px] font-semibold sm:text-[17px]" style={{ color: GOLD }}>
           See my executive experience <Arrow />
         </Link>
       </div>
@@ -54,7 +54,7 @@ export function CtaBand({ title, text, button = "Start the Conversation" }: { ti
           <p className="mt-4 text-[17px] leading-[1.6] text-white/70">{text}</p>
         </div>
         <Link
-          href="/new#contact"
+          href="/#contact"
           className="inline-flex shrink-0 items-center gap-3 rounded-[6px] px-8 py-4 text-[16px] font-semibold text-[#0a1220] transition-opacity hover:opacity-90"
           style={{ background: GOLD }}
         >
@@ -87,7 +87,7 @@ export function SiteFooter() {
             </Link>
           ))}
           <Link
-            href="/new#contact"
+            href="/#contact"
             className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
             style={{ borderColor: GOLD, color: GOLD }}
           >

@@ -5,6 +5,13 @@ const nextConfig = {
   },
   compress: true,
   poweredByHeader: false,
+  async redirects() {
+    // The redesign was previewed under /new. Anything still pointing there lands on the live page.
+    return [
+      { source: '/new', destination: '/', permanent: true },
+      { source: '/new/:path*', destination: '/:path*', permanent: true },
+    ];
+  },
 };
 
 module.exports = nextConfig;

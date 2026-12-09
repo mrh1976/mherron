@@ -7,11 +7,11 @@ import { GOLD, links } from "./chrome";
 /* The one site header. Lives in app/new/layout.tsx, so every page gets it. */
 export default function SiteHeader() {
   const path = usePathname() ?? "";
-  const active = path.startsWith("/new/work") ? "work" : path.startsWith("/new/experience") ? "experience" : "";
+  const active = path.startsWith("/work") ? "work" : path.startsWith("/experience") ? "experience" : "";
   return (
     <header className="border-b border-white/10 bg-[#0a1220]">
       <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-5 lg:px-12 lg:py-6">
-        <Link href="/new" className="flex items-center gap-4" aria-label="Michael Herron home">
+        <Link href="/" className="flex items-center gap-4" aria-label="Michael Herron home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/mh-monogram-white.svg" alt="" aria-hidden="true" className="h-12 w-auto" />
           <span className="h-8 w-px bg-white/25" />
@@ -28,7 +28,7 @@ export default function SiteHeader() {
             ))}
           </ul>
           <Link
-            href="/new#contact"
+            href="/#contact"
             className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
             style={{ borderColor: GOLD, color: GOLD }}
           >

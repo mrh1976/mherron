@@ -19,7 +19,6 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   return {
     title: `${c.title} | Michael Herron`,
     description: c.overview[0]?.slice(0, 160),
-    robots: { index: false, follow: false },
   };
 }
 
@@ -50,9 +49,9 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       <section className="border-b border-white/10">
         <div className={`${wrap} pb-14 pt-10 lg:pb-20 lg:pt-14`}>
           <nav aria-label="Breadcrumb" className="text-[14px] text-white/55">
-            <Link href="/new" className="hover:text-white">Home</Link>
+            <Link href="/" className="hover:text-white">Home</Link>
             <span className="mx-2 text-white/30">/</span>
-            <Link href="/new/work" className="hover:text-white">Work</Link>
+            <Link href="/work" className="hover:text-white">Work</Link>
             <span className="mx-2 text-white/30">/</span>
             <span className="text-white/85">{c.title}</span>
           </nav>
@@ -406,7 +405,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
               {c.related.map((r) => (
                 <li key={r.slug}>
                   <Link
-                    href={`/new/work/${r.slug}`}
+                    href={`/work/${r.slug}`}
                     className="group flex items-center justify-between gap-4 rounded-[10px] border border-white/10 bg-[#0f1a2e] p-6 text-[17px] font-semibold transition-colors hover:border-[#e8a838]/60"
                   >
                     {r.label}
@@ -505,11 +504,11 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       {/* Prev / next */}
       <section className="border-t border-white/10 bg-[#080e1a]">
         <div className={`${wrap} grid divide-white/10 md:grid-cols-2 md:divide-x`}>
-          <Link href={`/new/work/${prev.slug}`} className="group py-10 md:pr-10">
+          <Link href={`/work/${prev.slug}`} className="group py-10 md:pr-10">
             <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/50">Previous</p>
             <p className={`${display} mt-3 text-[24px] font-bold leading-snug transition-colors group-hover:text-[#e8a838]`}>{prev.title}</p>
           </Link>
-          <Link href={`/new/work/${next.slug}`} className="group border-t border-white/10 py-10 md:border-t-0 md:pl-10 md:text-right">
+          <Link href={`/work/${next.slug}`} className="group border-t border-white/10 py-10 md:border-t-0 md:pl-10 md:text-right">
             <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/50">Next</p>
             <p className={`${display} mt-3 text-[24px] font-bold leading-snug transition-colors group-hover:text-[#e8a838]`}>{next.title}</p>
           </Link>

@@ -1,24 +1,22 @@
 import { MetadataRoute } from 'next'
-import { projects } from '@/content/projectsData'
+import { allCaseStudies } from './work/caseStudies'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://mherron.com'
-  
-  // Homepage
-  const homepage = {
-    url: baseUrl,
-    lastModified: new Date(),
-    changeFrequency: 'monthly' as const,
-    priority: 1,
-  }
-  
-  // Generate work pages from projectsData
-  const workPages = projects.map((project) => ({
-    url: `${baseUrl}/work/${project.id}`,
-    lastModified: new Date(),
+  const now = new Date()
+
+  const pages = [
+    { url: baseUrl, priority: 1 },
+    { url: `${baseUrl}/work`, priority: 0.9 },
+    { url: `${baseUrl}/experience`, priority: 0.7 },
+  ].map((p) => ({ ...p, lastModified: now, changeFrequency: 'monthly' as const }))
+
+  const caseStudies = allCaseStudies.map((c) => ({
+    url: `${baseUrl}/work/${c.slug}`,
+    lastModified: now,
     changeFrequency: 'monthly' as const,
     priority: 0.8,
   }))
-  
-  return [homepage, ...workPages]
+
+  return [...pages, ...caseStudies]
 }
