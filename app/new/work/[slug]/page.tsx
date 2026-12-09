@@ -104,20 +104,42 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <Eyebrow>Before and after</Eyebrow>
             <h2 className={`${display} max-w-[820px] text-[32px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[44px]`}>{c.beforeAfter.title}</h2>
             {c.beforeAfter.intro && <p className="mt-5 max-w-[700px] text-[18px] leading-[1.6] text-white/70">{c.beforeAfter.intro}</p>}
-            <ul className="mt-12 space-y-10">
-              {c.beforeAfter.items.map((it) => (
-                <li key={it.src} className="grid gap-6 lg:grid-cols-[1.4fr_1fr] lg:items-center">
-                  <div className="relative w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]" style={{ aspectRatio: it.w / it.h }}>
-                    <Image src={it.src} alt={`${it.label}, ${c.title}`} fill sizes="(min-width:1280px) 700px, 100vw" className="object-cover" />
-                  </div>
-                  <div>
-                    <p className="text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{it.tag}</p>
-                    <h3 className={`${display} mt-3 text-[24px] font-bold leading-snug`}>{it.label}</h3>
-                    <p className="mt-3 text-[16px] leading-[1.65] text-white/65">{it.caption}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
+            <div className="mt-12 space-y-12">
+              {c.beforeAfter.items
+                .reduce<(typeof c.beforeAfter.items)[]>((acc, it) => {
+                  const last = acc[acc.length - 1];
+                  if (it.group && last && last[0].group === it.group) last.push(it);
+                  else acc.push([it]);
+                  return acc;
+                }, [])
+                .map((g) =>
+                  g.length === 1 ? (
+                    <div key={g[0].src} className="grid gap-6 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+                      <div className="relative w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]" style={{ aspectRatio: g[0].w / g[0].h }}>
+                        <Image src={g[0].src} alt={`${g[0].label}, ${c.title}`} fill sizes="(min-width:1280px) 700px, 100vw" className="object-cover" />
+                      </div>
+                      <div>
+                        <p className="text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{g[0].tag}</p>
+                        <h3 className={`${display} mt-3 text-[24px] font-bold leading-snug`}>{g[0].label}</h3>
+                        <p className="mt-3 text-[16px] leading-[1.65] text-white/65">{g[0].caption}</p>
+                      </div>
+                    </div>
+                  ) : (
+                    <div key={g[0].src} className="grid gap-8 md:grid-cols-2">
+                      {g.map((it) => (
+                        <div key={it.src}>
+                          <div className="relative w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]" style={{ aspectRatio: 1357 / 879 }}>
+                            <Image src={it.src} alt={`${it.label}, ${c.title}`} fill sizes="(min-width:1280px) 580px, (min-width:768px) 50vw, 100vw" className="object-cover object-top" />
+                          </div>
+                          <p className="mt-5 text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: GOLD }}>{it.tag}</p>
+                          <h3 className={`${display} mt-2 text-[22px] font-bold leading-snug`}>{it.label}</h3>
+                          <p className="mt-2 text-[15px] leading-[1.65] text-white/65">{it.caption}</p>
+                        </div>
+                      ))}
+                    </div>
+                  ),
+                )}
+            </div>
           </div>
         </section>
       )}

@@ -43,7 +43,7 @@ export type CaseStudy = {
   chapters?: Chapter[];
   playbook?: Step[];
   /** Before and after pairs shown as a large visual section near the top */
-  beforeAfter?: { title: string; intro?: string; items: { src: string; w: number; h: number; tag: string; label: string; caption: string }[] };
+  beforeAfter?: { title: string; intro?: string; items: { group?: string; src: string; w: number; h: number; tag: string; label: string; caption: string }[] };
   logos?: { name: string; src?: string }[];
   logosTitle?: string;
   alsoWork?: { name: string; org: string; goal: string; imgs?: Img[]; /** YouTube id, shown in place of photos */ video?: string }[];
@@ -438,7 +438,7 @@ export const featured: CaseStudy[] = [
     client: "Kadena",
     role: "Chief Marketing Officer",
     period: "2023 to 2025",
-    result: "From hoodies to suits, a full rebrand from retail crypto to institutional finance",
+    result: "A full rebrand from retail crypto to institutional finance",
     thumb: "/images/newkadena-tmb.webp",
     hero: "/images/newkadena-hero.png",
     services: ["Brand strategy", "Brand identity and guidelines", "Messaging and positioning", "Website", "Launch campaign"],
@@ -450,7 +450,7 @@ export const featured: CaseStudy[] = [
     ],
     overview: [
       "Kadena was changing what kind of company it was. It had been a crypto company working to promote a token inside the government regulations of the time. It was becoming a blockchain technology and infrastructure company, built for traditional financial institutions to build financial systems for the digital world. That meant a completely different buyer, and the brand had to change with the business.",
-      "The old brand was bright pink with heavy gradients, built by builders for the retail crypto crowd. There were no brand guidelines, colors changed from one asset to the next, the type was hard to read and the look was far from ADA compliance. It was loud, playful and very degen. #NewKadena was the full rebrand, from hoodies to suits. It covered a brand strategy, a new positioning and messaging framework, a logo and visual identity, the company's first brand guidelines, a redesigned website and a launch the community could take part in.",
+      "The old brand was bright pink with heavy gradients, built by builders for the retail crypto crowd. There were no brand guidelines, colors changed from one asset to the next, the type was hard to read and the look was far from ADA compliance. It was loud, playful and very degen. #NewKadena was the full rebrand. It covered a brand strategy, a new positioning and messaging framework, a logo and visual identity, the company's first brand guidelines, a redesigned website and a launch the community could take part in.",
       "The launch opened with a deliberate moment of disruption. For a week the homepage glitched with growing urgency, hiding a new clue in its source code each day, while teasers on social revealed the new logo a sliver at a time. That visual language carried across social, including coordinated profile takeovers by the community, and it drove hundreds of thousands of impressions. Like any bold rebrand it divided part of the community, but the audience it was built for responded the way we hoped. The financial institutions we showed it to reacted very positively. We went on to close institutional buyers and hire a full team around the brand to sell. It worked.",
     ],
     challenge:
@@ -461,7 +461,7 @@ export const featured: CaseStudy[] = [
         d: "I opened the work by framing the shift for the whole company. Past: pink, builder focused, technology first, everything to everyone and siloed. Future: green, investor and institution focused, marketing first, goal oriented and transparent. Getting leadership to agree on that contrast made every later decision easier.",
       },
       {
-        t: "Build a brand platform, From Hoodies to Suits",
+        t: "Build a brand platform for institutional buyers",
         d: "Working through a mission, vision, purpose, positioning and personality, we landed on a mission to be the infrastructure for the world's infrastructure, and a purpose to provide the foundation for global business. The personality was four words, smart, direct, visionary and mature. The positioning was clear: for businesses leaning into blockchain, Kadena is the infrastructure for your infrastructure, because we have the support, stability and security you and the world need.",
       },
       {
@@ -470,7 +470,7 @@ export const featured: CaseStudy[] = [
       },
       {
         t: "Design an identity that says stability, focus and balance",
-        d: "The new mark was built from three ideas, stability, focus and balance, with progress as the direction. The pink gave way to a restrained navy and green palette, and the logo came in a controlled set of lockups and color pairings. Readability and accessibility were designed in from the start, alongside the credibility the new look needed to carry with institutions. For the first time, Kadena had real brand guidelines, carried through the website, decks, merchandise and community channels.",
+        d: "The new mark was built from three ideas, stability, focus and balance, with progress as the direction. The pink gave way to a restrained navy and green palette, and the logo came in a controlled set of lockups. Readability and accessibility were designed in from the start, alongside the credibility the new look needed to carry with institutions. For the first time, Kadena had real brand guidelines, carried through the website, decks, merchandise and community channels.",
       },
       {
         t: "Launch it as a mystery the community could solve",
@@ -490,7 +490,7 @@ export const featured: CaseStudy[] = [
       },
       {
         t: "Move the whole company, not just the logo",
-        d: "A rebrand only works if the company behaves differently. I laid out the shift as T-shirts to button-ups, X to LinkedIn and Discord to HubSpot, so the channels, the tools and the way we showed up moved with the identity.",
+        d: "A rebrand only works if the company behaves differently. The channels and tools moved too, with LinkedIn alongside X and HubSpot alongside Discord, so the way we showed up matched the new identity.",
       },
     ],
     outcomes: [
@@ -506,11 +506,11 @@ export const featured: CaseStudy[] = [
       intro: "The same company, the same technology, and a very different message to the market.",
       items: [
         { src: "/images/newkadena/logo-before-after.webp", w: 1100, h: 619, tag: "Identity", label: "The mark", caption: "The pink wordmark and gradient K gave way to a navy and green identity built on stability, focus and balance." },
-        { src: "/images/newkadena/before-website-2023.webp", w: 1165, h: 856, tag: "Before", label: "kadena.io, June 2023", caption: "A pink gradient hero, white type on pale pink and a builder and grants message. Nothing here was written for a bank." },
+        { group: "site", src: "/images/newkadena/before-website-2023.webp", w: 1165, h: 856, tag: "Before", label: "kadena.io, June 2023", caption: "A pink gradient hero, white type on pale pink and a builder and grants message. Nothing here was written for a bank." },
+        { group: "site", src: "/images/newkadena/after-website-2024.webp", w: 1357, h: 879, tag: "After", label: "kadena.io, March 2024", caption: "Navy, white and a single warm accent, with high contrast, readable type and one clear idea, Powering the Human Layer of Blockchain. Built to hold up in front of an institutional buyer." },
       ],
     },
     gallery: [
-      "/images/newkadena/logo-system.webp",
       "/images/newkadena/merch-hoodies.webp",
       "/images/newkadena/merch-caps.webp",
       "/images/newkadena/merch-bottles.webp",
