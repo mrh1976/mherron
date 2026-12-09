@@ -156,7 +156,7 @@ const usccChapters: Chapter[] = [
     ],
     result: "Live content produced entirely in house, part of over $2M saved in year one.",
     rows: [],
-    videos: ["CEiiL7CPiAU", "lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw"],
+    videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw"],
   },
   {
     id: "distracted-driving",
