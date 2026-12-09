@@ -247,7 +247,7 @@ export default function NewKadenaPage() {
               For six days the Kadena homepage glitched a little sooner each day, with a hidden piece of code dropped in the source every morning for the community to find. On day seven the new brand took over the page and #NewKadena went live. Geletka+ built the foundation with us, from the logo to the glitch campaign.
             </p>
           </div>
-          <VideoPoster poster={asset("after-slide-blockchain-for-business", "Kadena sales deck cover, The Blockchain for Business")} id="T4Dmpk3Q_mE" title="New Kadena teaser video" />
+          <VideoPoster poster={asset("after-slide-blockchain-for-business", "Kadena sales deck cover, The Blockchain for Business")} id="IcoKrMXLnPw" title="New Kadena website glitch video" />
         </div>
       </section>
 
