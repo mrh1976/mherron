@@ -5,8 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { featured } from "../caseStudies";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../../chrome";
-import { AudienceMap, BrandGallery, CompareSlider, HeroSlides, Placeholder, VideoPoster, type Asset, type GalleryItem } from "./Parts";
-import { HexPattern } from "./HexPattern";
+import { BrandGallery, CompareSlider, Placeholder, VideoPoster, type Asset, type GalleryItem } from "./Parts";
 import { K } from "./palette";
 
 export const metadata: Metadata = {
@@ -46,12 +45,6 @@ function Stat({ v, l, todo }: { v: string; l: string; todo?: boolean }) {
 }
 
 export default function NewKadenaPage() {
-  const slides = [
-    asset("after-slide-blockchain-for-business", "Kadena sales deck cover reading The Blockchain for Business, in white, navy and green"),
-    asset("after-slide-purpose-built", "Kadena sales deck slide reading Purpose-built infrastructure and innovative solutions"),
-    asset("after-slide-250-years", "Kadena sales deck slide reading Combining 250 Years of Blockchain and Traditional Financial Experience, with partner logos"),
-  ];
-
   const R = 16 / 9;
   const gallery: GalleryItem[] = [
     { ...asset("after-slide-blockchain-for-business", "Sales deck cover, The Blockchain for Business"), caption: "Sales deck", ratio: R },
@@ -71,13 +64,18 @@ export default function NewKadenaPage() {
   ];
 
   const swatches = [
-    ["Kadena Green", "#4A9079", K.green, true],
-    ["Alt Green", "#92BCAE", K.altGreen, false],
-    ["Kadena Dark Blue", "#0B1D2E", K.dark, true],
-    ["Alt Blue", "#2C3B4A", K.altBlue, true],
-    ["White", "#FEFDFD", K.white, false],
-    ["Floral Gray", "#F8F8F8", K.gray, false],
-    ["Gainsboro", "#E9E9EB", K.gainsboro, false],
+    ["Black", "#000000", "#000000", true],
+    ["Kadena Green", "#16A474", K.green, true],
+    ["Mint", "#5AC4A1", K.altGreen, false],
+    ["Graphite", "#383838", "#383838", true],
+    ["Off White", "#F8F8F8", K.gray, false],
+    ["White", "#FFFFFF", "#FFFFFF", false],
+  ] as const;
+
+  const accents = [
+    ["Signal Lime", "#7CFF33", "#7CFF33"],
+    ["Signal Pink", "#E61E7C", "#E61E7C"],
+    ["Signal Orange", "#F57F1C", "#F57F1C"],
   ] as const;
 
   const i = featured.findIndex((x) => x.slug === "newkadena");
@@ -87,8 +85,7 @@ export default function NewKadenaPage() {
   return (
     <main className="text-white" style={{ background: NAVY }}>
       {/* 1. Hero */}
-      <section className="relative isolate overflow-hidden border-b border-white/10" style={{ background: K.dark }}>
-        <HexPattern variant="dark" animate className="pointer-events-none absolute inset-0 -z-10 h-full w-full opacity-[0.3]" />
+      <section className="border-b border-white/10">
         <div className={`${wrap} grid items-center gap-14 pb-20 pt-10 lg:grid-cols-[1.05fr_1fr] lg:pb-28 lg:pt-14`}>
           <div>
             <nav aria-label="Breadcrumb" className="mb-10 text-[14px] text-white/55">
@@ -124,7 +121,7 @@ export default function NewKadenaPage() {
               </div>
             </dl>
           </div>
-          <HeroSlides slides={slides} />
+          <Shot a={asset("after-slide-blockchain-for-business", "Kadena sales deck cover reading The Blockchain for Business")} sizes="(min-width:1024px) 560px, 100vw" priority />
         </div>
       </section>
 
@@ -132,7 +129,7 @@ export default function NewKadenaPage() {
       <section className="border-b border-white/10 bg-[#080e1a]">
         <dl className={`${wrap} grid gap-y-10 py-14 sm:grid-cols-2 lg:grid-cols-4 lg:py-16`}>
           <Stat v="0 to 1" l="First brand guidelines in company history" />
-          <Stat v="1" l="Primary buyer the whole brand was built around" />
+          <Stat v="3" l="Audiences served by one brand, led by institutional finance" />
           <Stat v="3 months" l="For the new site to pass all of 2023's traffic" todo />
           <Stat v="4x" l="Engagement rate on X after the rebrand" todo />
         </dl>
@@ -146,98 +143,55 @@ export default function NewKadenaPage() {
           <div className="mt-12">
             <CompareSlider
               before={asset("site-2023", "The kadena.io homepage in June 2023, with a pink gradient hero and the headline Build the future on Kadena")}
-              after={asset("site-2024", "The kadena.io homepage in March 2024, with the headline Powering the Human Layer of Blockchain on a navy background")}
+              after={asset("site-2025", "The kadena.io homepage in the final brand, black with green, headline The Blockchain for Business")}
             />
           </div>
-          <figure className="mt-8 grid items-center gap-6 rounded-[10px] border border-white/10 bg-[#101B30] p-5 md:grid-cols-[1.2fr_1fr] md:p-6">
-            <Shot a={asset("site-2025-home", "The kadena.io homepage in 2025, in the refined Kadena brand")} ratio={2000 / 1450} sizes="(min-width:1024px) 640px, 100vw" fit="object-cover object-top" />
-            <figcaption>
-              <p className="text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: K.altGreen }}>Later</p>
-              <p className={`${display} mt-3 text-[24px] font-bold leading-snug`}>2025 homepage</p>
-            </figcaption>
-          </figure>
-          <div className="mt-8 grid gap-8 md:grid-cols-2">
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
             {[
-              {
-                key: "logo",
-                a: asset("logo-before-pink", "The old Kadena logo, a black and magenta K with the word Kadena in pink"),
-                b: asset("logo-after", "The new Kadena logo, a green K with the word KADENA on navy"),
-                ratio: 1,
-                cap: null,
-              },
-              {
-                key: "event",
-                a: asset("before-devconnect-istanbul-cover", "Cover slide of the 2023 Devconnect Istanbul conference plan, in hot pink"),
-                b: asset("after-istanbul-blockchain-week", "Istanbul Blockchain Week 2025 event graphic in the new Kadena brand"),
-                ratio: 16 / 9,
-                cap: "Same city, same kind of event, two years apart.",
-              },
-            ].map((p) => (
-              <div key={p.key} className="rounded-[10px] border border-white/10 bg-[#101B30] p-5">
-                <div className="grid grid-cols-2 gap-4">
-                  {[
-                    ["Before", p.a],
-                    ["After", p.b],
-                  ].map(([label, a]) => (
-                    <figure key={label as string}>
-                      <Shot a={a as Asset} ratio={p.ratio} sizes="(min-width:1024px) 280px, 45vw" fit="object-cover" />
-                      <figcaption className="mt-3 text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: label === "After" ? K.altGreen : "rgba(255,255,255,0.55)" }}>
-                        {label as string}
-                        {p.key === "event" && <span className="ml-2 font-medium normal-case tracking-normal text-white/50">{label === "Before" ? "Devconnect Istanbul, 2023" : "Istanbul Blockchain Week, 2025"}</span>}
-                      </figcaption>
-                    </figure>
-                  ))}
-                </div>
-                {p.cap && <p className="mt-5 text-[15px] leading-[1.55] text-white/65">{p.cap}</p>}
-              </div>
+              ["Before", "The mark", asset("logo-before-pink", "The old Kadena logo, a black and magenta K with the word Kadena in pink")],
+              ["After", "The mark", asset("logo-after", "The final Kadena logo, a green K with the word KADENA in white on black")],
+              ["Before", "Devconnect Istanbul, 2023", asset("before-devconnect-istanbul-cover", "Cover slide of the 2023 Devconnect Istanbul conference plan, in hot pink")],
+              ["After", "Istanbul Blockchain Week, 2025", asset("after-istanbul-blockchain-week", "Istanbul Blockchain Week 2025 event graphic in the final Kadena brand")],
+            ].map(([label, cap, a]) => (
+              <figure key={(a as Asset).name}>
+                <Shot a={a as Asset} sizes="(min-width:1024px) 580px, 100vw" fit="object-cover" />
+                <figcaption className="mt-3 text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: label === "After" ? K.altGreen : "rgba(255,255,255,0.55)" }}>
+                  {label as string}
+                  <span className="ml-2 font-medium normal-case tracking-normal text-white/55">{cap as string}</span>
+                </figcaption>
+              </figure>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* 4. Past and future */}
-      <section className="border-b border-white/10 bg-[#080e1a] py-16 lg:py-24">
-        <div className={wrap}>
-          <div className="overflow-hidden rounded-[12px] border border-white/10 bg-[#101B30]">
-            <div className="grid grid-cols-2 border-b border-white/10 text-[13px] font-bold uppercase tracking-[0.2em]">
-              <p className="px-6 py-5 text-white/60 sm:px-10">Before</p>
-              <p className="px-6 py-5 sm:px-10" style={{ color: K.green }}>After</p>
-            </div>
-            <ul className="divide-y divide-white/10">
-              {[
-                ["Pink, energetic, sweet", "Green, professional, confident"],
-                ["Technology first", "Marketing first"],
-                ["Everything to everyone", "Goal oriented"],
-                ["Siloed", "Transparent"],
-                ["Builder focused", "Institution focused"],
-              ].map(([a, b]) => (
-                <li key={a} className="grid grid-cols-2">
-                  <p className="px-6 py-6 text-[17px] text-white/60 sm:px-10 sm:text-[22px]">{a}</p>
-                  <p className={`${display} px-6 py-6 text-[17px] font-bold sm:px-10 sm:text-[22px]`} style={{ color: K.altGreen }}>{b}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <p className="mt-6 text-[15px] leading-[1.55] text-white/65">Same city, same kind of event, two years apart.</p>
         </div>
       </section>
 
       {/* 5. The problem */}
-      <section className="border-b border-white/10 py-16 lg:py-24">
+      <section className="border-b border-white/10 bg-[#080e1a] py-16 lg:py-24">
         <div className={wrap}>
           <Eyebrow>The challenge</Eyebrow>
-          <h2 className={h2}>A brand built for builders, asked to sell to institutions.</h2>
+          <h2 className={h2}>From retail only to three audiences, led by institutions.</h2>
           <p className="mt-6 max-w-[760px] text-[18px] leading-[1.7] text-white/75">
-            Kadena had world class technology and a founding team out of JPMorgan, but the brand was talking to everyone at once. Retail holders, developers and financial institutions all landed on the same pink homepage and none of them saw themselves in it. We had a short runway to fix it.
+            When I joined, Kadena had no real marketing strategy and was talking almost entirely to retail investors. We rebuilt the brand around three distinct audiences. About 80 percent of the focus went to traditional finance, but the brand could not alienate builders or the existing community along the way.
           </p>
-          <div className="mt-12">
-            <AudienceMap />
-            <p className={`${display} mt-6 text-[20px] font-bold leading-[1.4]`}>We picked one buyer, the Digital Asset Manager, and built everything around them.</p>
-          </div>
+          <ul className="mt-12 grid gap-5 md:grid-cols-[1.4fr_1fr_1fr]">
+            {[
+              ["80%", "Traditional finance", "Banks, asset managers and fintechs. On the sales side, Digital Asset Managers were the lead buyer, alongside CTOs, analysts and institutional investors.", true],
+              ["Builders", "Software developers", "Engineers who needed proof the technology could carry real products, backed by docs, tools and grants.", false],
+              ["Holders", "Retail investors", "The existing community and KDA holders, kept close while the story grew up.", false],
+            ].map(([k, t, d, lead]) => (
+              <li key={t as string} className="flex flex-col rounded-[12px] border p-8" style={{ borderColor: lead ? K.green : "rgba(255,255,255,0.1)", background: "#101B30" }}>
+                <p className={`${display} text-[40px] font-extrabold leading-none tracking-[-0.02em]`} style={{ color: lead ? K.altGreen : "rgba(255,255,255,0.85)" }}>{k as string}</p>
+                <p className={`${display} mt-4 text-[22px] font-bold`}>{t as string}</p>
+                <p className="mt-3 text-[16px] leading-[1.6] text-white/65">{d as string}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
       {/* 6. The platform */}
-      <section className="border-b border-white/10 bg-[#080e1a] py-16 lg:py-24">
+      <section className="border-b border-white/10 py-16 lg:py-24">
         <div className={wrap}>
           <Eyebrow>The strategy</Eyebrow>
           <h2 className={h2}>Infrastructure for your infrastructure.</h2>
@@ -262,7 +216,7 @@ export default function NewKadenaPage() {
       </section>
 
       {/* 7. Three swaps */}
-      <section className="border-b border-white/10 py-16 lg:py-24">
+      <section className="border-b border-white/10 bg-[#080e1a] py-16 lg:py-24">
         <div className={wrap}>
           <Eyebrow>The operating shift</Eyebrow>
           <h2 className={h2}>We didn&apos;t just change the logo. We changed how the company showed up.</h2>
@@ -270,7 +224,7 @@ export default function NewKadenaPage() {
             {[
               ["X", "LinkedIn", "Where the buyer actually spends time."],
               ["Discord", "HubSpot", "From community chatter to a real sales pipeline."],
-              ["Everyone", "One buyer", "Every message aimed at the Digital Asset Manager."],
+              ["Retail only", "Three audiences", "One brand that spoke to TradFi first without losing builders or holders."],
             ].map(([from, to, d]) => (
               <li key={from} className="flex flex-col rounded-[12px] border border-white/10 bg-[#101B30] p-8">
                 <p className={`${display} text-[22px] font-bold text-white/40 line-through decoration-white/25`}>{from}</p>
@@ -284,7 +238,7 @@ export default function NewKadenaPage() {
       </section>
 
       {/* 8. The launch */}
-      <section className="border-b border-white/10 bg-[#080e1a] py-16 lg:py-24">
+      <section className="border-b border-white/10 py-16 lg:py-24">
         <div className={`${wrap} grid items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-16`}>
           <div>
             <Eyebrow>The launch</Eyebrow>
@@ -298,23 +252,36 @@ export default function NewKadenaPage() {
       </section>
 
       {/* 9. The system */}
-      <section className="border-b border-white/10 py-16 lg:py-24">
+      <section className="border-b border-white/10 bg-[#080e1a] py-16 lg:py-24">
         <div className={wrap}>
           <Eyebrow>The system</Eyebrow>
           <h2 className={h2}>One system for every touchpoint.</h2>
           <p className="mt-6 max-w-[760px] text-[18px] leading-[1.7] text-white/75">
-            Built with John Geletka and the Geletka+ team in a run of long working sessions in Chicago, then pushed further in house into the system below.
+            Built with John Geletka and the Geletka+ team in a run of long working sessions in Chicago, then pushed further in house into a black, white and green system that carried every deck, post and event.
           </p>
 
           <div className="mt-12 rounded-[14px] p-5 sm:p-8" style={{ background: K.gray, color: K.dark }}>
             {/* palette */}
-            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
               {swatches.map(([name, hexv, bg, dark]) => (
                 <li key={hexv} className="overflow-hidden rounded-[10px] border" style={{ borderColor: K.gainsboro, background: K.white }}>
                   <div className="h-24" style={{ background: bg }} role="img" aria-label={`${name} swatch, ${hexv}`} />
                   <div className="p-3">
                     <p className="text-[13px] font-bold leading-tight">{name}</p>
                     <p className="mt-1 font-mono text-[12px]" style={{ color: dark ? K.altBlue : K.altBlue }}>{hexv}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+
+            <p className="mb-3 mt-6 text-[12px] font-bold uppercase tracking-[0.18em]" style={{ color: K.altBlue }}>Accents, used sparingly to mark key points and numbered features</p>
+            <ul className="grid grid-cols-3 gap-3 lg:max-w-[50%]">
+              {accents.map(([name, hexv, bg]) => (
+                <li key={hexv} className="overflow-hidden rounded-[10px] border" style={{ borderColor: K.gainsboro, background: K.white }}>
+                  <div className="h-16" style={{ background: bg }} role="img" aria-label={`${name} swatch, ${hexv}`} />
+                  <div className="p-3">
+                    <p className="text-[13px] font-bold leading-tight">{name}</p>
+                    <p className="mt-1 font-mono text-[12px]" style={{ color: K.altBlue }}>{hexv}</p>
                   </div>
                 </li>
               ))}
@@ -338,38 +305,12 @@ export default function NewKadenaPage() {
               ))}
             </div>
 
-            <div className="mt-5 grid gap-5 md:grid-cols-2">
-              {(["light", "dark"] as const).map((v) => (
-                <div key={v} className="overflow-hidden rounded-[10px] border" style={{ borderColor: K.gainsboro }}>
-                  <HexPattern variant={v} bg className="block aspect-[16/9] h-full w-full" />
-                </div>
-              ))}
-            </div>
-
-            <div className="mx-auto mt-5 grid max-w-[760px] grid-cols-2 gap-5">
-              {[
-                asset("icon-grid-light", "Grid of Kadena brand icons on a light background"),
-                asset("icon-grid-dark", "Grid of Kadena brand icons on a dark background"),
-              ].map((a) => (
-                <Shot key={a.name} a={a} ratio={985 / 1800} sizes="(min-width:1024px) 370px, 45vw" fit="object-cover" />
-              ))}
-            </div>
-
-            <div className="mt-5 grid gap-5 md:grid-cols-3">
-              {[
-                asset("infographic-1", "Kadena infographic in the Kadena brand style"),
-                asset("infographic-2", "A second Kadena infographic in the Kadena brand style"),
-                asset("infographic-3", "A third Kadena infographic in the Kadena brand style"),
-              ].map((a) => (
-                <Shot key={a.name} a={a} ratio={1601 / 1600} sizes="(min-width:1024px) 380px, 100vw" fit="object-cover" />
-              ))}
-            </div>
           </div>
         </div>
       </section>
 
       {/* 10. Brand in use */}
-      <section className="border-b border-white/10 bg-[#080e1a] py-16 lg:py-24">
+      <section className="border-b border-white/10 py-16 lg:py-24">
         <div className={wrap}>
           <Eyebrow>In market</Eyebrow>
           <h2 className={h2}>The brand at work.</h2>
@@ -380,7 +321,7 @@ export default function NewKadenaPage() {
       </section>
 
       {/* 11. Outcome */}
-      <section className="py-16 lg:py-24">
+      <section className="py-16 lg:py-24 bg-[#080e1a]">
         <div className={wrap}>
           <Eyebrow>The outcome</Eyebrow>
           <h2 className={h2}>A brand the sales team could take into any room.</h2>
