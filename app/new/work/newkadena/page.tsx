@@ -340,9 +340,9 @@ export default function NewKadenaPage() {
           </dl>
           <ul className="mt-12 max-w-[820px] space-y-4">
             {[
-              "Closed institutional conversations the old brand couldn't open.",
-              "Built and hired the marketing team around one buyer.",
-              "Created Kadena's first full brand guidelines and design system.",
+              "Created Kadena's first full brand guidelines and design system, carried into every product from the website to the docs and developer tools.",
+              "Took Kadena into traditional finance with a brand built to hold up in front of banks and asset managers.",
+              "Closed multiple regulated institutions and a top 10 asset manager.",
             ].map((o) => (
               <li key={o} className="flex gap-4 text-[18px] leading-[1.55] text-white/80">
                 <span className="mt-[11px] h-[7px] w-[7px] shrink-0 rounded-full" style={{ background: GOLD }} />
