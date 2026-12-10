@@ -232,8 +232,8 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
           <div className={`${wrap} space-y-16 lg:space-y-24`}>
             {c.spotlights.map((x, k) => (
               <div key={x.title} className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${k % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
-                <div className="overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]">
-                  <Image src={x.img.src} alt={x.title} width={x.img.w} height={x.img.h} sizes="(min-width:1024px) 600px, 100vw" className="h-auto w-full" />
+                <div className={`flex justify-center overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e] ${x.img.w < 600 ? "p-10" : ""}`}>
+                  <Image src={x.img.src} alt={x.title} width={x.img.w} height={x.img.h} sizes="(min-width:1024px) 600px, 100vw" className="h-auto w-full" style={{ maxWidth: x.img.w }} />
                 </div>
                 <div>
                   <Eyebrow>{x.eyebrow}</Eyebrow>

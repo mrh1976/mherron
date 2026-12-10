@@ -564,7 +564,7 @@ export const featured: CaseStudy[] = [
     period: "20+ years, still sold today",
     result: "40x profit growth in two years",
     thumb: "/images/zero-friction-tmb.webp",
-    hero: "/images/zero-friction-tmb.webp",
+    hero: "/images/zf-tee-in-play.webp",
     services: ["Product invention", "Brand and positioning", "PGA Tour strategy", "Retail and distribution"],
     stats: [
       { v: "40x", l: "Profit growth in two years" },
@@ -628,8 +628,14 @@ export const featured: CaseStudy[] = [
         text: "By 2007 the Zero Friction website could claim 27 PGA Tour wins and 160 top 10 finishes, making it the winningest performance tee on Tour. Every one of them was earned on merit. We never paid a player to put it in play.",
         img: { src: "/images/zf-2007-header.webp", w: 740, h: 90 },
       },
+      {
+        eyebrow: "The original brand",
+        title: "Built to win the wall.",
+        text: "Tees were sold in plain bags hung on a wall of identical bags. I built the original Zero Friction logo and packaging to break that pattern, with a clear clamshell that put the three prong design front and center so golfers could see the difference before they ever read a word.",
+        img: { src: "/images/zf-original-pack.webp", w: 275, h: 300 },
+      },
     ],
-    gallery: [],
+    gallery: ["/images/zf-tee-yellow.webp", "/images/zf-tee-green.webp", "/images/zero-friction-tmb.webp"],
     videos: [],
   },
   {
