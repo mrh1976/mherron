@@ -138,6 +138,28 @@ const usccChapters: Chapter[] = [
     videos: ["34peid89W18", "ZJZIO7SdjvM", "Lv88nw4tZHg", "wGixKvEWXKw", "zkFUYBp1hBg", "qSsrQek9gyQ", "dFa4cRvH7Vs", "69ngW5vnnOc", "K8rH6ZE2Tec"],
   },
   {
+    id: "brewers-takeover",
+    name: "The Brewers Takeover",
+    org: "In house studio",
+    period: "Milwaukee Brewers partnership",
+    kicker: "A Little League team, a tour bus and a day they will never forget.",
+    stats: [],
+    story: [
+      "A logo on the outfield wall doesn't give anyone a story to tell. So we used our Milwaukee Brewers partnership to create one. A Little League team from Kenosha boarded a U.S. Cellular tour bus for a full Takeover, with time with Bernie Brewer, a game on the field and the kind of big league treatment most kids only dream about.",
+      "The day became a piece of content the community shared because it was about them, not about us.",
+    ],
+    did: [
+      "Turned partnership assets into a one of a kind experience for a local youth team",
+      "Produced the Takeover film in house, from the bus ride to the post game interviews",
+    ],
+    result: "A partnership moment that put the community, not the logo, at the center.",
+    rows: [
+      [{ src: "/images/summerfest/brewers-bus.webp", w: 1280, h: 720 }, { src: "/images/summerfest/brewers-mascot.webp", w: 1280, h: 720 }],
+      [{ src: "/images/summerfest/brewers-field.webp", w: 1280, h: 720 }, { src: "/images/summerfest/brewers-kid.webp", w: 1280, h: 720 }],
+    ],
+    videos: [],
+  },
+  {
     id: "mysteries",
     name: "Mysteries of the Middle of Anywhere",
     org: "In house studio",
@@ -685,7 +707,7 @@ export const featured: CaseStudy[] = [
     gallery: [],
     videos: [],
     chapters: usccChapters,
-    related: [{ slug: "summerfest", label: "Summerfest and live activations" }],
+    related: [{ slug: "summerfest", label: "Summerfest, from a test to a backstage studio" }],
   },
 ];
 
@@ -786,7 +808,7 @@ export const more: CaseStudy[] = projects
 const sf = (n: string) => `/images/summerfest/${n}.webp`;
 const summerfest: CaseStudy = {
   slug: "summerfest",
-  title: "Summerfest and Live Activations",
+  title: "Summerfest",
   category: "Experiential",
   client: "U.S. Cellular",
   role: "Senior Manager, Digital and Social Media",
@@ -815,7 +837,7 @@ const summerfest: CaseStudy = {
   outcomes: [
     "Year one beat every goal the events team set, and they asked us to come back",
     "The events team took over the cost of the program from year two on",
-    "Grew from a table and a 10x10 tent to a backstage trailer, then a permanent studio that still exists today",
+    "Grew from a table and a 10x10 tent to a backstage trailer, then a permanent studio I planned and saw built, still in use today",
     "Every piece of content produced in house, part of more than $2M saved in the studio's first year",
   ],
   chapters: [
@@ -823,7 +845,7 @@ const summerfest: CaseStudy = {
       id: "year-one",
       name: "Year one: the test that took over",
       org: "U.S. Cellular",
-      period: "Social listening and surprise and delight",
+      period: "2014",
       kicker: "A small test with a table and a tent turned into the best performing part of the festival.",
       stats: [],
       story: [
@@ -848,16 +870,16 @@ const summerfest: CaseStudy = {
       id: "newsroom",
       name: "Running the festival like a newsroom",
       org: "In house studio",
-      period: "Years two through four",
+      period: "2015 to 2017",
       kicker: "Once we had our own studio, we stopped reacting to the festival and started covering it.",
       stats: [],
       story: [
-        "With the in house video team in place, the focus shifted to capturing Summerfest and Milwaukee as they happened. We celebrated the city at landmarks like Mader's, Kopp's Frozen Custard and the Miller Caves, sampled food from every booth on the grounds and interviewed customers about why they came back every year.",
+        "With the in house video team in place, the focus shifted to capturing Summerfest and Milwaukee as they happened. We celebrated the city at landmarks like Mader's, Kopp's Frozen Custard, the Miller Caves and the Bronze Fonz, sampled food from every booth on the grounds and interviewed customers about why they came back every year.",
         "We filmed some of the biggest artists of the moment, including Walk the Moon, Dustin Lynch and Lauren Alaina, on 360 cameras and shared it with our communities. While Shut Up and Dance was the number one song in the country, we set up a backstage interview with Walk the Moon for our radio partner, FM 106.1, and produced both the video and the audio. We also arranged interviews for local news stations, hosted meet and greets and staged surprise activations around town.",
         "Speed was the whole point. The crew shot all day, then edited from a backstage trailer or the hotel bar at night so the content went out while the festival was still talking about it.",
       ],
       did: [
-        "Produced festival and city content at Mader's, Kopp's, the Miller Caves and every food booth",
+        "Produced festival and city content at Mader's, Kopp's, the Miller Caves, the Bronze Fonz and every food booth",
         "Captured Walk the Moon, Dustin Lynch and Lauren Alaina in 360 video",
         "Arranged and produced a backstage Walk the Moon interview for FM 106.1, on video and audio",
         "Set up local news interviews, meet and greets and surprise activations around Milwaukee",
@@ -875,17 +897,17 @@ const summerfest: CaseStudy = {
       id: "backstage-studio",
       name: "From a tent to a studio",
       org: "U.S. Cellular",
-      period: "Sponsorship renewal",
+      period: "2014 to 2017",
       kicker: "The footprint grew every year, until it became part of the venue itself.",
       stats: [],
       story: [
-        "Year one was a table and a 10x10 pop up tent. For the next three years the team worked out of a dedicated trailer backstage.",
-        "When U.S. Cellular renewed its sponsorship for the updated venue, my team was deeply involved in the renewal and built a studio backstage into the plan. It gave us a professional space to interview guests and host celebrity Q&As, and it is still there today.",
+        "In 2014 the whole operation was a table and a 10x10 pop up tent. From 2015 through 2017 the team worked out of a dedicated trailer backstage at the U.S. Cellular Connection Stage.",
+        "When U.S. Cellular renewed its sponsorship for a new stage, my team was deeply involved in the renewal. I wrote the plan for a permanent studio backstage, built for interviewing guests and hosting celebrity Q&As, oversaw its construction and was there when the ribbon was cut. I moved on before the next festival, so I never got to use it myself, but the space is still there today.",
       ],
       did: [
         "Scaled the on site footprint from a pop up tent to a backstage trailer",
         "Helped shape the sponsorship renewal for the updated venue",
-        "Designed a permanent backstage studio for interviews and celebrity Q&As",
+        "Planned a permanent backstage studio for interviews and celebrity Q&As and oversaw its construction",
       ],
       result: "A permanent studio at the festival, built from a test that started with a folding table.",
       rows: [
@@ -893,28 +915,7 @@ const summerfest: CaseStudy = {
       ],
       videos: [],
     },
-    {
-      id: "brewers-takeover",
-      name: "The Brewers Takeover",
-      org: "In house studio",
-      period: "Milwaukee Brewers partnership",
-      kicker: "A Little League team, a tour bus and a day they will never forget.",
-      stats: [],
-      story: [
-        "A logo on the outfield wall doesn't give anyone a story to tell. So we used our Milwaukee Brewers partnership to create one. A Little League team from Kenosha boarded a U.S. Cellular tour bus for a full Takeover, with time with Bernie Brewer, a game on the field and the kind of big league treatment most kids only dream about.",
-        "The day became a piece of content the community shared because it was about them, not about us.",
-      ],
-      did: [
-        "Turned partnership assets into a one of a kind experience for a local youth team",
-        "Produced the Takeover film in house, from the bus ride to the post game interviews",
-      ],
-      result: "A partnership moment that put the community, not the logo, at the center.",
-      rows: [
-        [{ src: sf("brewers-bus"), w: 1280, h: 720 }, { src: sf("brewers-mascot"), w: 1280, h: 720 }],
-        [{ src: sf("brewers-field"), w: 1280, h: 720 }, { src: sf("brewers-kid"), w: 1280, h: 720 }],
-      ],
-      videos: [],
-    },
+
   ],
   gallery: [],
   videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw", "WTTaKzoON-k"],
