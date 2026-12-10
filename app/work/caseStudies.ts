@@ -157,7 +157,25 @@ const usccChapters: Chapter[] = [
       [{ src: "/images/summerfest/brewers-bus.webp", w: 1280, h: 720 }, { src: "/images/summerfest/brewers-mascot.webp", w: 1280, h: 720 }],
       [{ src: "/images/summerfest/brewers-field.webp", w: 1280, h: 720 }, { src: "/images/summerfest/brewers-kid.webp", w: 1280, h: 720 }],
     ],
-    videos: [],
+    videos: ["4625JJ-h0rw"],
+  },
+  {
+    id: "live-activations",
+    name: "More live activations",
+    org: "In house studio",
+    period: "Pokémon Go and Iowa Speedway",
+    kicker: "When the moment was big, the in house team was already there with cameras rolling.",
+    stats: [],
+    story: [
+      "The same crew that covered Summerfest moved fast on whatever our communities were talking about. When Pokémon Go took over parks and downtowns in the summer of 2016, we built a U.S. Cellular activation around it. At Iowa Speedway, the team captured a race weekend for our NASCAR fans.",
+    ],
+    did: [
+      "Turned the Pokémon Go craze into a branded activation while it was at its peak",
+      "Produced race weekend content at Iowa Speedway",
+    ],
+    result: "Live content that kept the brand in the moment, produced entirely in house.",
+    rows: [],
+    videos: ["CoANsKll3mk", "WTTaKzoON-k"],
   },
   {
     id: "mysteries",
@@ -925,7 +943,7 @@ const summerfest: CaseStudy = {
 
   ],
   gallery: [],
-  videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw", "WTTaKzoON-k"],
+  videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y"],
   related: [{ slug: "uscellular-psa", label: "U.S. Cellular content series" }],
 };
 
