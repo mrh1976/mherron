@@ -70,7 +70,7 @@ export default function WorkIndex() {
                   href={`/work/${c.slug}`}
                   className="group flex h-full flex-col overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e] transition-colors hover:border-[#e8a838]/60"
                 >
-                  <div className="relative aspect-[4/3] bg-[#0a1220]">
+                  <div className="relative aspect-[400/405] bg-[#0a1220]">
                     <Image src={c.thumb} alt={c.title} fill sizes="(min-width:1024px) 280px, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
                   </div>
                   <div className="p-5">
