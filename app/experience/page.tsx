@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Executive Experience, CMO and Head of Marketing",
   description: "Michael Herron's executive record as CMO at Kadena and Chain Global and Global Head of Marketing at Lukka. Builds AI powered marketing organizations that grow revenue with a fraction of the headcount.",
   alternates: { canonical: "/experience" },
-  openGraph: { url: "/experience", title: "Executive Experience | Michael Herron", description: "CMO at Kadena and Chain Global, Global Head of Marketing at Lukka, and builder of AI powered marketing organizations.", images: ["/og-image-2026.jpg"] },
+  openGraph: { url: "/experience", title: "Executive Experience | Michael Herron", description: "CMO at Kadena and Chain Global, Global Head of Marketing at Lukka, and builder of AI powered marketing organizations.", images: ["/og-mherron.jpg"] },
 };
 
 const stats = [

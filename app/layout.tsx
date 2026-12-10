@@ -26,14 +26,14 @@ export const metadata: Metadata = {
     siteName: "Michael Herron",
     title: "Michael Herron | Fractional CMO and Marketing Executive",
     description: "Marketing leadership, strategic advisory and AI integration that turn complex ideas into measurable results.",
-    images: [{ url: "/og-image-2026.jpg", width: 1200, height: 630, alt: "Michael Herron, fractional CMO and marketing executive" }],
+    images: [{ url: "/og-mherron.jpg", width: 1200, height: 630, alt: "Michael Herron, fractional CMO and marketing executive" }],
   },
   twitter: {
     card: "summary_large_image",
     creator: "@mherron54",
     title: "Michael Herron | Fractional CMO and Marketing Executive",
     description: "Marketing leadership, strategic advisory and AI integration that turn complex ideas into measurable results.",
-    images: ["/og-image-2026.jpg"],
+    images: ["/og-mherron.jpg"],
   },
   icons: {
     icon: [

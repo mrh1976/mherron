@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Work and Case Studies",
   description: "Marketing case studies from Michael Herron, including Tiffany & Co. NFTiff, Lukka's $1.3B valuation, #NewKadena, sports partnerships, Zero Friction Golf Tees and U.S. Cellular.",
   alternates: { canonical: "/work" },
-  openGraph: { url: "/work", title: "Work and Case Studies | Michael Herron", description: "Turnarounds, launches, partnerships and products built from the ground up.", images: ["/og-image-2026.jpg"] },
+  openGraph: { url: "/work", title: "Work and Case Studies | Michael Herron", description: "Turnarounds, launches, partnerships and products built from the ground up.", images: ["/og-mherron.jpg"] },
 };
 
 export default function WorkIndex() {
