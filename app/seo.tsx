@@ -38,7 +38,7 @@ export const org = {
   "@id": ORG_ID,
   name: "Michael Herron LLC",
   url: SITE,
-  image: `${SITE}/og-mherron.jpg`,
+  image: `${SITE}/og-mherron-v2.jpg`,
   logo: `${SITE}/MH-logo.png`,
   founder: { "@id": PERSON_ID },
   description:
