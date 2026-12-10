@@ -566,7 +566,7 @@ export const featured: CaseStudy[] = [
     title: "Zero Friction Golf Tees",
     category: "Inventor & Brand Builder",
     client: "Excel Golf Products (formerly Excel Golf Tee)",
-    role: "Inventor and brand builder",
+    role: "Inventor and founder",
     period: "20+ years, still sold today",
     result: "40x profit growth in two years",
     thumb: "/images/zero-friction-tmb.webp",
@@ -580,7 +580,7 @@ export const featured: CaseStudy[] = [
     ],
     overview: [
       "The golf tee is as old as the game, and nobody had questioned it. Zero Friction started as a joke over lunch and became a patented product that created the performance tee category and the winningest non wooden tee in PGA Tour history. Profit grew 40x in two years, and every competitor since has been chasing it.",
-      "I was at Excel Golf Tee, then the second largest tee manufacturer in the United States, when a distributor mentioned over lunch that he was carrying a magnetic golf glove the USGA had ruled non conforming. We joked about making a tee that couldn't pass USGA standards either. Back at the office, the joke turned into research.",
+      "I was at Excel Golf Tee, then the second largest tee manufacturer in the United States, when a distributor mentioned over lunch that he was carrying a magnetic golf glove the USGA had ruled non conforming. We joked about making a tee that couldn't pass USGA standards either. Back at the office, the joke turned into research, and the research turned into Zero Friction, a business I founded inside Excel that grew into its own company.",
     ],
     challenge:
       "Most golfers can't remember the last time they bought a tee. In an industry where every driver, ball and glove came with a technology story, the tee had none. It was a sliver of wood sold by the bag, with no reason to pick one over another, and the few alternatives on the market were novelties. The challenge was to find a real, provable difference and convince the people who test equipment, the players who make a living with it and the buyers who decide what reaches the shelf.",

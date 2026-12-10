@@ -110,7 +110,7 @@ export const jobs: Job[] = [
 ];
 
 export const earlier =
-  "Influencer and community programs for the Solo Cup brand redesign, launch and brand marketing for 30+ golf destinations at KemperSports including Bandon Dunes and Chambers Bay, and building a patented golf products company that created a new category and launched on the PGA Tour.";
+  "Influencer and community programs for the Solo Cup brand redesign, launch and brand marketing for 30+ golf destinations at KemperSports including Bandon Dunes and Chambers Bay, and founding Zero Friction, a patented golf tee business that created a new category, launched on the PGA Tour and grew into its own company.";
 
 export const strengths = [
   "AI Marketing Systems and Agents",
