@@ -823,19 +823,22 @@ const summerfest: CaseStudy = {
     { v: "Tent → Studio", l: "From a 10x10 pop up to a permanent backstage studio" },
   ],
   overview: [
-    "U.S. Cellular had its name on a stage at Summerfest in Milwaukee, and every year the events team brought the mobile tour, a few prizes and a table of giveaways. Meanwhile local social was exploding, and the festival was the biggest conversation in the market for two weeks. The brand wasn't part of it.",
-    "I offered the events team a deal. Let my team work the festival in real time, and I would pay for all of it. What was planned as a small test beat every goal they had, and it grew into a program the business funded for years, ending with a permanent content studio built backstage that is still in use today.",
+    "U.S. Cellular had its name on a stage at Summerfest in Milwaukee, and every year the events team brought the mobile tour, a few prizes and a table of giveaways. Meanwhile local social was exploding, and for two weeks the festival was the biggest conversation in the market. The sponsorship was buying a logo on a stage, not a place in that conversation.",
+    "I offered the events team a deal. Let my team work the festival in real time, and I would pay for all of it. We went further than anyone expected, becoming the festival's own voice on social. What was planned as a small test beat every goal the events team had, and it grew into a program the business funded for years, ending with a permanent content studio built backstage that is still in use today.",
   ],
   challenge:
-    "During the festival the brand's social channels effectively went dark. Fans asked questions and got no answer, problems went unsolved and great moments went unseen. The events team measured success in foot traffic and giveaways, and nobody was listening to the conversation happening all around the stage.",
+    "Once the gates opened, Summerfest's own social channels went quiet. The entire festival team was working the grounds, so the questions, complaints and problems fans posted to Summerfest went unanswered for hours. Thousands of people were talking to the festival, and nobody was talking back. For a sponsor, that silence was the opportunity.",
   approach: [
     { t: "Start with their goals, not ours", d: "I sat down with the events and activation team to understand what they needed the festival to deliver, then showed how real time social could move their numbers." },
     { t: "Take the risk off the table", d: "They were reluctant, so I funded the entire first year from my own budget. If it failed, it cost them nothing." },
-    { t: "Listen, then show up", d: "We monitored social around the festival, found people who needed help and surprised them on the spot, customers first." },
+    { t: "Become the festival's voice", d: "We offered to act as Summerfest's social arm. My team monitored the festival's pages and answered fans as U.S. Cellular, the official partner, solving problems and answering questions for people who never addressed us at all." },
+    { t: "Listen, then show up", d: "Social listening across the grounds found fans who needed help, and the team surprised them on the spot, customers first." },
     { t: "Become the newsroom", d: "Once the in house studio existed, we shifted from responding to producing, capturing the festival and the city and publishing as close to real time as we could." },
   ],
   outcomes: [
     "Year one beat every goal the events team set, and they asked us to come back",
+    "Engagement on U.S. Cellular's channels surged and traffic to the stage climbed, because the brand was answering everyone at the festival",
+    "Earned the credibility of being the brand that showed up when fans needed help, and showed Summerfest the opportunity so clearly that it later staffed its own social team to take the role back",
     "The events team took over the cost of the program from year two on",
     "Grew from a table and a 10x10 tent to a backstage trailer, then a permanent studio I planned and saw built, still in use today",
     "Every piece of content produced in house, part of more than $2M saved in the studio's first year",
@@ -850,11 +853,13 @@ const summerfest: CaseStudy = {
       stats: [],
       story: [
         "The first year was deliberately simple. A small team on site, a social listening dashboard and a supply of the things festival goers run out of, from U.S. Cellular branded portable chargers to sunscreen, sunglasses, lip balm and ponchos. When someone posted a problem, we found them and fixed it.",
+        "The bigger move was online. With Summerfest's team busy on the grounds, we monitored the festival's pages and replied as U.S. Cellular, the official partner, answering questions and solving problems that had nothing to do with us. Fans got help fast, and they got it from us. Our engagement took off, and so did the traffic to our stage.",
         "One post changed everything. A young woman had brought her sister to her first concert, Bruno Mars, only to learn at the gate that the tickets they bought online were fake. Her sister posted about it, and within minutes my team reached out with free tickets to get them inside. We didn't know they were U.S. Cellular customers. They were.",
         "Bruno Mars' team was watching social too. They thanked U.S. Cellular publicly and upgraded the sisters to the front row, seats we never could have offered. It was the kind of moment no media plan can buy, and it showed the events team exactly what real time social could do.",
       ],
       did: [
         "Funded the full test from my own budget to remove the risk for the events team",
+        "Took over as Summerfest's social arm, answering fans on the festival's pages as the official partner",
         "Ran social listening across the festival to find fans who needed help",
         "Delivered on the spot rescues with chargers, sun gear and ponchos",
         "Turned a ticket scam into a front row Bruno Mars moment",
