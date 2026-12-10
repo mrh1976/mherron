@@ -616,6 +616,12 @@ export const featured: CaseStudy[] = [
     ],
     spotlights: [
       {
+        eyebrow: "The design",
+        title: "Less contact. Less resistance.",
+        text: "A wooden tee cradles the ball in a cup. Zero Friction holds it on three narrow prongs, so far less of the tee touches the ball at impact. These are the drawings filed with the U.S. Patent Office in March 2005, the design that went on to become the winningest non wooden tee in PGA Tour history.",
+        img: { src: "/images/zf-patent-drawings.webp", w: 1624, h: 1134 },
+      },
+      {
         eyebrow: "The patent",
         title: "On the record with the U.S. Patent Office.",
         text: "The three prong design is protected by U.S. Design Patent D516,146, granted in February 2006 with me as a named inventor. It has since been cited by 37 later patents, and the original design is still the one on shelves today. It is one of three patents I hold.",
