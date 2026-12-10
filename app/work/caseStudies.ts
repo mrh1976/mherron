@@ -902,7 +902,7 @@ const summerfest: CaseStudy = {
       stats: [],
       story: [
         "In 2014 the whole operation was a table and a 10x10 pop up tent. From 2015 through 2017 the team worked out of a dedicated trailer backstage at the U.S. Cellular Connection Stage.",
-        "When U.S. Cellular renewed its sponsorship for a new stage, my team was deeply involved in the renewal. I wrote the plan for a permanent studio backstage, built for interviewing guests and hosting celebrity Q&As, oversaw its construction and was there when the ribbon was cut. I moved on before the next festival, so I never got to use it myself, but the space is still there today.",
+        "When U.S. Cellular renewed its sponsorship for a new stage, my team was deeply involved in the renewal. I wrote the plan for a permanent studio backstage, built for interviewing guests and hosting celebrity Q&As, oversaw its construction and was there for the public announcement. I moved on before the next festival, so I never got to use it myself, but the space is still there today.",
       ],
       did: [
         "Scaled the on site footprint from a pop up tent to a backstage trailer",
