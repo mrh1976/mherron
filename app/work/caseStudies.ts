@@ -618,9 +618,9 @@ export const featured: CaseStudy[] = [
       {
         eyebrow: "The patent",
         title: "On the record with the U.S. Patent Office.",
-        text: "The three prong design is protected by U.S. Design Patent D516,146, granted in February 2006 with me as a named inventor. It is one of three patents I hold, and the original design is still the one on shelves today.",
+        text: "The three prong design is protected by U.S. Design Patent D516,146, granted in February 2006 with me as a named inventor. It has since been cited by 37 later patents, and the original design is still the one on shelves today. It is one of three patents I hold.",
         img: { src: "/images/zf-patent-plaque.webp", w: 1600, h: 1120 },
-        link: { label: "View the patent record", url: "https://patents.google.com/patent/USD516146S/en" },
+        link: { label: "View the patent record", url: "https://patents.google.com/patent/USD516146S1/en" },
       },
       {
         eyebrow: "From the archive",
