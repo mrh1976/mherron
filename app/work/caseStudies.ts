@@ -827,11 +827,12 @@ const summerfest: CaseStudy = {
       stats: [],
       story: [
         "U.S. Cellular put its name on the Connection Stage at Summerfest in Milwaukee, and my team covered every one of the festival's 14 days. We listened on social in real time, created surprise and delight moments for the crowd and told the story of the festival, the city and the brand's place in both.",
-        "The stage gave us access most brands never get. With our radio partners we sat down backstage with Walk the Moon while Shut Up and Dance was the number one song in the country, and we filmed headliners like Public Enemy from the front of the stage.",
+        "The stage gave us access most brands never get. While Shut Up and Dance was the number one song in the country, we set up a backstage interview with Walk the Moon for our radio partner, FM 106.1, and my team produced both the video and the audio. We also filmed headliners like Public Enemy from the front of the stage.",
       ],
       did: [
         "Ran 14 days of on site social listening, content and crowd engagement",
         "Staffed a social concierge that answered fans and surprised them in real time",
+        "Arranged and produced a backstage Walk the Moon interview for FM 106.1, on video and audio",
         "Drove festival goers to the U.S. Cellular activation and emerging artist stage",
       ],
       result: "A sponsorship that added to the festival instead of just appearing at it.",
