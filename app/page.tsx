@@ -26,7 +26,7 @@ export default function NewHome() {
     <main className="text-white" style={{ background: NAVY }}>
       {/* Hero */}
       <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[56%]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 hidden lg:block lg:w-[56%]">
           <Image
             src="/images/mike-herron-office.webp"
             alt="Michael Herron"
@@ -73,8 +73,8 @@ export default function NewHome() {
       {/* Stats */}
       <section className="border-t border-white/10">
         <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-8 gap-y-12 px-6 py-16 lg:grid-cols-[repeat(5,auto)] lg:justify-between lg:gap-x-0 lg:px-12 lg:py-20">
-          {stats.map((s) => (
-            <div key={s.label} className="lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0">
+          {stats.map((s, i) => (
+            <div key={s.label} className={`${i === 0 ? "col-span-2 lg:col-span-1 " : ""}lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0`}>
               <dd className="font-[family-name:var(--font-display)] whitespace-nowrap text-[30px] font-bold leading-none tracking-[-0.02em] sm:text-[34px] lg:text-[40px]">{s.value}</dd>
               <dt className="mt-4 text-[12px] font-medium uppercase leading-[1.7] tracking-[0.14em] text-white/60 lg:max-w-[170px]">{s.label}</dt>
             </div>
