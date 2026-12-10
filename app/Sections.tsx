@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import ContactForm from "./ContactForm";
+import { JsonLd, faqs } from "./seo";
 
 const GOLD = "#e8a838";
 const wrap = "mx-auto max-w-[1280px] px-6 lg:px-12";
@@ -326,6 +327,28 @@ export default function Sections() {
             </dl>
           </div>
         </div>
+      </section>
+
+      {/* FAQ */}
+      <section id="faq" className="scroll-mt-8 border-t border-white/10 py-14 sm:py-20 lg:py-28">
+        <div className={`${wrap} grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20`}>
+          <div>
+            <Eyebrow>Questions</Eyebrow>
+            <H2 white="Good questions" gold="before we talk." />
+          </div>
+          <div className="divide-y divide-white/10 border-y border-white/10">
+            {faqs.map((f) => (
+              <details key={f.q} className="group py-6">
+                <summary className={`${display} flex cursor-pointer list-none items-center justify-between gap-6 text-[20px] font-bold leading-snug sm:text-[22px]`}>
+                  <h3>{f.q}</h3>
+                  <span className="shrink-0 text-[26px] font-normal transition-transform group-open:rotate-45" style={{ color: GOLD }} aria-hidden="true">+</span>
+                </summary>
+                <p className="mt-4 max-w-[680px] text-[17px] leading-[1.7] text-white/70">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+        <JsonLd data={{ "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
       </section>
 
       {/* Contact */}

@@ -3,10 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { jobs, earlier, strengths, education } from "./jobs";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../chrome";
+import { JsonLd, SITE, PERSON_ID } from "../seo";
 
 export const metadata: Metadata = {
-  title: "Executive Experience | Michael Herron",
-  description: "Marketing executive who builds AI powered marketing organizations that grow revenue with a fraction of the headcount.",
+  title: "Executive Experience, CMO and Head of Marketing",
+  description: "Michael Herron's executive record as CMO at Kadena and Chain Global and Global Head of Marketing at Lukka. Builds AI powered marketing organizations that grow revenue with a fraction of the headcount.",
+  alternates: { canonical: "/experience" },
+  openGraph: { url: "/experience", title: "Executive Experience | Michael Herron", description: "CMO at Kadena and Chain Global, Global Head of Marketing at Lukka, and builder of AI powered marketing organizations.", images: ["/og-image-2026.jpg"] },
 };
 
 const stats = [
@@ -40,6 +43,7 @@ const logoFor = (id: string) => (["kadena", "chain", "lukka", "fusion92", "mcs",
 export default function ExperiencePage() {
   return (
     <main className="text-white" style={{ background: NAVY }}>
+      <JsonLd data={{ "@type": "ProfilePage", url: `${SITE}/experience`, name: "Michael Herron, Executive Experience", mainEntity: { "@id": PERSON_ID }, about: { "@id": PERSON_ID } }} />
 
       {/* Hero */}
       <section className="border-b border-white/10">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allCaseStudies, getCaseStudy, featured } from "../caseStudies";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../../chrome";
+import { JsonLd, clip, SITE, PERSON_ID } from "../../seo";
 
 // newkadena has its own dedicated page at app/new/work/newkadena, so it must not be prerendered here
 // (a prerendered newkadena.html from this route would shadow the dedicated page on the host).
@@ -16,9 +17,14 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const c = getCaseStudy(params.slug);
   if (!c) return {};
+  const description = clip(`${c.title} case study${c.result ? `: ${c.result}.` : "."} ${c.overview[0] ?? ""}`);
+  const image = c.hero ?? c.thumb;
   return {
-    title: `${c.title} | Michael Herron`,
-    description: c.overview[0]?.slice(0, 160),
+    title: `${c.title} Case Study`,
+    description,
+    alternates: { canonical: `/work/${c.slug}` },
+    openGraph: { type: "article", url: `/work/${c.slug}`, title: `${c.title} | Michael Herron`, description, images: image ? [image] : undefined },
+    twitter: { card: "summary_large_image", title: `${c.title} | Michael Herron`, description, images: image ? [image] : undefined },
   };
 }
 
@@ -44,6 +50,31 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
   return (
     <main className="text-white" style={{ background: NAVY }}>
+      <JsonLd
+        data={[
+          {
+            "@type": "Article",
+            "@id": `${SITE}/work/${c.slug}#case-study`,
+            headline: `${c.title}${c.result ? `: ${c.result}` : ""}`,
+            description: c.overview[0],
+            image: `${SITE}${c.hero ?? c.thumb}`,
+            url: `${SITE}/work/${c.slug}`,
+            author: { "@id": PERSON_ID },
+            publisher: { "@id": PERSON_ID },
+            about: [{ "@type": "Organization", name: c.client }, ...c.services.map((x) => ({ "@type": "Thing", name: x }))],
+            articleSection: c.category,
+            inLanguage: "en-US",
+          },
+          {
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: SITE },
+              { "@type": "ListItem", position: 2, name: "Work", item: `${SITE}/work` },
+              { "@type": "ListItem", position: 3, name: c.title, item: `${SITE}/work/${c.slug}` },
+            ],
+          },
+        ]}
+      />
 
       {/* Hero */}
       <section className="border-b border-white/10">
@@ -76,7 +107,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
           {c.hero && (
             <div className="relative mt-12 aspect-[16/9] w-full overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]">
-              <Image src={c.hero} alt={`${c.title} case study`} fill priority sizes="(min-width:1280px) 1184px, 100vw" className="object-cover" />
+              <Image src={c.hero} alt={`${c.title}, ${c.result || c.category}`} fill priority sizes="(min-width:1280px) 1184px, 100vw" className="object-cover" />
             </div>
           )}
         </div>
@@ -356,7 +387,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                           >
                             <Image
                               src={m.src}
-                              alt={`${ch.name} visual`}
+                              alt={`${ch.name}, ${c.title} case study by Michael Herron`}
                               fill
                               sizes={row.length > 1 ? "(min-width:1024px) 590px, 100vw" : "(min-width:1280px) 1184px, 100vw"}
                               priority={ri === 0}
@@ -495,7 +526,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {c.gallery.map((src) => (
                 <li key={src} className="relative aspect-[4/3] overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]">
-                  <Image src={src} alt={`${c.title} visual`} fill sizes="(min-width:1024px) 380px, 50vw" className="object-cover" unoptimized={src.endsWith(".gif")} />
+                  <Image src={src} alt={`${c.title} case study visual`} fill sizes="(min-width:1024px) 380px, 50vw" className="object-cover" unoptimized={src.endsWith(".gif")} />
                 </li>
               ))}
             </ul>

@@ -3,15 +3,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { featured, more } from "./caseStudies";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../chrome";
+import { JsonLd, SITE, PERSON_ID } from "../seo";
 
 export const metadata: Metadata = {
-  title: "Work | Michael Herron",
-  description: "Case studies in turnarounds, launches, partnerships and products built from scratch.",
+  title: "Work and Case Studies",
+  description: "Marketing case studies from Michael Herron, including Tiffany & Co. NFTiff, Lukka's $1.3B valuation, #NewKadena, sports partnerships, Zero Friction Golf Tees and U.S. Cellular.",
+  alternates: { canonical: "/work" },
+  openGraph: { url: "/work", title: "Work and Case Studies | Michael Herron", description: "Turnarounds, launches, partnerships and products built from the ground up.", images: ["/og-image-2026.jpg"] },
 };
 
 export default function WorkIndex() {
   return (
     <main className="text-white" style={{ background: NAVY }}>
+      <JsonLd data={{ "@type": "CollectionPage", url: `${SITE}/work`, name: "Michael Herron, Work and Case Studies", author: { "@id": PERSON_ID }, mainEntity: { "@type": "ItemList", itemListElement: [...featured, ...more].map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/work/${c.slug}`, name: c.title })) } }} />
 
       <section className="border-b border-white/10">
         <div className={`${wrap} grid gap-8 pb-14 pt-14 lg:grid-cols-[1.3fr_1fr] lg:items-end lg:pb-20 lg:pt-20`}>

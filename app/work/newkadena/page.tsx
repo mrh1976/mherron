@@ -5,12 +5,15 @@ import fs from "node:fs";
 import path from "node:path";
 import { featured } from "../caseStudies";
 import { Arrow, CtaBand, display, Eyebrow, GOLD, NAVY, wrap } from "../../chrome";
+import { JsonLd, SITE, PERSON_ID } from "../../seo";
 import { BrandGallery, CompareSlider, Placeholder, VideoPoster, type Asset, type GalleryItem } from "./Parts";
 import { K } from "./palette";
 
 export const metadata: Metadata = {
-  title: "#NewKadena | Michael Herron",
-  description: "A full rebrand that took Kadena from a pink retail crypto brand to a blockchain institutions would take a meeting with.",
+  title: "#NewKadena Rebrand Case Study",
+  description: "How Michael Herron led the #NewKadena rebrand, taking Kadena from a pink retail crypto brand to a blockchain institutions would take a meeting with.",
+  alternates: { canonical: "/work/newkadena" },
+  openGraph: { type: "article", url: "/work/newkadena", title: "#NewKadena Rebrand | Michael Herron", description: "A full rebrand that took Kadena from a pink retail crypto brand to a blockchain institutions would take a meeting with.", images: ["/images/newkadena-hero.png"] },
 };
 
 /* Every image lives in /public/work/newkadena. If a file is not there yet, the slot renders a
@@ -83,6 +86,12 @@ export default function NewKadenaPage() {
 
   return (
     <main className="text-white" style={{ background: NAVY }}>
+      <JsonLd
+        data={[
+          { "@type": "Article", "@id": `${SITE}/work/newkadena#case-study`, headline: "#NewKadena: rebranding a blockchain for institutional finance", description: "How Michael Herron led the #NewKadena rebrand, taking Kadena from a pink retail crypto brand to a blockchain institutions would take a meeting with.", image: `${SITE}/images/newkadena-hero.png`, url: `${SITE}/work/newkadena`, author: { "@id": PERSON_ID }, publisher: { "@id": PERSON_ID }, about: [{ "@type": "Organization", name: "Kadena" }, { "@type": "Organization", name: "Geletka+" }], articleSection: "Brand & Identity", inLanguage: "en-US" },
+          { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE }, { "@type": "ListItem", position: 2, name: "Work", item: `${SITE}/work` }, { "@type": "ListItem", position: 3, name: "#NewKadena", item: `${SITE}/work/newkadena` }] },
+        ]}
+      />
       {/* 1. Hero */}
       <section className="border-b border-white/10">
         <div className={`${wrap} grid items-center gap-14 pb-20 pt-10 lg:grid-cols-[1.05fr_1fr] lg:pb-28 lg:pt-14`}>
