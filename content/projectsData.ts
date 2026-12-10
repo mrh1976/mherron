@@ -157,7 +157,7 @@ export const projects: Project[] = [
     id: "lukka-unicorn",
     title: "Unicorn Valuation",
     company: "Lukka",
-    description: "When I joined Lukka, the company had just undergone a CEO transition and was preparing for its next phase of growth and funding. Working closely with the CEO, I led the marketing and positioning efforts that supported more than 200 million in capital raised and helped establish Lukka as a unicorn with a 1.35 billion valuation. The effort brought together institutional partners, including Marshall Wace, S&P, CPA.com, State Street, Liberty City Ventures, and Soros, reinforcing Lukka's credibility as the institutional standard for crypto data.",
+    description: "When I joined Lukka, the company had just undergone a CEO transition and was preparing for its next phase of growth and funding. Working closely with the CEO, I led the marketing and positioning efforts behind three funding rounds totaling about $178M, as the valuation grew from $200M to more than $1.3B in ten months. The effort brought together institutional partners, including Marshall Wace, S&P, CPA.com, State Street, Liberty City Ventures, and Soros, reinforcing Lukka's credibility as the institutional standard for crypto data.",
     thumbnail: "/images/lukka-tmb.webp",
     images: [
       "/images/lukkaunicorn-hero.png"

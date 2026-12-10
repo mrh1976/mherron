@@ -18,7 +18,7 @@ export const jobs: Job[] = [
     achievements: [
       "Designed and built a nine agent AI marketing system for a boutique financial services firm covering brand governance, executive and company voice, content strategy, website management, search and AI answer optimization, performance reporting and video production. Replaced a four person freelance team with one coordinator, cutting production cost by about 80% while increasing output and launching a new LinkedIn channel.",
       "Within 60 days of launch, leads doubled against the monthly average, Google impressions grew 4x, blog traffic rose 3.2x, engaged visits from AI assistants grew 5x, and site performance improved from a C to an A grade (mobile PageSpeed 68 to 94, desktop 80 to 100).",
-      "Used AI as the full engineering team to diagnose and rebuild the Shopify storefront of a 46 year old family owned auto parts retailer with about 4,800 products in five weeks. Traced dozens of reported bugs to a single root cause, automated 538 product collections so new inventory files itself, removed a hidden Google penalty risk from every product page, doubled SEO coverage across collections, and identified about $26K a year in platform and app savings. In the first weeks after launch, conversion rate went from 7% below the prior year to 5% above it, and refunds and returns fell 43% year over year.",
+      "Used AI as the full engineering team to diagnose and rebuild the Shopify storefront of a 46 year old family owned auto parts retailer with about 4,800 products in five weeks. Traced dozens of reported bugs to a single root cause, automated 538 product collections so new inventory files itself, removed a hidden Google penalty risk from every product page, doubled SEO coverage across collections, and identified about $26K a year in platform and app savings. In the first month after launch, conversion rate went from 7% below the prior year to 5% above it, and refunds and returns fell 33% year over year.",
       "Completed projects for nine additional organizations across fintech, recruiting, payments, medical technology, premium food, youth sports, athletic training and local business, ranging from naming and rebrands to full builds covering brand strategy, content, lead generation and marketing automation.",
     ],
   },
@@ -44,7 +44,7 @@ export const jobs: Job[] = [
     tagline: "Blockchain technology company running digital asset programs for global brands | Chicago, IL (Remote)",
     achievements: [
       "Led marketing and sales planning for the Tiffany and Co. NFTiff launch, the brand's first digital collectible, which sold out all 250 passes in about 20 minutes, generated about $12.5M and earned global coverage across luxury, technology and mainstream media.",
-      "Built and led the marketing organization across brand, PR, events and partnerships, and negotiated sponsorships with the New England Patriots, Miami Heat and New England Revolution. Relationships built through the Patriots partnership helped close the Tiffany and Co. deal.",
+      "Built and led the marketing organization across brand, PR, events and partnerships, and negotiated sponsorships with the New England Patriots, Miami Heat and New England Revolution. Relationships built through the Patriots partnership helped open and close the Tiffany and Co. deal.",
     ],
   },
   {
