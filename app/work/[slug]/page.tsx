@@ -226,6 +226,31 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </div>
       </section>
 
+      {/* Spotlights */}
+      {c.spotlights && c.spotlights.length > 0 && (
+        <section className="border-t border-white/10 bg-[#080e1a] py-16 lg:py-24">
+          <div className={`${wrap} space-y-16 lg:space-y-24`}>
+            {c.spotlights.map((x, k) => (
+              <div key={x.title} className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${k % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
+                <div className="overflow-hidden rounded-[10px] border border-white/10 bg-[#0f1a2e]">
+                  <Image src={x.img.src} alt={x.title} width={x.img.w} height={x.img.h} sizes="(min-width:1024px) 600px, 100vw" className="h-auto w-full" />
+                </div>
+                <div>
+                  <Eyebrow>{x.eyebrow}</Eyebrow>
+                  <h2 className={`${display} text-[30px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[40px]`}>{x.title}</h2>
+                  <p className="mt-6 text-[18px] leading-[1.7] text-white/75">{x.text}</p>
+                  {x.link && (
+                    <a href={x.link.url} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
+                      {x.link.label} <Arrow size={16} />
+                    </a>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Playbook */}
       {c.playbook && c.playbook.length > 0 && (
         <section className="border-t border-white/10 bg-[#080e1a] py-16 lg:py-24">

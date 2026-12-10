@@ -49,6 +49,8 @@ export type CaseStudy = {
   alsoWork?: { name: string; org: string; goal: string; imgs?: Img[]; /** YouTube id, shown in place of photos */ video?: string }[];
   /** Small attribution line shown under the partner cards (licensed stock photos) */
   credits?: string;
+  /** Image and text features shown after the outcome, e.g. a patent or an archive find */
+  spotlights?: { eyebrow: string; title: string; text: string; img: Img; link?: { label: string; url: string } }[];
   /** Sections that currently hold placeholder copy and need real content */
   filler?: string[];
 };
@@ -566,8 +568,8 @@ export const featured: CaseStudy[] = [
     services: ["Product invention", "Brand and positioning", "PGA Tour strategy", "Retail and distribution"],
     stats: [
       { v: "40x", l: "Profit growth in two years" },
-      { v: "+4 yds", l: "Longer than a wooden tee, independently tested" },
-      { v: "5 yds", l: "Tighter dispersion on every swing" },
+      { v: "+4 yds", l: "Longer than a wooden tee, with 5 yds tighter dispersion" },
+      { v: "27 wins", l: "And 160 top 10s on the PGA Tour by 2007" },
       { v: "Week 1", l: "Winner and runner up on the PGA Tour both teed up with it" },
     ],
     overview: [
@@ -606,9 +608,26 @@ export const featured: CaseStudy[] = [
       "40x profit growth in two years",
       "4 yards longer and 5 yards tighter dispersion than a wooden tee, independently tested at a 100 mph swing speed",
       "Winner and runner up on the PGA Tour both used the tee in its first week",
+      "27 PGA Tour wins and 160 top 10 finishes by 2007, without paying a single player to use it",
+      "Protected by U.S. Design Patent D516,146, with me as a named inventor",
       "Created the performance tee category, with competitors following with similar products",
       "Played by thousands of professional golfers, and still the winningest non wooden tee in PGA Tour history",
       "Still sold today with the original design intact after more than 20 years, and the brand has since grown into Zero Friction Golf, with balls and gloves alongside the tee",
+    ],
+    spotlights: [
+      {
+        eyebrow: "The patent",
+        title: "On the record with the U.S. Patent Office.",
+        text: "The three prong design is protected by U.S. Design Patent D516,146, granted in February 2006 with me as a named inventor. It is one of three patents I hold, and the original design is still the one on shelves today.",
+        img: { src: "/images/zf-patent-plaque.webp", w: 1600, h: 1120 },
+        link: { label: "View the patent record", url: "https://patents.google.com/patent/USD516146S/en" },
+      },
+      {
+        eyebrow: "From the archive",
+        title: "27 wins. 160 top 10s.",
+        text: "By 2007 the Zero Friction website could claim 27 PGA Tour wins and 160 top 10 finishes, making it the winningest performance tee on Tour. Every one of them was earned on merit. We never paid a player to put it in play.",
+        img: { src: "/images/zf-2007-header.webp", w: 740, h: 90 },
+      },
     ],
     gallery: [],
     videos: [],
