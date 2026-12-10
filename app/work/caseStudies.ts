@@ -138,27 +138,6 @@ const usccChapters: Chapter[] = [
     videos: ["34peid89W18", "ZJZIO7SdjvM", "Lv88nw4tZHg", "wGixKvEWXKw", "zkFUYBp1hBg", "qSsrQek9gyQ", "dFa4cRvH7Vs", "69ngW5vnnOc", "K8rH6ZE2Tec"],
   },
   {
-    id: "summerfest",
-    name: "Summerfest and live moments",
-    org: "In house studio",
-    period: "14 days on the ground",
-    kicker: "Fourteen days of live content at the world's largest music festival, produced without an agency.",
-    stats: [],
-    story: [
-      "U.S. Cellular sponsored a stage at Summerfest in Milwaukee, and my team covered every one of its 14 days. We listened on social in real time, created surprise and delight moments for the crowd and told the story of the festival, the city and the brand's place in both. With our radio partners we even sat down with Walk the Moon while Shut Up and Dance was the number one song in the country.",
-      "Our Milwaukee Brewers partnership gave us another stage. We used it to create a one of a kind day at the ballpark for kids from small rural towns.",
-      "The same in house team produced our CES and Pokémon Go work, proving a lean internal studio could match agency output at a fraction of the cost.",
-    ],
-    did: [
-      "Ran 14 days of on site social listening, content and crowd engagement",
-      "Produced every Summerfest, CES and Pokémon Go piece in house",
-      "Used the Brewers partnership to surprise kids from rural communities",
-    ],
-    result: "Agency quality live content produced in house, part of more than $2M saved in year one.",
-    rows: [],
-    videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw", "WTTaKzoON-k"],
-  },
-  {
     id: "mysteries",
     name: "Mysteries of the Middle of Anywhere",
     org: "In house studio",
@@ -706,6 +685,7 @@ export const featured: CaseStudy[] = [
     gallery: [],
     videos: [],
     chapters: usccChapters,
+    related: [{ slug: "summerfest", label: "Summerfest and live activations" }],
   },
 ];
 
@@ -800,6 +780,97 @@ export const more: CaseStudy[] = projects
       videos: p.videos,
     } satisfies CaseStudy;
   });
+
+
+/* ---------- Summerfest and live activations (U.S. Cellular) ---------- */
+const sf = (n: string) => `/images/summerfest/${n}.webp`;
+const summerfest: CaseStudy = {
+  slug: "summerfest",
+  title: "Summerfest and Live Activations",
+  category: "Experiential",
+  client: "U.S. Cellular",
+  role: "Senior Manager, Digital and Social Media",
+  period: "2014 to 2017",
+  result: "Turned sponsorships into live content, produced in house",
+  thumb: "/images/summerfest-tmb.webp",
+  hero: sf("sf-crowd-night"),
+  services: ["Experiential", "Live social", "Content production", "Sponsorship activation"],
+  stats: [
+    { v: "14 days", l: "On the ground at the world's largest music festival" },
+    { v: "100%", l: "Produced by my in house team" },
+    { v: "$2M+", l: "Saved in year one by the in house studio" },
+  ],
+  overview: [
+    "U.S. Cellular spent real money on sponsorships, from a stage at Summerfest in Milwaukee to partnerships with the Brewers, NASCAR and the NBA. The logos were everywhere. What was missing was a reason for anyone to care once they walked past them.",
+    "My team changed that by treating every sponsorship as a live content opportunity. Social stopped being something that showed up after the event and started leading it, with an in house crew on the ground creating moments, listening in real time and telling the story as it happened.",
+  ],
+  challenge:
+    "In 2014, social was brought into sponsorships as an afterthought, stitched into content plans once the event was already locked. Festival goers walked past a branded stage and kept walking. The brand was present, but it wasn't adding anything to the experience.",
+  approach: [
+    { t: "Make social the first thought", d: "We rebuilt the approach so on the ground activity and social were planned together from day one, with social leading the activation rather than covering it." },
+    { t: "Be useful at the event", d: "A social concierge at Summerfest answered questions, solved problems and surprised fans in real time, giving people a reason to seek out the U.S. Cellular stage." },
+    { t: "Treat customers like VIPs", d: "Exclusive access, behind the scenes content and on site perks turned sponsorships into rewards for the people who already chose us." },
+    { t: "Produce it all in house", d: "One internal team shot, edited and published everything, fast enough to keep up with a live event and at a fraction of agency cost." },
+  ],
+  outcomes: [
+    "Social moved from afterthought to the lead channel for sponsorship and experiential programs",
+    "Surprise and delight at Summerfest drove traffic to the U.S. Cellular activation and emerging artist stage",
+    "Every Summerfest, CES and Pokémon Go piece produced in house, part of more than $2M saved in the studio's first year",
+  ],
+  chapters: [
+    {
+      id: "summerfest",
+      name: "Summerfest",
+      org: "In house studio",
+      period: "14 days, every summer",
+      kicker: "Fourteen days of live content at the world's largest music festival, produced without an agency.",
+      stats: [],
+      story: [
+        "U.S. Cellular sponsored a stage at Summerfest in Milwaukee, and my team covered every one of its 14 days. We listened on social in real time, created surprise and delight moments for the crowd and told the story of the festival, the city and the brand's place in both.",
+        "With our radio partners we even sat down with Walk the Moon while Shut Up and Dance was the number one song in the country.",
+      ],
+      did: [
+        "Ran 14 days of on site social listening, content and crowd engagement",
+        "Staffed a social concierge that answered fans and surprised them in real time",
+        "Drove festival goers to the U.S. Cellular activation and emerging artist stage",
+      ],
+      result: "A sponsorship that added to the festival instead of just appearing at it.",
+      rows: [
+        [{ src: sf("sf-crowd-night"), w: 1280, h: 720 }],
+        [{ src: sf("sf-stage-booth"), w: 1280, h: 720 }, { src: sf("sf-food-tour"), w: 1280, h: 720 }],
+        [{ src: sf("sf-grounds-aerial"), w: 1280, h: 720 }, { src: sf("sf-crowd-day"), w: 1280, h: 720 }],
+      ],
+      videos: [],
+    },
+    {
+      id: "brewers-takeover",
+      name: "The Brewers Takeover",
+      org: "In house studio",
+      period: "Milwaukee Brewers partnership",
+      kicker: "A Little League team, a tour bus and a day they will never forget.",
+      stats: [],
+      story: [
+        "A logo on the outfield wall doesn't give anyone a story to tell. So we used our Milwaukee Brewers partnership to create one. A Little League team from Kenosha boarded a U.S. Cellular tour bus for a full Takeover, with time with Bernie Brewer, a game on the field and the kind of big league treatment most kids only dream about.",
+        "The day became a piece of content the community shared because it was about them, not about us.",
+      ],
+      did: [
+        "Turned partnership assets into a one of a kind experience for a local youth team",
+        "Produced the Takeover film in house, from the bus ride to the post game interviews",
+      ],
+      result: "A partnership moment that put the community, not the logo, at the center.",
+      rows: [
+        [{ src: sf("brewers-bus"), w: 1280, h: 720 }, { src: sf("brewers-mascot"), w: 1280, h: 720 }],
+        [{ src: sf("brewers-field"), w: 1280, h: 720 }, { src: sf("brewers-kid"), w: 1280, h: 720 }],
+      ],
+      videos: [],
+    },
+  ],
+  gallery: [],
+  videos: ["lgOeBKoVmRk", "wO4LHT4jD7Y", "CoANsKll3mk", "4625JJ-h0rw", "WTTaKzoON-k"],
+  related: [{ slug: "uscellular-psa", label: "U.S. Cellular content series" }],
+};
+
+more.push(summerfest);
 
 export const allCaseStudies: CaseStudy[] = [...featured, ...more];
 
