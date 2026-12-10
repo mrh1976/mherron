@@ -532,7 +532,12 @@ export const featured: CaseStudy[] = [
     ],
     gallery: [],
     videos: [],
-    chapters: sportsChapters,
+    related: [
+      { slug: "new-england-patriots", label: "New England Patriots and Revolution" },
+      { slug: "miami-heat", label: "Miami Heat" },
+      { slug: "lukka-driven-by-data", label: "Formula E, Driven by Data" },
+      { slug: "croatian-football", label: "Croatian National Football Team" },
+    ],
     logosTitle: "Teams, leagues and partners I have worked with",
     logos: [
       { name: "New England Patriots", src: "/images/Pats-white.png" },
@@ -1031,6 +1036,12 @@ const hrblockDetail: Partial<CaseStudy> = {
   ],
 };
 for (let k = 0; k < more.length; k++) if (more[k].slug === "hrblock") more[k] = { ...more[k], ...hrblockDetail };
+/* Sports partnerships each get their own page, built from the chapter content */
+const sportsPage: Record<string, string> = { "new-england-patriots": "patriots", "miami-heat": "heat", "lukka-driven-by-data": "formula-e", "croatian-football": "croatia" };
+for (let k = 0; k < more.length; k++) {
+  const ch = sportsChapters.find((c) => c.id === sportsPage[more[k].slug]);
+  if (ch) more[k] = { ...more[k], stats: ch.stats, chapters: [ch], gallery: [], videos: [], related: [{ slug: "sports-partnerships", label: "Sports Partnerships, the full playbook" }] };
+}
 for (let k = 0; k < more.length; k++) if (more[k].slug === "chainweb-evm") more[k] = { ...more[k], ...chainwebEvmDetail };
 
 export const allCaseStudies: CaseStudy[] = [...featured, ...more];

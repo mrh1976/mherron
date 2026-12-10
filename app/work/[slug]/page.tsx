@@ -275,7 +275,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       {/* Chapters: mini case studies */}
       {c.chapters && c.chapters.length > 0 && (
         <>
-          <nav aria-label="Chapters" className="z-20 border-y lg:sticky lg:top-0 border-white/10 bg-[#0a1220]/95 backdrop-blur">
+          {c.chapters.length > 1 && <nav aria-label="Chapters" className="z-20 border-y lg:sticky lg:top-0 border-white/10 bg-[#0a1220]/95 backdrop-blur">
             <ul className={`${wrap} flex flex-wrap gap-2 py-4`}>
               {c.chapters.map((ch, k) => (
                 <li key={ch.id}>
@@ -286,15 +286,15 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                 </li>
               ))}
             </ul>
-          </nav>
+          </nav>}
 
           {c.chapters.map((ch, k) => (
             <section key={ch.id} id={ch.id} className={`scroll-mt-6 border-b border-white/10 py-16 lg:scroll-mt-36 lg:py-24 ${k % 2 ? "bg-[#080e1a]" : ""}`}>
               <div className={wrap}>
                 <div className="grid gap-10 lg:grid-cols-[320px_1fr] lg:gap-20">
                   <div>
-                    <p className={`${display} text-[64px] font-bold leading-none`} style={{ color: GOLD }}>{String(k + 1).padStart(2, "0")}</p>
-                    <p className="mt-6 text-[13px] font-semibold uppercase tracking-[0.18em] text-white/55">{ch.org} · {ch.period}</p>
+                    {c.chapters!.length > 1 && <p className={`${display} text-[64px] font-bold leading-none`} style={{ color: GOLD }}>{String(k + 1).padStart(2, "0")}</p>}
+                    <p className={`${c.chapters!.length > 1 ? "mt-6" : ""} text-[13px] font-semibold uppercase tracking-[0.18em] text-white/55`}>{ch.org} · {ch.period}</p>
                   </div>
                   <div className="max-w-[820px]">
                     <h2 className={`${display} text-[34px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[44px]`}>{ch.name}</h2>
