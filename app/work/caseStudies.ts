@@ -247,18 +247,22 @@ const sportsChapters: Chapter[] = [
     period: "2022",
     kicker: "A multi year partnership with Kraft Sports + Entertainment, and the relationship that helped close Tiffany.",
     stats: [
-      { v: "Multi year", l: "Official Web3 and blockchain partner" },
+      { v: "200M+", l: "TV broadcast impressions in the first season" },
+      { v: "21.7M", l: "Earned media impressions from third party outlets" },
       { v: "4", l: "Properties: Patriots, Revolution, Gillette Stadium, Patriot Place" },
-      { v: "1", l: "Deal closed through this relationship" },
     ],
     story: [
       "Chain was a blockchain company most fans had never heard of. The Kraft Group owns one of the most recognizable franchises in sports, plus the New England Revolution, Gillette Stadium and the Patriot Place retail and entertainment district. Partnering with them gave Chain instant credibility and a seat at some very valuable tables.",
-      "I negotiated the deal with Kraft Sports + Entertainment and built an activation plan around premium storytelling, stadium presence and fan moments that tied blockchain to the game day experience. The relationships it opened went on to help close the NFTiff project with Tiffany & Co.",
+      "The audience fit was real. Patriots fans are 2.5x more likely than the national population to buy digital collectibles and far more likely to say they understand crypto well.",
+      "I negotiated the deal with Kraft Sports + Entertainment and built an activation plan around premium storytelling, stadium presence and fan moments that tied blockchain to the game day experience. The partnership launched on September 22, 2022, and the first season ran from weekly game day sweepstakes and sponsored Scoring Drive and Scouting Report content to Chain presenting the final home game of the regular season against the Dolphins on January 1, 2023. By the end of that first season the partnership had generated more than 200 million TV broadcast impressions and 21.7 million earned media impressions.",
+      "The relationships it opened also went on to help close the NFTiff project with Tiffany & Co.",
     ],
     did: [
       "Negotiated a multi year deal that covered the Patriots, the Revolution, Gillette Stadium and Patriot Place under one agreement",
       "Produced branded content and announcement assets for digital and live environments",
       "Built stadium presence and fan campaigns that gave supporters something to do, not just something to see",
+      "Ran weekly game day and season ticket sweepstakes powered by the partnership's hospitality assets",
+      "Took over Gillette Stadium as presenting sponsor of the final home game of the 2022 regular season",
       "Leveraged the partnership relationship to help close the NFTiff project with Tiffany & Co.",
     ],
     result: "A multi year partnership with one of the most recognizable franchises in sports, and the relationship behind the Tiffany deal.",
@@ -400,7 +404,7 @@ export const featured: CaseStudy[] = [
       { v: "~$12.5M", l: "Revenue at launch" },
       { v: "~20 min", l: "To sell out all 250 passes" },
       { v: "250", l: "Limited edition passes" },
-      { v: "1B+", l: "Organic impressions on the story" },
+      { v: "30 ETH", l: "Price per pass, exclusive to CryptoPunks holders" },
     ],
     overview: [
       "NFTiff was Tiffany & Co.'s first step into Web3, built with Yuga Labs and the CryptoPunks community. Just 250 digital passes gave CryptoPunk holders the chance to turn their NFT into a one of a kind Tiffany pendant.",
@@ -418,7 +422,7 @@ export const featured: CaseStudy[] = [
     outcomes: [
       "All 250 passes sold out in about 20 minutes",
       "About $12.5 million in revenue at launch",
-      "Over 1 billion organic impressions and global coverage across luxury, tech and financial media",
+      "Global coverage across luxury, technology, financial and mainstream media",
     ],
     gallery: [],
     videos: byId("tiffany-nftiff").videos,
