@@ -85,8 +85,8 @@ export default function ExperiencePage() {
       {/* Stats */}
       <section className="border-b border-white/10 bg-[#080e1a]">
         <dl className={`${wrap} grid grid-cols-2 gap-x-8 gap-y-10 py-14 lg:grid-cols-[repeat(5,auto)] lg:justify-between lg:gap-x-0 lg:py-16`}>
-          {stats.map((s) => (
-            <div key={s.l} className="lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0">
+          {stats.map((s, i) => (
+            <div key={s.l} className={`${i === 0 ? "col-span-2 lg:col-span-1 " : ""}lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0`}>
               <dt className={`${display} whitespace-nowrap text-[28px] font-bold leading-none tracking-[-0.02em] sm:text-[32px]`}>{s.v}</dt>
               <dd className="mt-4 max-w-[170px] text-[12px] font-medium uppercase leading-[1.7] tracking-[0.14em] text-white/60">{s.l}</dd>
             </div>
