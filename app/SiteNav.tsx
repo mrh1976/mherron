@@ -29,7 +29,7 @@ export default function SiteHeader() {
           </ul>
           <Link
             href="/#contact"
-            className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
+            className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838]/10"
             style={{ borderColor: GOLD, color: GOLD }}
           >
             Let’s Talk

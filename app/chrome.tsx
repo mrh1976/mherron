@@ -88,7 +88,7 @@ export function SiteFooter() {
           ))}
           <Link
             href="/#contact"
-            className="col-span-2 mt-2 rounded-[6px] border px-6 py-3 text-center text-[16px] font-semibold transition-colors sm:mt-0 hover:bg-[#e8a838] hover:text-[#0a1220]"
+            className="col-span-2 mt-2 rounded-[6px] border px-6 py-3 text-center text-[16px] font-semibold transition-colors sm:mt-0 hover:bg-[#e8a838]/10"
             style={{ borderColor: GOLD, color: GOLD }}
           >
             Let’s Talk

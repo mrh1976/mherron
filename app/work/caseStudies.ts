@@ -793,7 +793,7 @@ const summerfest: CaseStudy = {
   period: "2014 to 2017",
   result: "Turned sponsorships into live content, produced in house",
   thumb: "/images/summerfest-tmb.webp",
-  hero: sf("sf-crowd-night"),
+  hero: sf("sf-main-stage-night"),
   services: ["Experiential", "Live social", "Content production", "Sponsorship activation"],
   stats: [
     { v: "14 days", l: "On the ground at the world's largest music festival" },
@@ -826,8 +826,8 @@ const summerfest: CaseStudy = {
       kicker: "Fourteen days of live content at the world's largest music festival, produced without an agency.",
       stats: [],
       story: [
-        "U.S. Cellular sponsored a stage at Summerfest in Milwaukee, and my team covered every one of its 14 days. We listened on social in real time, created surprise and delight moments for the crowd and told the story of the festival, the city and the brand's place in both.",
-        "With our radio partners we even sat down with Walk the Moon while Shut Up and Dance was the number one song in the country.",
+        "U.S. Cellular put its name on the Connection Stage at Summerfest in Milwaukee, and my team covered every one of the festival's 14 days. We listened on social in real time, created surprise and delight moments for the crowd and told the story of the festival, the city and the brand's place in both.",
+        "The stage gave us access most brands never get. With our radio partners we sat down backstage with Walk the Moon while Shut Up and Dance was the number one song in the country, and we filmed headliners like Public Enemy from the front of the stage.",
       ],
       did: [
         "Ran 14 days of on site social listening, content and crowd engagement",
@@ -836,9 +836,32 @@ const summerfest: CaseStudy = {
       ],
       result: "A sponsorship that added to the festival instead of just appearing at it.",
       rows: [
-        [{ src: sf("sf-crowd-night"), w: 1280, h: 720 }],
-        [{ src: sf("sf-stage-booth"), w: 1280, h: 720 }, { src: sf("sf-food-tour"), w: 1280, h: 720 }],
-        [{ src: sf("sf-grounds-aerial"), w: 1280, h: 720 }, { src: sf("sf-crowd-day"), w: 1280, h: 720 }],
+        [{ src: sf("sf-stage-skyline"), w: 1080, h: 1080 }, { src: sf("sf-connection-stage-night"), w: 1080, h: 1080 }, { src: sf("sf-connection-stage-day"), w: 1080, h: 1080 }],
+        [{ src: sf("sf-wtm-interview"), w: 640, h: 640 }, { src: sf("sf-wtm-backstage"), w: 960, h: 540 }],
+        [{ src: sf("sf-public-enemy"), w: 960, h: 540 }, { src: sf("sf-crowd-night"), w: 1280, h: 720 }],
+        [{ src: sf("sf-crowd-golden-hour"), w: 640, h: 640 }, { src: sf("sf-stage-booth"), w: 1280, h: 720 }],
+      ],
+      videos: [],
+    },
+    {
+      id: "in-house-crew",
+      name: "The in house crew",
+      org: "In house studio",
+      period: "Shot, cut and posted on site",
+      kicker: "A festival moves fast. An agency turnaround can't keep up, so we didn't use one.",
+      stats: [],
+      story: [
+        "Live content only works if it goes out while people are still talking about it. My team ran the festival like a newsroom, shooting on the grounds by day, cutting footage on laptops wherever we could find a seat and publishing while the moment was still happening.",
+        "Food tours, artist interviews, crowd moments and fan stories all came from the same small internal crew, with no agency briefs, no approval chains and no production markups.",
+      ],
+      did: [
+        "Shot, edited and published every piece on site with an internal team",
+        "Ran a newsroom style schedule that matched the pace of a live event",
+      ],
+      result: "Agency quality content at newsroom speed, part of more than $2M saved in year one.",
+      rows: [
+        [{ src: sf("sf-bts-food-shoot"), w: 1080, h: 1080 }, { src: sf("sf-food-tour"), w: 1280, h: 720 }],
+        [{ src: sf("sf-grounds-camera"), w: 960, h: 540 }, { src: sf("sf-bts-edit"), w: 1080, h: 1080 }],
       ],
       videos: [],
     },
