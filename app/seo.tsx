@@ -86,7 +86,7 @@ export const faqs = [
   { q: "What does a fractional CMO do?", a: "A fractional CMO is a senior marketing executive who leads your marketing on a part time basis. I set the strategy, build or lead the team, put the right tools and AI systems in place and report on pipeline, revenue and cost, without the expense of a full time executive." },
   { q: "Who does Michael Herron work with?", a: "Technology, SaaS, fintech and blockchain companies, plus growing small businesses that want marketing tied directly to revenue. Past work spans four person startups to Fortune 500 brands like Tiffany & Co., AT&T, H&R Block and United Airlines." },
   { q: "How does an engagement start?", a: "Every engagement begins with a paid strategy session to define your goals. From there you choose the model that fits, a defined project, ongoing fractional CMO leadership or advisory time." },
-  { q: "Do you build AI marketing systems?", a: "Yes. I design and build AI agents, knowledge bots, content engines and CRM automation myself. One nine agent system replaced a four person freelance team at about 80% lower cost and doubled leads within 60 days." },
+  { q: "Do you build AI marketing systems?", a: "Yes. I design and build AI agents, knowledge bots, content engines and CRM automation myself. One nine agent system replaced a four person freelance team at about 80% lower cost and tripled leads within 60 days." },
   { q: "Where are you based?", a: "Chicago, Illinois. I work with clients across the United States, remotely and in person." },
   { q: "Are you open to full time marketing leadership roles?", a: "Yes, for the right CMO, VP of Marketing or Head of Marketing role. The experience page has the complete record." },
 ];

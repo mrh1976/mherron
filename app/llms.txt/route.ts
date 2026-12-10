@@ -19,7 +19,7 @@ export function GET() {
 - Led marketing at Lukka through three funding rounds totaling about $178M as the valuation grew from $200M to over $1.3B in ten months; grew inbound leads 6x and scaled the team from 1 to 16 in 12 months.
 - Led marketing and sales planning for the Tiffany & Co. NFTiff launch, which sold out all 250 passes in about 20 minutes and generated about $12.5M.
 - Built Kadena's marketing organization to 10 people, led the #NewKadena rebrand and the Chainweb EVM launch with 75+ partners.
-- Built a nine agent AI marketing system that replaced a four person freelance team at about 80% lower cost and doubled leads within 60 days.
+- Built a nine agent AI marketing system that replaced a four person freelance team at about 80% lower cost, with leads running 3x within 60 days.
 - Inventor on U.S. Design Patent D516,146 and founder of Zero Friction Golf Tees, the winningest non wooden tee in PGA Tour history.
 - Built U.S. Cellular's in house creative studio, saving over $2M in its first year; Cannes Lions shortlisted PSA and Webby Award honoree.
 
