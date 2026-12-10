@@ -992,6 +992,28 @@ const summerfest: CaseStudy = {
 
 more.push(summerfest);
 
+/* ---------- Chainweb EVM, full case study layered on the generated entry ---------- */
+const chainwebEvmDetail: Partial<CaseStudy> = {
+  overview: [
+    "Chainweb EVM was the biggest product moment in Kadena's history. A network that had run without a single interruption since 2020 was adding 20 new chains running fully standard Solidity and EVM, doubling its capacity and opening the door to the largest developer community in crypto. As CMO I led the go to market.",
+    "We unveiled it at ETHDenver 2025, brought 75+ partner companies into a single coordinated launch and, within three months, reached 8,000+ testnet users and 1,000+ deployed smart contracts.",
+  ],
+  challenge:
+    "Ethereum developers had no reason to look at Kadena. Most of the market knew the name Chainweb, very few knew Pact, and every chain in crypto was claiming to have solved scaling. The launch had to give Solidity builders a reason to care, prove the technology was real and show an ecosystem big enough to bet on.",
+  approach: [
+    { t: "Lead with the builder's pain", d: "No more fighting to get into a block, no gas spikes and no need to run your own appchain. The message spoke to what Solidity developers deal with every day rather than to Kadena's architecture." },
+    { t: "Prove it on day one", d: "A developer preview with two EVM chains was live at launch and demoed on stage and at the booth at ETHDenver, backed by a DevKit and a dedicated landing page for every builder who stopped by." },
+    { t: "Give developers a reason to move now", d: "A $50M grants program and an early access developer community turned interest into projects." },
+    { t: "Show the ecosystem before the product", d: "The teaser campaign brought back the hidden logo idea from #NewKadena, revealing partner logos in stages so the scale and credibility of the ecosystem landed before launch day did." },
+  ],
+  outcomes: [
+    "75+ partner companies coordinated into one launch",
+    "8,000+ testnet users and 1,000+ deployed smart contracts within three months",
+    "Unveiled at ETHDenver 2025 alongside a $50M developer grants program",
+  ],
+};
+for (let k = 0; k < more.length; k++) if (more[k].slug === "chainweb-evm") more[k] = { ...more[k], ...chainwebEvmDetail };
+
 export const allCaseStudies: CaseStudy[] = [...featured, ...more];
 
 export const getCaseStudy = (slug: string) => allCaseStudies.find((c) => c.slug === slug);
