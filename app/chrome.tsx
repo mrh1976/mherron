@@ -80,7 +80,7 @@ export function SiteFooter() {
             ©2026 Michael Herron LLC <span className="mx-2 text-white/30">|</span> Chicago, IL
           </p>
         </div>
-        <nav className="flex flex-wrap items-center gap-x-8 gap-y-4">
+        <nav className="grid grid-cols-2 gap-x-8 gap-y-4 border-t border-white/10 pt-8 sm:flex sm:flex-wrap sm:items-center sm:border-0 sm:pt-0">
           {links.map((l) => (
             <Link key={l.label} href={l.href} className="text-[16px] transition-colors hover:text-[#e8a838]">
               {l.label}
@@ -88,14 +88,14 @@ export function SiteFooter() {
           ))}
           <Link
             href="/#contact"
-            className="rounded-[6px] border px-6 py-3 text-[16px] font-semibold transition-colors hover:bg-[#e8a838] hover:text-[#0a1220]"
+            className="col-span-2 mt-2 rounded-[6px] border px-6 py-3 text-center text-[16px] font-semibold transition-colors sm:mt-0 hover:bg-[#e8a838] hover:text-[#0a1220]"
             style={{ borderColor: GOLD, color: GOLD }}
           >
             Let’s Talk
           </Link>
         </nav>
       </div>
-      <p className={`${wrap} pb-8 text-[12px] leading-[1.6] text-white/40`}>
+      <p className={`${wrap} pb-8 text-[11px] leading-[1.6] text-white/35 sm:text-[12px] sm:text-white/40`}>
         All trademarks, logos and brand names shown on this site are the property of their respective owners and are used only to identify companies I have worked for or partnered with. Their appearance does not imply endorsement or affiliation.
       </p>
     </footer>

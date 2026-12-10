@@ -124,14 +124,14 @@ export default function Sections() {
     <>
       {/* Trusted by */}
       <section className="border-y border-white/10 bg-[#080e1a]">
-        <div className={`${wrap} flex flex-col items-start gap-6 py-12 lg:flex-row lg:items-center lg:gap-12`}>
+        <div className={`${wrap} flex flex-col items-start gap-8 py-10 lg:flex-row lg:py-12 lg:items-center lg:gap-12`}>
           <p className="shrink-0 border-white/20 text-[12px] font-medium uppercase leading-[1.8] tracking-[0.2em] text-white/70 lg:border-r lg:pr-10">
-            Trusted by<br />leading brands
+            Trusted by <br className="hidden lg:block" />leading brands
           </p>
-          <ul className="flex flex-1 flex-wrap items-center gap-x-10 gap-y-6 lg:justify-between">
+          <ul className="grid w-full grid-cols-3 items-center justify-items-center gap-x-6 gap-y-8 lg:flex lg:w-auto lg:flex-1 lg:flex-wrap lg:justify-between lg:gap-x-10 lg:gap-y-6">
             {logos.map((l) => (
               <li key={l.alt}>
-                <Image src={l.src} alt={l.alt} width={l.w} height={48} className={`h-auto max-h-10 w-auto opacity-90 ${l.white ? "" : "brightness-0 invert"}`} style={{ maxWidth: l.w }} />
+                <Image src={l.src} alt={l.alt} width={l.w} height={48} className={`h-auto max-h-8 w-auto max-w-full opacity-90 lg:max-h-10 ${l.white ? "" : "brightness-0 invert"}`} style={{ maxWidth: l.w }} />
               </li>
             ))}
           </ul>
@@ -139,14 +139,14 @@ export default function Sections() {
       </section>
 
       {/* How I work */}
-      <section className="bg-gradient-to-r from-[#0a1220] via-[#0e1c38] to-[#1b3a78] py-20 lg:py-28">
+      <section className="bg-gradient-to-r from-[#0a1220] via-[#0e1c38] to-[#1b3a78] py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
           <Eyebrow>How I work</Eyebrow>
           <H2 white="Ideas are easy." gold="Execution is hard." />
           <p className="mt-8 max-w-[620px] text-[18px] leading-[1.7] text-white/70">
             Most businesses start with tactics like ads, a new website or a social push, and hope it adds up. I start with your goals, pick the right tools and build them myself, then measure everything against revenue.
           </p>
-          <ol className="mt-14 grid border-t border-white/15 lg:grid-cols-3">
+          <ol className="mt-10 lg:mt-14 grid border-t border-white/15 lg:grid-cols-3">
             {steps.map((s, i) => (
               <li key={s.n} className={`flex flex-col py-8 lg:py-12 ${i > 0 ? "lg:border-l lg:border-white/15 lg:pl-10" : "lg:pr-10"} ${i === 1 ? "lg:pr-10" : ""}`}>
                 <p className="mb-4 text-[14px] font-semibold tracking-[0.15em]" style={{ color: GOLD }}>{s.n}</p>
@@ -165,10 +165,10 @@ export default function Sections() {
       </section>
 
       {/* Tools to deploy */}
-      <section id="services" className="scroll-mt-8 py-20 lg:py-28">
+      <section id="services" className="scroll-mt-8 py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
           <SectionHead eyebrow="Services" white="Tools to Deploy." aside="Every engagement starts with your goals. These are some of the tools I use to reach them, and I build them myself." />
-          <div className="mt-14 grid gap-5 md:grid-cols-2 lg:auto-rows-fr lg:grid-cols-3">
+          <div className="mt-10 lg:mt-14 grid gap-5 md:grid-cols-2 lg:auto-rows-fr lg:grid-cols-3">
             {tools.map((t) => (
               <article
                 key={t.t}
@@ -191,10 +191,10 @@ export default function Sections() {
       </section>
 
       {/* AI in practice */}
-      <section className="border-t border-white/10 py-20 lg:py-28">
+      <section className="border-t border-white/10 py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
           <SectionHead eyebrow="AI in practice" white="Real AI work." gold="Real results." aside="Not a slide about AI. These are systems I designed and built, running inside real businesses of every size." />
-          <div className="mt-14 grid gap-5 lg:auto-rows-fr lg:grid-cols-2">
+          <div className="mt-10 lg:mt-14 grid gap-5 lg:auto-rows-fr lg:grid-cols-2">
             {ai.map((a) => (
               <article key={a.t} className={`${card} grid gap-6 p-8 sm:grid-cols-[170px_1fr] sm:p-10`}>
                 <div>
@@ -218,7 +218,7 @@ export default function Sections() {
       </section>
 
       {/* Selected work */}
-      <section id="work" className="scroll-mt-8 border-t border-white/10 py-20 lg:py-28">
+      <section id="work" className="scroll-mt-8 border-t border-white/10 py-14 sm:py-20 lg:py-28">
         <div className={`${wrap} grid gap-12 lg:grid-cols-[320px_1fr]`}>
           <div>
             <Eyebrow>Selected work</Eyebrow>
@@ -259,10 +259,10 @@ export default function Sections() {
       </section>
 
       {/* Ways to work together */}
-      <section className="border-t border-white/10 py-20 lg:py-28">
+      <section className="border-t border-white/10 py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
           <SectionHead eyebrow="Ways to work together" white="Marketing expertise" gold="at the level you need." aside="Every engagement starts with a paid strategy session to define your goals. From there, pick the model that fits where you are today." />
-          <div className="mt-14 grid gap-5 lg:grid-cols-3">
+          <div className="mt-10 lg:mt-14 grid gap-5 lg:grid-cols-3">
             {ways.map((w) => (
               <article key={w.k} className={`flex flex-col rounded-[10px] border bg-[#0f1a2e] p-8 sm:p-9 ${w.featured ? "" : "border-white/10"}`} style={w.featured ? { borderColor: GOLD } : undefined}>
                 <p className="text-[14px] font-semibold uppercase tracking-[0.16em]" style={{ color: GOLD }}>{w.k}</p>
@@ -280,11 +280,11 @@ export default function Sections() {
       </section>
 
       {/* Testimonials */}
-      <section className="border-t border-white/10 py-20 lg:py-28">
+      <section className="border-t border-white/10 py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
           <Eyebrow>In their words</Eyebrow>
           <H2 white="Trusted by founders" gold="and global brands." />
-          <div className="mt-14 grid gap-5 lg:grid-cols-3">
+          <div className="mt-10 lg:mt-14 grid gap-5 lg:grid-cols-3">
             {quotes.map((q) => (
               <figure key={q.n} className={`${card} flex flex-col p-8 sm:p-10`}>
                 <span className={`${display} text-[56px] font-bold leading-none`} style={{ color: GOLD }} aria-hidden="true">“</span>
@@ -300,7 +300,7 @@ export default function Sections() {
       </section>
 
       {/* About */}
-      <section id="about" className="scroll-mt-8 border-t border-white/10 py-20 lg:py-28">
+      <section id="about" className="scroll-mt-8 border-t border-white/10 py-14 sm:py-20 lg:py-28">
         <div className={`${wrap} grid items-start gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20`}>
           <div className="relative aspect-[4/5] overflow-hidden rounded-[10px] border border-white/10 bg-[#13234a]">
             <Image src="/images/mike-herron-office.webp" alt="Michael Herron" fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover object-[50%_15%]" />
@@ -319,8 +319,8 @@ export default function Sections() {
             <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-white/10 pt-8">
               {[["3", "Patents"], ["7", "Businesses founded"], ["50+", "Global brands"]].map(([v, l]) => (
                 <div key={l}>
-                  <dd className={`${display} text-[40px] font-bold leading-none`}>{v}</dd>
-                  <dt className="mt-3 text-[12px] uppercase tracking-[0.18em] text-white/60">{l}</dt>
+                  <dd className={`${display} text-[32px] font-bold leading-none sm:text-[40px]`}>{v}</dd>
+                  <dt className="mt-3 text-[11px] uppercase leading-[1.5] tracking-[0.14em] text-white/60 sm:text-[12px] sm:tracking-[0.18em]">{l}</dt>
                 </div>
               ))}
             </dl>
@@ -329,7 +329,7 @@ export default function Sections() {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="scroll-mt-8 border-t border-white/10 bg-gradient-to-b from-[#0a1220] to-[#10204a] py-20 lg:py-28">
+      <section id="contact" className="scroll-mt-8 border-t border-white/10 bg-gradient-to-b from-[#0a1220] to-[#10204a] py-14 sm:py-20 lg:py-28">
         <div className={`${wrap} grid items-start gap-14 lg:grid-cols-[1.1fr_1fr]`}>
           <div>
             <Eyebrow>Let’s talk</Eyebrow>

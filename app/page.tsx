@@ -41,9 +41,9 @@ export default function NewHome() {
           <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0a1220] to-transparent" />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-[1280px] px-6 pb-16 pt-14 lg:px-12 lg:pb-20 lg:pt-20">
-          <p className="mb-6 text-[13px] font-semibold uppercase tracking-[0.2em] sm:text-[15px]" style={{ color: GOLD }}>
-            Marketing Leadership <span className="mx-2">•</span> Strategic Advisory <span className="mx-2">•</span> AI Integration
+        <div className="relative z-10 mx-auto max-w-[1280px] px-6 pb-12 pt-10 lg:px-12 lg:pb-20 lg:pt-20">
+          <p className="mb-6 flex flex-col gap-1.5 text-[13px] font-semibold uppercase tracking-[0.2em] sm:block sm:text-[15px]" style={{ color: GOLD }}>
+            <span>Marketing Leadership</span><span className="mx-2 hidden sm:inline">•</span><span>Strategic Advisory</span><span className="mx-2 hidden sm:inline">•</span><span>AI Integration</span>
           </p>
           <h1 className="max-w-[900px] font-[family-name:var(--font-display)] text-[44px] font-bold leading-[1.05] tracking-[-0.03em] sm:text-[64px] lg:text-[84px]">
             Turn Complex <br className="hidden sm:block" />Marketing Ideas Into <br className="hidden sm:block" /><span style={{ color: GOLD }}>Measurable Results.</span>
@@ -72,7 +72,7 @@ export default function NewHome() {
 
       {/* Stats */}
       <section className="border-t border-white/10">
-        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-8 gap-y-12 px-6 py-16 lg:grid-cols-[repeat(5,auto)] lg:justify-between lg:gap-x-0 lg:px-12 lg:py-20">
+        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-8 gap-y-10 px-6 py-12 lg:grid-cols-[repeat(5,auto)] lg:justify-between lg:gap-x-0 lg:px-12 lg:py-20">
           {stats.map((s, i) => (
             <div key={s.label} className={`${i === 0 ? "col-span-2 lg:col-span-1 " : ""}lg:border-l lg:border-white/10 lg:pl-8 lg:first:border-l-0 lg:first:pl-0`}>
               <dd className="font-[family-name:var(--font-display)] whitespace-nowrap text-[30px] font-bold leading-none tracking-[-0.02em] sm:text-[34px] lg:text-[40px]">{s.value}</dd>
