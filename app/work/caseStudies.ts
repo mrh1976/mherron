@@ -404,7 +404,7 @@ export const featured: CaseStudy[] = [
       { v: "~$12.5M", l: "Revenue at launch" },
       { v: "~20 min", l: "To sell out all 250 passes" },
       { v: "250", l: "Limited edition passes" },
-      { v: "30 ETH", l: "Price per pass, exclusive to CryptoPunks holders" },
+      { v: "1B+", l: "Organic impressions on the story" },
     ],
     overview: [
       "NFTiff was Tiffany & Co.'s first step into Web3, built with Yuga Labs and the CryptoPunks community. Just 250 digital passes gave CryptoPunk holders the chance to turn their NFT into a one of a kind Tiffany pendant.",
@@ -422,7 +422,7 @@ export const featured: CaseStudy[] = [
     outcomes: [
       "All 250 passes sold out in about 20 minutes",
       "About $12.5 million in revenue at launch",
-      "Global coverage across luxury, technology, financial and mainstream media",
+      "Over 1 billion organic impressions and global coverage across luxury, tech and financial media",
     ],
     gallery: [],
     videos: byId("tiffany-nftiff").videos,
