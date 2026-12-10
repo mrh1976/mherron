@@ -911,7 +911,8 @@ const summerfest: CaseStudy = {
       ],
       result: "A permanent studio at the festival, built from a test that started with a folding table.",
       rows: [
-        [{ src: sf("sf-stage-skyline"), w: 1080, h: 1080 }, { src: sf("sf-connection-stage-night"), w: 1080, h: 1080 }, { src: sf("sf-connection-stage-day"), w: 1080, h: 1080 }],
+        [{ src: sf("sf-connection-stage-day"), w: 1080, h: 1080 }, { src: sf("sf-connection-stage-night"), w: 1080, h: 1080 }],
+        [{ src: sf("sf-stage-skyline"), w: 1080, h: 1080 }, { src: sf("sf-new-stage"), w: 554, h: 554 }],
       ],
       videos: [],
     },
