@@ -147,7 +147,7 @@ const usccChapters: Chapter[] = [
     kicker: "A Little League team, a tour bus and a day they will never forget.",
     stats: [],
     story: [
-      "A logo on the outfield wall doesn't give anyone a story to tell. So we used our Milwaukee Brewers partnership to create one. A Little League team from Kenosha boarded a U.S. Cellular tour bus for a full Takeover, with time with Bernie Brewer, a game on the field and the kind of big league treatment most kids only dream about.",
+      "A logo on the outfield wall doesn't give anyone a story to tell. So we used our Milwaukee Brewers partnership to create one. A Little League team from Kenosha was picked up by a U.S. Cellular tour bus with no explanation, then driven to Miller Park to play their championship game. They got the full big league treatment, from a red carpet and time with Bernie Brewer to pre and post game press conferences.",
       "The day became a piece of content the community shared because it was about them, not about us.",
     ],
     did: [
@@ -213,7 +213,7 @@ const usccChapters: Chapter[] = [
       "Partnered with MullenLowe on a pre-roll built to be noticed rather than skipped",
       "Turned a seven hour video into a national press story",
     ],
-    result: "National press pickup, still cited in coverage of the brand's agency history.",
+    result: "A 2017 Webby Award honoree with national press pickup, still cited in coverage of the brand's agency history.",
     links: [{ label: "Adweek on the MullenLowe and U.S. Cellular relationship, including the seven hour pre-roll", url: "https://www.adweek.com/agencies/u-s-cellular-sends-40-million-creative-account-to-leo-burnett/" }],
     rows: [],
     videos: [],
@@ -1012,6 +1012,25 @@ const chainwebEvmDetail: Partial<CaseStudy> = {
     "Unveiled at ETHDenver 2025 alongside a $50M developer grants program",
   ],
 };
+const hrblockDetail: Partial<CaseStudy> = {
+  overview: [
+    "For 19 tax seasons, Fusion92 and H&R Block worked together to change how people buy and use tax software. The partnership built a direct to consumer channel that put software in people's homes, introduced patented authentication technology and raised the bar for the in store and online experience, adding up to more than $100M in software sales.",
+    "I led the account as Group Account Director, running the retail tax software program end to end, from package design through printing, distribution and point of purchase. When the relationship was at risk, I stepped in as client lead and kept a $3M to $4M a year account, securing several more seasons of revenue.",
+  ],
+  challenge:
+    "Tax software lives or dies in a few short months. Every season the packaging, printing, shipping and in store displays had to land on time, in every retail location, with no room for a slip. And after nearly two decades, a long running agency relationship was at risk of ending.",
+  approach: [
+    { t: "Own the relationship", d: "Stepped in as client lead, rebuilt trust with the H&R Block team and made the agency accountable for outcomes again, not just deliverables." },
+    { t: "Run retail end to end", d: "Managed the full retail software program in one place, from package design and printing to distribution and point of purchase displays, so nothing fell between vendors." },
+    { t: "Keep innovating inside a mature program", d: "Supported the direct to consumer channel and the in store and online experience, keeping a 19 season partnership feeling current." },
+  ],
+  outcomes: [
+    "Retained a $3M to $4M a year account and secured several more seasons of revenue",
+    "A relationship spanning 19 tax seasons and more than $100M in software sales",
+    "Retail tax software delivered end to end, from design and print to distribution and point of purchase",
+  ],
+};
+for (let k = 0; k < more.length; k++) if (more[k].slug === "hrblock") more[k] = { ...more[k], ...hrblockDetail };
 for (let k = 0; k < more.length; k++) if (more[k].slug === "chainweb-evm") more[k] = { ...more[k], ...chainwebEvmDetail };
 
 export const allCaseStudies: CaseStudy[] = [...featured, ...more];
