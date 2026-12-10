@@ -410,8 +410,10 @@ export const featured: CaseStudy[] = [
       "Take a 185 year old luxury house into Web3 without cheapening the brand, and win over a community that can spot anything inauthentic from a mile away.",
     approach: [
       { t: "Align the partners", d: "Get a luxury house, an NFT pioneer and a fiercely loyal community pulling toward one clear idea and one launch date." },
-      { t: "Design the launch mechanics", d: "Limited supply, a simple redemption path and a product genuinely worth owning, so scarcity felt earned rather than manufactured." },
+      { t: "Design the launch mechanics", d: "Just 250 passes at 30 ETH each, available only to CryptoPunks holders, with wallet verification and a simple path from NFT to pendant. Scarcity felt earned rather than manufactured." },
+      { t: "Run a tight countdown", d: "A teaser on July 31 named the date and the price and let the community do the rest. Five days later the launch video went live, followed the same afternoon by a carousel that explained exactly how it worked." },
       { t: "Lead the story across press and community", d: "Seed coverage across luxury, technology and financial media while the community carried the moment on its own channels." },
+      { t: "Carry the experience past the sale", d: "Buyers were kept close through the long build, with a digital render delivered as each pendant's certificate of authenticity and the finished piece arriving months later in the iconic blue box." },
     ],
     outcomes: [
       "All 250 passes sold out in about 20 minutes",
