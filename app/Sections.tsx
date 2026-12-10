@@ -18,7 +18,7 @@ function Eyebrow({ children }: { children: React.ReactNode }) {
 
 function H2({ white, gold }: { white: string; gold?: string }) {
   return (
-    <h2 className={`${display} text-[36px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[48px] lg:text-[56px]`}>
+    <h2 className={`${display} text-[clamp(28px,8vw,36px)] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[48px] lg:text-[56px]`}>
       {white}
       {gold && (
         <>
