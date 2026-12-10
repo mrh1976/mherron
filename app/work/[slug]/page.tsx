@@ -250,10 +250,10 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       {/* Chapters: mini case studies */}
       {c.chapters && c.chapters.length > 0 && (
         <>
-          <nav aria-label="Chapters" className="sticky top-0 z-20 border-y border-white/10 bg-[#0a1220]/95 backdrop-blur">
-            <ul className={`${wrap} flex gap-2 overflow-x-auto py-3`}>
+          <nav aria-label="Chapters" className="z-20 border-y lg:sticky lg:top-0 border-white/10 bg-[#0a1220]/95 backdrop-blur">
+            <ul className={`${wrap} flex flex-wrap gap-2 py-4`}>
               {c.chapters.map((ch, k) => (
-                <li key={ch.id} className="shrink-0">
+                <li key={ch.id}>
                   <a href={`#${ch.id}`} className="inline-flex items-center gap-3 rounded-full border border-white/20 px-4 py-2 text-[14px] font-semibold transition-colors hover:border-[#e8a838] hover:text-[#e8a838]">
                     <span style={{ color: GOLD }}>{String(k + 1).padStart(2, "0")}</span>
                     {ch.name}
@@ -264,7 +264,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
           </nav>
 
           {c.chapters.map((ch, k) => (
-            <section key={ch.id} id={ch.id} className={`scroll-mt-16 border-b border-white/10 py-16 lg:py-24 ${k % 2 ? "bg-[#080e1a]" : ""}`}>
+            <section key={ch.id} id={ch.id} className={`scroll-mt-6 border-b border-white/10 py-16 lg:scroll-mt-36 lg:py-24 ${k % 2 ? "bg-[#080e1a]" : ""}`}>
               <div className={wrap}>
                 <div className="grid gap-10 lg:grid-cols-[320px_1fr] lg:gap-20">
                   <div>
