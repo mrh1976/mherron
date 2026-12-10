@@ -61,7 +61,7 @@ export default function WorkIndex() {
         <div className={wrap}>
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <h2 className={`${display} text-[32px] font-bold tracking-[-0.02em] sm:text-[40px]`}>More work</h2>
-            <p className="max-w-[420px] text-[16px] leading-[1.6] text-white/60">Launches, partnerships and campaigns from across my time at Kadena, Chain, Lukka, Fusion92 and U.S. Cellular.</p>
+            <p className="max-w-[420px] text-[16px] leading-[1.6] text-white/60">More launches, partnerships and campaigns from Kadena, Chain, Lukka, Fusion92 and U.S. Cellular.</p>
           </div>
           <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {more.map((c) => (
@@ -85,7 +85,7 @@ export default function WorkIndex() {
         </div>
       </section>
 
-      <CtaBand title="Have something like this in mind?" text="Tell me what you are trying to move and I will tell you where I would start." />
+      <CtaBand title="Have something like this in mind?" text="Tell me the number you’re trying to move and I’ll tell you exactly where I’d start." />
     </main>
   );
 }

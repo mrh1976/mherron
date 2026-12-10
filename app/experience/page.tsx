@@ -20,17 +20,17 @@ const stats = [
 const bring = [
   {
     t: "Build the team",
-    d: "Marketing organizations that did not exist yet, built from zero.",
+    d: "Marketing organizations built from a blank org chart into teams that deliver.",
     p: ["Built Kadena's marketing team from zero to 10 people", "Scaled Lukka marketing from 1 to 16 in 12 months"],
   },
   {
     t: "Run it on AI",
-    d: "Systems that do the work of a much larger team.",
+    d: "AI systems that give a small team the output of a much larger one.",
     p: ["Nine agent system replaced a four person freelance team and cut production cost about 80%", "AI support system took Kadena's community team from four people to one and a half"],
   },
   {
     t: "Prove the revenue",
-    d: "Marketing measured against pipeline, revenue and cost.",
+    d: "Every program measured against pipeline, revenue and cost.",
     p: ["Lukka valuation from $200M to over $1.3B in ten months", "Tiffany and Co. NFTiff generated about $12.5M at launch"],
   },
 ];
@@ -50,7 +50,7 @@ export default function ExperiencePage() {
               I build AI powered marketing organizations that <span style={{ color: GOLD }}>grow revenue.</span>
             </h1>
             <p className="mt-8 max-w-[640px] text-[18px] leading-[1.65] text-white/70">
-              With a fraction of the headcount. Equally effective with a CEO and board or hands on in the build. If you are hiring a full time marketing leader, here is the complete record.
+              And I do it with a fraction of the usual headcount. I’m as comfortable presenting to a CEO and board as I am building the system myself. If you’re hiring a full time marketing leader, here is the complete record.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
@@ -185,7 +185,7 @@ export default function ExperiencePage() {
         </div>
       </section>
 
-      <CtaBand title="Hiring a marketing leader?" text="Send me the role and what success looks like in the first year. I will tell you honestly whether I am the right person." button="Let's Talk" />
+      <CtaBand title="Hiring a marketing leader?" text="Send me the role and what success looks like in year one. I’ll give you an honest answer on whether I’m the right person for it." button="Let's Talk" />
     </main>
   );
 }

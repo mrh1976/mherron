@@ -171,13 +171,13 @@ export default function NewKadenaPage() {
           <Eyebrow>The challenge</Eyebrow>
           <h2 className={h2}>From retail only to three audiences, led by institutions.</h2>
           <p className="mt-6 max-w-[760px] text-[18px] leading-[1.7] text-white/75">
-            When I joined, Kadena had no real marketing strategy and was talking almost entirely to retail investors. We rebuilt the brand around three distinct audiences. About 80 percent of the focus went to traditional finance, but the brand could not alienate builders or the existing community along the way.
+            When I joined, Kadena had no real marketing strategy and spoke almost entirely to retail investors. We rebuilt the brand around three distinct audiences, putting about 80 percent of the focus on traditional finance while keeping builders and the existing community firmly on board.
           </p>
           <ul className="mt-12 grid gap-5 md:grid-cols-[1.4fr_1fr_1fr]">
             {[
               ["80%", "Traditional finance", "Banks, asset managers and fintechs. On the sales side, Digital Asset Managers were the lead buyer, alongside CTOs, analysts and institutional investors.", true],
-              ["Builders", "Software developers", "Engineers who needed proof the technology could carry real products, backed by docs, tools and grants.", false],
-              ["Holders", "Retail investors", "The existing community and KDA holders, kept close while the story grew up.", false],
+              ["Builders", "Software developers", "Engineers who needed proof the technology could carry real products, backed by the docs, tools and grants to build them.", false],
+              ["Holders", "Retail investors", "The existing community and KDA holders, kept close as the story matured.", false],
             ].map(([k, t, d, lead]) => (
               <li key={t as string} className="flex flex-col rounded-[12px] border p-8" style={{ borderColor: lead ? K.green : "rgba(255,255,255,0.1)", background: "#101B30" }}>
                 <p className={`${display} text-[40px] font-extrabold leading-none tracking-[-0.02em]`} style={{ color: lead ? K.altGreen : "rgba(255,255,255,0.85)" }}>{k as string}</p>
@@ -243,7 +243,7 @@ export default function NewKadenaPage() {
             <Eyebrow>The launch</Eyebrow>
             <h2 className={h2}>We didn&apos;t announce it. We broke the website.</h2>
             <p className="mt-6 text-[18px] leading-[1.7] text-white/75">
-              For six days the Kadena homepage glitched a little sooner each day, with a hidden piece of code dropped in the source every morning for the community to find. On day seven the new brand took over the page and #NewKadena went live. Geletka+ built the foundation with us, from the logo to the glitch campaign.
+              For six days the Kadena homepage glitched a little sooner every visit, and each morning a new clue was hidden in the source code for the community to hunt down. On day seven the new brand took over the page and #NewKadena went live. Geletka+ built the foundation with us, from the logo to the glitch campaign.
             </p>
           </div>
           <VideoPoster poster={asset("after-slide-blockchain-for-business", "Kadena sales deck cover, The Blockchain for Business")} id="IcoKrMXLnPw" title="New Kadena website glitch video" />
@@ -256,7 +256,7 @@ export default function NewKadenaPage() {
           <Eyebrow>The system</Eyebrow>
           <h2 className={h2}>One system for every touchpoint.</h2>
           <p className="mt-6 max-w-[760px] text-[18px] leading-[1.7] text-white/75">
-            Built with John Geletka and the Geletka+ team in a run of long working sessions in Chicago, then pushed further in house into a black, white and green system that carried every deck, post and event.
+            Built with John Geletka and the Geletka+ team over a run of long working sessions in Chicago, then taken further in house into a black, white and green system that carried every deck, post and event.
           </p>
 
           <div className="mt-12 rounded-[14px] p-5 sm:p-8" style={{ background: K.gray, color: K.dark }}>
@@ -380,7 +380,7 @@ export default function NewKadenaPage() {
         </div>
       </section>
 
-      <CtaBand title="Want results like these?" text="Tell me what you are trying to move and I will tell you where I would start. I reply within one business day." />
+      <CtaBand title="Want results like these?" text="Tell me the number you’re trying to move and I’ll tell you exactly where I’d start. I reply within one business day." />
     </main>
   );
 }

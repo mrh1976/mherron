@@ -100,17 +100,17 @@ export const jobs: Job[] = [
     period: "Jan 2011 to May 2017",
     tagline: "One of the longest running regional MMA promotions in the United States | Midwest",
     achievements: [
-      "Helped build the XFO into the Midwest's leading MMA organization, sending more than 100 fighters to the UFC.",
-      "Oversaw attendee experience marketing and audience growth that increased regional visibility and boosted average event attendance by an estimated 30 percent.",
-      "Grew sponsorship and partnership revenue through local and regional brand deals, securing six figure annual commitments.",
-      "Expanded ticket sales year over year through targeted promotion, fighter storytelling, and market specific activations.",
-      "Managed event promotion, sponsorships, and operational planning across more than a decade of live events, culminating in the UFC purchasing the full fight library for exclusive distribution on UFC Fight Pass.",
+      "Helped build XFO into the Midwest's leading MMA organization, a proving ground that sent more than 100 fighters to the UFC.",
+      "Led attendee experience and audience growth marketing, raising regional visibility and lifting average event attendance by an estimated 30%.",
+      "Grew sponsorship revenue through local and regional brand partnerships, securing six figure annual commitments.",
+      "Grew ticket sales year over year with targeted promotion, fighter storytelling and market specific activations.",
+      "Managed promotion, sponsorships and operations across more than a decade of live events, culminating in the UFC acquiring the full fight library for exclusive distribution on UFC Fight Pass.",
     ],
   },
 ];
 
 export const earlier =
-  "Influencer and community programs for the Solo Cup brand redesign, launch and brand marketing for 30+ golf destinations at KemperSports, including Bandon Dunes and Chambers Bay, and founding a patented golf products company that created a new category and launched on the PGA Tour.";
+  "Influencer and community programs for the Solo Cup brand redesign, launch and brand marketing for 30+ golf destinations at KemperSports including Bandon Dunes and Chambers Bay, and building a patented golf products company that created a new category and launched on the PGA Tour.";
 
 export const strengths = [
   "AI Marketing Systems and Agents",

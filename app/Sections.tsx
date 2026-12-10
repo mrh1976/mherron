@@ -62,40 +62,40 @@ const logos = [
 ];
 
 const steps = [
-  { n: "01", t: "Define the Goals", d: "More pipeline, bigger deals or lower costs. We agree on the number that matters before any money gets spent.", v: "$2M+", l: "Saved in year one after a marketing mix analysis moved budget to digital" },
-  { n: "02", t: "Deploy the Right Tools", d: "Strategy, creative, websites, CRM and AI. I pick what moves the number and build it myself.", v: "$200K+", l: "Redirected a year by an AI support system at Kadena" },
-  { n: "03", t: "Prove the Revenue", d: "Pipeline, revenue and cost, tracked from the first dollar. No vanity metrics.", v: "6x", l: "Inbound lead growth at Lukka" },
+  { n: "01", t: "Define the Goals", d: "More pipeline, bigger deals or lower costs. We agree on the one number that matters before a dollar is spent.", v: "$2M+", l: "Saved in year one after a marketing mix analysis moved budget to digital" },
+  { n: "02", t: "Deploy the Right Tools", d: "Strategy, creative, websites, CRM and AI. I choose what will move that number, then build it myself.", v: "$200K+", l: "Redirected a year by an AI support system at Kadena" },
+  { n: "03", t: "Prove the Revenue", d: "Pipeline, revenue and cost, tracked from the first dollar. If it doesn’t show up in the numbers, it doesn’t count.", v: "6x", l: "Inbound lead growth at Lukka" },
 ];
 
 const tools = [
-  { icon: Icons.chip, t: "AI Integration and Automation", d: "I build the systems, not just the strategy. Knowledge bots, content engines, CRM automation and workflow tools that save real hours and real money.", v: "60%+", l: "fewer human hours on community support", featured: true },
-  { icon: Icons.trend, t: "Fractional CMO", d: "Senior marketing leadership without a full time hire. I set the strategy, build the team and the systems, and stay accountable for results.", v: "3x", l: "full time Chief Marketing Officer" },
-  { icon: Icons.rocket, t: "Go to Market and Launches", d: "Positioning, messaging, channel plans and sales enablement for launches that need to land the first time.", v: "75+", l: "partners coordinated for a single launch" },
-  { icon: Icons.star, t: "Brand and Positioning", d: "Rebrands and repositioning built around your ideal customer, with messaging your sales team will actually use.", v: "15+", l: "rebrands led" },
-  { icon: Icons.users, t: "Marketing Team Building", d: "Hiring, structure and process for your first marketing team, or for the team that has to carry you to the next stage.", v: "1 → 16", l: "team built in 12 months" },
-  { icon: Icons.monitor, t: "Websites and Content", d: "Fast, search friendly websites and content engines that keep publishing without a full team behind them.", v: "100+", l: "websites built" },
+  { icon: Icons.chip, t: "AI Integration and Automation", d: "Strategy is only half of it. I design and build the knowledge bots, content engines, CRM automations and workflow tools that give your team hours back and take real cost out of the business.", v: "60%+", l: "fewer human hours on community support", featured: true },
+  { icon: Icons.trend, t: "Fractional CMO", d: "Executive marketing leadership without the full time salary. I set the strategy, build the team and the systems behind it, and own the results.", v: "3x", l: "full time Chief Marketing Officer" },
+  { icon: Icons.rocket, t: "Go to Market and Launches", d: "Positioning, messaging, channel plans and sales enablement for launches that only get one shot to land.", v: "75+", l: "partners coordinated for a single launch" },
+  { icon: Icons.star, t: "Brand and Positioning", d: "Rebrands and repositioning built around the customer you most want to win, with messaging your sales team will actually use.", v: "15+", l: "rebrands led" },
+  { icon: Icons.users, t: "Marketing Team Building", d: "Hiring, structure and process for your first marketing team, or for the team that has to carry you to the next stage of growth.", v: "1 → 16", l: "team built in 12 months" },
+  { icon: Icons.monitor, t: "Websites and Content", d: "Fast, search friendly websites and content engines that keep publishing long after launch, without a full team behind them.", v: "100+", l: "websites built" },
 ];
 
 const ai = [
-  { v: "3x", vl: "Leads in 60 days", who: "Boutique financial services firm", t: "A 9 agent AI marketing team", d: "Nine AI agents now handle brand checks, content strategy, website updates, search reporting and video editing, all run by one coordinator. They replaced a four person freelance team at about 80% lower cost. Leads tripled in 60 days, blog traffic grew 3.2x and visits from AI assistants grew 5x.", tags: ["AI agents", "Google Search Console", "Riverside", "SEO - AEO - GEO"] },
-  { v: "$200K+", vl: "Saved per year", who: "Kadena", t: "Community and developer knowledge system", d: "Trained on company content, brand guidelines and technical docs, then deployed into Telegram and Discord. It handled what used to take a four person team, cut developer support from about 11 hours a week to under 3 hours a month, and the savings went back into growth programs.", tags: ["LLM knowledge base", "Discord", "Telegram"] },
-  { v: "1", vl: "Person running the whole engine", who: "GetSorted Autos", t: "AI content engine for a small business", d: "An AI voiced animated spokesperson, a scripted content calendar, scheduled posting across four platforms and a Reddit monitoring dashboard. Real client deals become blog posts and videos every week.", tags: ["Resemble AI", "Character Animator", "Python", "Buffer"] },
-  { v: "$0", vl: "Monthly software cost", who: "Vince Thomas Basketball", t: "Player CRM and automation", d: "A simple CRM that captures players from the website, tracks alumni status and level of play, and sends segmented email and SMS with automatic confirmations, all on free tools.", tags: ["CRM", "Email and SMS", "Website capture"] },
+  { v: "3x", vl: "Leads in 60 days", who: "Boutique financial services firm", t: "A 9 agent AI marketing team", d: "Nine AI agents now cover brand review, content strategy, website updates, search reporting and video editing, managed by a single coordinator agent. The system replaced a four person freelance team at roughly 80% lower cost. Within 60 days leads tripled, blog traffic grew 3.2x and visits from AI assistants grew 5x.", tags: ["AI agents", "Google Search Console", "Riverside", "SEO - AEO - GEO"] },
+  { v: "$200K+", vl: "Saved per year", who: "Kadena", t: "Community and developer knowledge system", d: "Trained on company content, brand guidelines and technical documentation, then deployed inside Telegram and Discord. It took on the work of a four person team, cut developer support from about 11 hours a week to under 3 hours a month and freed that budget for growth programs.", tags: ["LLM knowledge base", "Discord", "Telegram"] },
+  { v: "1", vl: "Person running the whole engine", who: "GetSorted Autos", t: "AI content engine for a small business", d: "An animated spokesperson with an AI voice, a scripted content calendar, scheduled posting across four platforms and a Reddit monitoring dashboard. Every week, real client deals become new blog posts and videos without a marketing team.", tags: ["Resemble AI", "Character Animator", "Python", "Buffer"] },
+  { v: "$0", vl: "Monthly software cost", who: "Vince Thomas Basketball", t: "Player CRM and automation", d: "A lightweight CRM that captures players straight from the website, tracks alumni status and level of play and sends segmented email and SMS with automatic confirmations. Built entirely on free tools.", tags: ["CRM", "Email and SMS", "Website capture"] },
 ];
 
 const work = [
   { cat: "Luxury & Web3", t: "Tiffany & Co. NFTiff", result: "Sold out in about 20 minutes", img: "/images/nftiff-tmb.webp", href: "/work/tiffany-nftiff" },
   { cat: "Turnaround & Growth", t: "Lukka", result: "From near shutdown to a $1.3B valuation", img: "/images/lukka-tmb.webp", href: "/work/lukka-unicorn" },
-  { cat: "Sports partnership", t: "Sports Partnerships", result: "Sports as a business tool, from the Patriots and Heat to Formula E", img: "/images/sports-tmb.webp", href: "/work/sports-partnerships" },
+  { cat: "Sports partnership", t: "Sports Partnerships", result: "Sports turned into a sales tool, from the Patriots and Heat to Formula E", img: "/images/sports-tmb.webp", href: "/work/sports-partnerships" },
   { cat: "Inventor & Brand Builder", t: "Zero Friction Golf Tees", result: "40x profit growth in two years", img: "/images/zero-friction-tmb.webp", href: "/work/zero-friction-golf-tees" },
-  { cat: "Brand & identity", t: "#NewKadena", result: "A full rebrand of a global blockchain platform", img: "/images/newkadena-tmb.webp", href: "/work/newkadena" },
+  { cat: "Brand & identity", t: "#NewKadena", result: "Repositioned a global blockchain for institutional finance", img: "/images/newkadena-tmb.webp", href: "/work/newkadena" },
   { cat: "Efficiency", t: "US Cellular", result: "Over $2M saved in year one", img: "/images/uscc-tmb.webp", href: "/work/uscellular-psa" },
 ];
 
 const ways = [
   { k: "Project", t: "A defined build with a clear finish line", items: ["A website that turns visitors into leads", "A brand and message your buyers understand", "AI tools that save hours every week", "A launch plan with real targets"], best: "businesses with a specific problem to solve" },
-  { k: "Fractional CMO", t: "Ongoing leadership on a part time basis", items: ["Marketing strategy and planning", "Team leadership and hiring", "Hands on execution", "Monthly reporting tied to revenue"], best: "growing companies not ready for a full time CMO", featured: true },
-  { k: "Advisory", t: "Expert time when you need it", items: ["Pressure test a plan or launch", "Review campaigns and spend", "Coach your marketing lead", "Board and investor narrative"], best: "founders and marketing leads who want a sounding board" },
+  { k: "Fractional CMO", t: "Ongoing executive leadership, part time", items: ["Marketing strategy and planning", "Team leadership and hiring", "Hands on execution", "Monthly reporting tied to revenue"], best: "growing companies not ready for a full time CMO", featured: true },
+  { k: "Advisory", t: "Senior expertise, on call", items: ["Pressure test a plan or launch", "Review campaigns and spend", "Coach your marketing lead", "Board and investor narrative"], best: "founders and marketing leads who want a sounding board" },
 ];
 
 const quotes = [
@@ -105,11 +105,11 @@ const quotes = [
 ];
 
 const process = [
-  { t: "Share your goals", d: "What does success look like for you and the business?" },
-  { t: "Hop on a quick call", d: "We’ll talk through your goals and see if I’m the right fit." },
-  { t: "Build the strategy", d: "We review your foundation and build a plan tied to quantifiable revenue." },
-  { t: "Execute the plan", d: "I deploy the right tools for your needs. Hands on, not handed off." },
-  { t: "Track success", d: "A live dashboard or monthly reports on pipeline, revenue and cost, for complete transparency." },
+  { t: "Share your goals", d: "Tell me what success looks like for you and the business." },
+  { t: "Hop on a quick call", d: "A short conversation to talk through your goals and see if we’re a fit." },
+  { t: "Build the strategy", d: "We review where your marketing stands and build a plan tied to measurable revenue." },
+  { t: "Execute the plan", d: "I put the right tools to work and build them myself. Hands on, never handed off." },
+  { t: "Track success", d: "A live dashboard or monthly report on pipeline, revenue and cost, so you always know what’s working." },
 ];
 
 function Arrow() {
@@ -144,7 +144,7 @@ export default function Sections() {
           <Eyebrow>How I work</Eyebrow>
           <H2 white="Ideas are easy." gold="Execution is hard." />
           <p className="mt-8 max-w-[620px] text-[18px] leading-[1.7] text-white/70">
-            Most businesses start with tactics like ads, a new website or a social push, and hope it adds up. I start with your goals, pick the right tools and build them myself, then measure everything against revenue.
+            Most marketing starts with tactics. A new website, an ad budget, a social push, and a hope that it all adds up. I start with the number your business needs to hit, choose the tools that move it, build them myself and measure every dollar against revenue.
           </p>
           <ol className="mt-10 lg:mt-14 grid border-t border-white/15 lg:grid-cols-3">
             {steps.map((s, i) => (
@@ -167,7 +167,7 @@ export default function Sections() {
       {/* Tools to deploy */}
       <section id="services" className="scroll-mt-8 py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
-          <SectionHead eyebrow="Services" white="Tools to Deploy." aside="Every engagement starts with your goals. These are some of the tools I use to reach them, and I build them myself." />
+          <SectionHead eyebrow="Services" white="Tools to Deploy." aside="Every engagement starts with your goals. These are the tools I use to reach them, built by me rather than handed off." />
           <div className="mt-10 lg:mt-14 grid gap-5 md:grid-cols-2 lg:auto-rows-fr lg:grid-cols-3">
             {tools.map((t) => (
               <article
@@ -193,7 +193,7 @@ export default function Sections() {
       {/* AI in practice */}
       <section className="border-t border-white/10 py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
-          <SectionHead eyebrow="AI in practice" white="Real AI work." gold="Real results." aside="Not a slide about AI. These are systems I designed and built, running inside real businesses of every size." />
+          <SectionHead eyebrow="AI in practice" white="Real AI work." gold="Real results." aside="Not a slide about what AI could do. These are systems I designed and built that are running inside real businesses today." />
           <div className="mt-10 lg:mt-14 grid gap-5 lg:auto-rows-fr lg:grid-cols-2">
             {ai.map((a) => (
               <article key={a.t} className={`${card} grid gap-6 p-8 sm:grid-cols-[170px_1fr] sm:p-10`}>
@@ -223,7 +223,7 @@ export default function Sections() {
           <div>
             <Eyebrow>Selected work</Eyebrow>
             <h2 className={`${display} text-[36px] font-bold leading-[1.15] tracking-[-0.02em] sm:text-[44px]`}>The work behind the numbers.</h2>
-            <p className="mt-6 text-[17px] leading-[1.6] text-white/65">Turnarounds, launches, partnerships and products built from scratch.</p>
+            <p className="mt-6 text-[17px] leading-[1.6] text-white/65">Turnarounds, launches, partnerships and products I built from the ground up.</p>
             <Link href="/work" className="mt-6 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
               View More Work <Arrow />
             </Link>
@@ -261,7 +261,7 @@ export default function Sections() {
       {/* Ways to work together */}
       <section className="border-t border-white/10 py-14 sm:py-20 lg:py-28">
         <div className={wrap}>
-          <SectionHead eyebrow="Ways to work together" white="Marketing expertise" gold="at the level you need." aside="Every engagement starts with a paid strategy session to define your goals. From there, pick the model that fits where you are today." />
+          <SectionHead eyebrow="Ways to work together" white="Marketing expertise" gold="at the level you need." aside="Every engagement begins with a paid strategy session to define your goals. From there, choose the model that fits where your business is today." />
           <div className="mt-10 lg:mt-14 grid gap-5 lg:grid-cols-3">
             {ways.map((w) => (
               <article key={w.k} className={`flex flex-col rounded-[10px] border bg-[#0f1a2e] p-8 sm:p-9 ${w.featured ? "" : "border-white/10"}`} style={w.featured ? { borderColor: GOLD } : undefined}>
@@ -309,9 +309,9 @@ export default function Sections() {
             <Eyebrow>About me</Eyebrow>
             <H2 white="Chicago based." gold="Builder by nature." />
             <div className="mt-8 space-y-6 text-[18px] leading-[1.7] text-white/70">
-              <p>I grew up building things. Whether it was LEGO sets, computers or classic cars, I was always taking things apart and putting them back together better than before.</p>
-              <p>I’ve been doing the same thing in marketing for more than 20 years, with brands, teams, products and now AI systems. I’ve done it for Fortune 500 companies, four person startups and businesses I started myself. I even invented and patented products that helped create a new category and are still used around the world.</p>
-              <p>I work with a small number of companies at a time, so every client gets me, not a junior team.</p>
+              <p>I’ve been a builder my whole life. LEGO sets, computers, classic cars. If it could come apart, I took it apart and put it back together better than I found it.</p>
+              <p>For more than 20 years I’ve brought that same instinct to marketing, building brands, teams, products and now AI systems for Fortune 500 companies, four person startups and businesses of my own. Along the way I invented and patented products that helped create a new category and are still sold around the world.</p>
+              <p>I take on a small number of clients at a time, so every one of them works with me directly, not a junior team.</p>
             </div>
             <Link href="/experience" className="mt-8 inline-flex items-center gap-2 text-[16px] font-semibold" style={{ color: GOLD }}>
               View Full Experience <Arrow />
@@ -334,7 +334,7 @@ export default function Sections() {
           <div>
             <Eyebrow>Let’s talk</Eyebrow>
             <H2 white="Where do you want" gold="your business to go?" />
-            <p className="mt-6 max-w-[520px] text-[18px] leading-[1.6] text-white/70">Share your goals and where your marketing stands today. If it looks like a fit, we&apos;ll set up a call.</p>
+            <p className="mt-6 max-w-[520px] text-[18px] leading-[1.6] text-white/70">Tell me where your marketing stands today and where you want it to go. If it looks like a fit, we&apos;ll set up a call.</p>
             <ol className="mt-10 space-y-6">
               {process.map((p, i) => (
                 <li key={p.t} className="flex gap-5">

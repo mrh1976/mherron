@@ -515,7 +515,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </div>
       </section>
 
-      <CtaBand title="Want results like these?" text="Tell me what you are trying to move and I will tell you where I would start. I reply within one business day." />
+      <CtaBand title="Want results like these?" text="Tell me the number you’re trying to move and I’ll tell you exactly where I’d start. I reply within one business day." />
     </main>
   );
 }

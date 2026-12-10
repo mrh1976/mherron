@@ -231,8 +231,8 @@ const sportsChapters: Chapter[] = [
       { v: "1", l: "Deal closed through this relationship" },
     ],
     story: [
-      "Chain was a blockchain company most fans had never heard of. The Kraft Group owns one of the most recognizable franchises in professional sports, along with the New England Revolution, Gillette Stadium and the Patriot Place retail and entertainment district.",
-      "I negotiated the partnership with Kraft Sports + Entertainment and built the activation plan: premium brand storytelling, stadium presence and fan facing campaign moments that connected blockchain technology to the game day experience. The relationships built through the partnership also helped close the NFTiff project with Tiffany & Co.",
+      "Chain was a blockchain company most fans had never heard of. The Kraft Group owns one of the most recognizable franchises in sports, plus the New England Revolution, Gillette Stadium and the Patriot Place retail and entertainment district. Partnering with them gave Chain instant credibility and a seat at some very valuable tables.",
+      "I negotiated the deal with Kraft Sports + Entertainment and built an activation plan around premium storytelling, stadium presence and fan moments that tied blockchain to the game day experience. The relationships it opened went on to help close the NFTiff project with Tiffany & Co.",
     ],
     did: [
       "Negotiated a multi year deal that covered the Patriots, the Revolution, Gillette Stadium and Patriot Place under one agreement",
@@ -259,16 +259,16 @@ const sportsChapters: Chapter[] = [
     name: "Miami Heat",
     org: "Chain Global",
     period: "2022",
-    kicker: "Miami was the home base of the blockchain boom, so we built a partnership around the community, not just the logo.",
+    kicker: "Miami was the capital of the blockchain boom. We built a partnership around that community, not just a logo.",
     stats: [
       { v: "First", l: "Brand with its logo on the Heat's shooting shirts and warm ups" },
       { v: "Global", l: "Warm ups sold through NBA outlets, logo included, just like the jerseys" },
       { v: "101", l: "Blockchain education series for Heat fans" },
     ],
     story: [
-      "When we looked at the Heat, the crypto and blockchain industry was booming and Miami was its home base. It was the right city, with the right audience and the right companies, for a brand that wanted to be part of that community.",
-      "The negotiation started where most do, with the jersey. We wanted the visibility without the jersey price tag, so we asked about the shooting shirt and warm ups instead, the apparel players wear on camera before every game. The Heat recognized it was a first and took it to the NBA, which approved it. The same warm ups then sold globally through NBA outlets with the Chain logo on them, just like the jerseys.",
-      "The apparel opened the door, and the real work happened around it. We ran events, in arena signage and virtual in game logo placement, built a Blockchain 101 education series to explain the technology to Heat fans, worked alongside local blockchain businesses and partnered with local organizations to celebrate kids in STEM.",
+      "At the height of the crypto boom, Miami was its home base. The right city, the right audience and the right companies all lived in one market, which made the Heat the natural partner for a brand that wanted to belong there.",
+      "Most negotiations start with the jersey. We wanted that visibility without the jersey price tag, so we asked for something nobody had sold before, the shooting shirts and warm ups players wear on camera before every game. The Heat took the idea to the NBA, the league approved it, and those warm ups went on sale worldwide through NBA outlets with the Chain logo on them, just like the jerseys.",
+      "The apparel opened the door. The real work happened around it, with fan events, in arena signage, virtual in game logo placement, a Blockchain 101 series that explained the technology to Heat fans, collaborations with local blockchain businesses and partnerships celebrating kids in STEM.",
     ],
     did: [
       "Negotiated a first of its kind logo placement on the Heat's shooting shirts and warm ups and took it through NBA approval",
@@ -296,16 +296,16 @@ const sportsChapters: Chapter[] = [
     name: "Formula E",
     org: "Lukka",
     period: "2020 to 2022",
-    kicker: "How do you make cryptocurrency data for financial institutions sexy? You put it on a race car.",
+    kicker: "How do you make institutional crypto data exciting? Put it on a race car.",
     stats: [
       { v: "1M+", l: "Viewers of the content series across platforms" },
       { v: "2", l: "Deals closed with recognizable organizations from the partnership" },
       { v: "Title", l: "Sponsorship, grown from the first partnership" },
     ],
     story: [
-      "We were looking for ways to take Lukka global and for a way to explain what our products and services do in terms people could understand. We also wanted an organization with an existing partner list full of companies that might need what we sell. Formula E gave us all three.",
-      "A race car carries thousands of sensors. The data is collected live on track by the team's engineers, analyzed, and sent to the team's headquarters in Monaco, where it is run through the vehicle simulator. If the simulation shows a benefit, the finding goes back to the engineers at the track, the change is made to the car, and the results show whether it worked. That is exactly Lukka's story. Good data makes your business better, stronger, faster and more reliable, just as it makes a car faster around the track. That idea became the starting point for our brand campaign, Driven by Data.",
-      "We built Driven by Data as a content series with Rokit Venturi Racing, featuring team principal Susie Wolff (now Managing Director of F1 Academy), assistant team principal Jérôme d'Ambrosio (now deputy team principal at Ferrari in Formula 1) and Lucas di Grassi, a legendary Brazilian racing driver. The first release reached more than a million viewers across multiple platforms.",
+      "Lukka needed three things. A global stage, a simple way to explain a complex product and a room full of companies that might buy it. Formula E delivered all three.",
+      "A race car carries thousands of sensors. Engineers capture that data live on track and send it to team headquarters in Monaco, where it runs through the simulator. If the simulation finds an edge, the change goes back to the car and the lap times prove whether it worked. That is Lukka's story exactly. Better data makes a business faster, stronger and more reliable, the same way it makes a car faster around the track. That insight became our brand campaign, Driven by Data.",
+      "We brought Driven by Data to life as a content series with Rokit Venturi Racing, featuring team principal Susie Wolff (now Managing Director of F1 Academy), assistant team principal Jérôme d'Ambrosio (now deputy team principal at Ferrari in Formula 1) and Brazilian racing legend Lucas di Grassi. The first release reached more than a million viewers across platforms.",
     ],
     did: [
       "Created Driven by Data, a campaign that turned a highly technical product into a story anyone could follow",
@@ -330,15 +330,15 @@ const sportsChapters: Chapter[] = [
     name: "Croatian National Football Team",
     org: "Kadena",
     period: "2025",
-    kicker: "A multi year partnership that put a blockchain in front of a World Cup audience and moved the numbers that matter.",
+    kicker: "A multi year partnership that put Kadena in front of a World Cup audience and moved the numbers that matter.",
     stats: [
       { v: "200K+", l: "New user activations" },
       { v: "200%+", l: "Community engagement growth, at 6x the industry benchmark" },
       { v: "400%", l: "Growth in full funnel paid media" },
     ],
     story: [
-      "Croatia reached the World Cup final in 2018 and the semifinals in 2022, and its supporters are among the most passionate in football. Kadena wanted that audience, and the federation wanted new ways to serve its fans.",
-      "As CMO I negotiated and activated the multi year partnership with the Croatian Football Federation. It ran through the 2026 World Cup and Euro 2028 cycle and was built around fan experience and team visibility, including the move of the federation's fan token onto Kadena.",
+      "Croatia reached the World Cup final in 2018 and the semifinals in 2022, and its supporters are among the most passionate in the game. Kadena wanted that audience, and the federation wanted new ways to serve its fans. It was a fit on both sides.",
+      "As CMO I negotiated and activated a multi year partnership with the Croatian Football Federation spanning the 2026 World Cup and Euro 2028 cycle. It was built around fan experience and team visibility, including moving the federation's fan token onto Kadena.",
     ],
     did: [
       "Negotiated the partnership and its activation rights, including Kadena placement on the national team jerseys and World Cup visibility",
@@ -382,15 +382,15 @@ export const featured: CaseStudy[] = [
       { v: "1B+", l: "Organic impressions on the story" },
     ],
     overview: [
-      "NFTiff was Tiffany & Co.'s first Web3 initiative, built in collaboration with Yuga Labs and the CryptoPunks community. 250 limited edition digital passes let CryptoPunk holders convert their NFTs into custom luxury pendants.",
-      "I worked directly with Alexandre Arnault, Tiffany & Co. Executive Vice President, and his team, and led marketing and sales planning for the launch. All 250 passes sold out in about 20 minutes and generated about $12.5 million. Coverage ran across Forbes, Bloomberg, The Wall Street Journal, WWD, Vogue Business, CoinDesk and The New York Times, and the project became a reference point for how legacy luxury brands can enter Web3 while protecting craftsmanship and brand equity.",
+      "NFTiff was Tiffany & Co.'s first step into Web3, built with Yuga Labs and the CryptoPunks community. Just 250 digital passes gave CryptoPunk holders the chance to turn their NFT into a one of a kind Tiffany pendant.",
+      "Working directly with Tiffany & Co. Executive Vice President Alexandre Arnault and his team, I led marketing and sales planning for the launch. Every pass sold out in about 20 minutes, generating about $12.5 million. The story ran in Forbes, Bloomberg, The Wall Street Journal, WWD, Vogue Business, CoinDesk and The New York Times, and NFTiff became the reference point for how a heritage luxury house can enter Web3 without compromising its craft or its brand.",
     ],
     challenge:
-      "Bring a heritage luxury house into Web3 without cheapening the brand or alienating a community that is quick to spot anything inauthentic.",
+      "Take a 185 year old luxury house into Web3 without cheapening the brand, and win over a community that can spot anything inauthentic from a mile away.",
     approach: [
-      { t: "Align the partners", d: "Get a luxury house, an NFT pioneer and a passionate community pulling toward one clear idea and one launch date." },
-      { t: "Design the launch mechanics", d: "Limited supply, a clear redemption path and a product worth owning, so scarcity felt earned rather than manufactured." },
-      { t: "Lead the story across press and community", d: "Seed coverage in luxury, technology and financial media while the community carried the moment on its own channels." },
+      { t: "Align the partners", d: "Get a luxury house, an NFT pioneer and a fiercely loyal community pulling toward one clear idea and one launch date." },
+      { t: "Design the launch mechanics", d: "Limited supply, a simple redemption path and a product genuinely worth owning, so scarcity felt earned rather than manufactured." },
+      { t: "Lead the story across press and community", d: "Seed coverage across luxury, technology and financial media while the community carried the moment on its own channels." },
     ],
     outcomes: [
       "All 250 passes sold out in about 20 minutes",
@@ -452,15 +452,15 @@ export const featured: CaseStudy[] = [
       { v: "1 → 16", l: "Marketing team in 12 months" },
     ],
     overview: [
-      "I joined Lukka as its first real marketing leader, when the business was under $1M in ARR and investors were weighing a shutdown. I shut off paid media, rebuilt positioning around trust and credibility, and grew inbound leads 6x while landing 30+ enterprise clients including State Street and S&P.",
-      "I partnered with the CEO on the investment narrative across three funding rounds totaling about $178M, as the valuation grew from $200M to over $1.3B in ten months.",
+      "When I joined Lukka as its first real marketing leader, the business was under $1M in ARR and investors were weighing a shutdown. I turned off paid media, rebuilt the positioning around the one thing institutional buyers care about most, trust, and grew inbound leads 6x while landing 30+ enterprise clients including State Street and S&P.",
+      "Alongside the CEO, I shaped the investment story across three funding rounds totaling about $178M. In ten months the valuation climbed from $200M to more than $1.3B.",
     ],
     challenge:
-      "A data company serving the world's largest financial institutions was under $1M in ARR, with investors weighing a shutdown and no real marketing function.",
+      "A data company built for the world's largest financial institutions was stuck under $1M in ARR, with no real marketing function and investors weighing whether to shut it down.",
     approach: [
-      { t: "Stop the waste, rebuild the story", d: "Shut off paid media and rebuilt positioning around trust and credibility, the thing institutional buyers care about most." },
+      { t: "Stop the waste, rebuild the story", d: "Turned off paid media and rebuilt the positioning around trust and credibility, the deciding factor for institutional buyers." },
       { t: "Build the engine", d: "Scaled the marketing team from 1 to 16 in 12 months and grew inbound leads 6x, landing 30+ enterprise clients including State Street and S&P." },
-      { t: "Make credibility visible", d: "Secured a Bloomberg Terminal integration that validated the category with institutional buyers, and negotiated a multi year Formula E title sponsorship to support international expansion." },
+      { t: "Make credibility visible", d: "Put Lukka data on the Bloomberg Terminal, instantly validating the category with institutional buyers, and negotiated a multi year Formula E title sponsorship to fuel international expansion." },
     ],
     outcomes: [
       "Valuation from $200M to over $1.3B in ten months",
@@ -484,11 +484,11 @@ export const featured: CaseStudy[] = [
     services: ["Partnership strategy", "Negotiation and licensing", "Activation", "Content", "Business development"],
     stats: [],
     overview: [
-      "Across two decades and multiple companies, I have used sports to solve business problems, working with dozens of teams, leagues, federations and athletes. A logo on a jersey was never the point. Every partnership started with a question: who do we need to be in a room with, where is our audience already paying attention, and what do we need people to do once they see us?",
-      "Sometimes the answer was business development: choose the team or league whose existing partners are the companies you want to work with, then use the deal to get in front of them. Sometimes it was audience, meeting a community where it already gathers. Sometimes it was a hard conversion goal, like wallet connects and app downloads. And sometimes it was content and access, athletes, events and moments that tell a story no ad could.",
+      "For two decades and across four companies, I've used sports to solve business problems, partnering with dozens of teams, leagues, federations and athletes. A logo on a jersey was never the goal. Every deal started with three questions. Who do we need to be in the room with? Where is our audience already paying attention? And what do we need them to do once they see us?",
+      "Sometimes the answer was business development, picking the team whose existing sponsors were the companies we wanted as customers. Sometimes it was audience, meeting a community where it already gathers. Sometimes it was a hard conversion target like wallet connects and app downloads. And sometimes it was content and access, the athletes, events and moments that tell a story no ad buy can.",
     ],
     challenge:
-      "Most sponsorship money buys visibility and stops there. The work was designing each partnership around one specific business goal, then building the activation, the content and the measurement to match.",
+      "Most sponsorship dollars buy visibility and stop there. The real work is designing each partnership around one specific business goal, then building the activation, content and measurement to deliver it.",
     playbook: [
       { t: "Open doors with existing partners", d: "Choose the team or league because of who already sponsors it. The Patriots relationship helped close Tiffany & Co., and the Formula E title sponsorship became a way into the series' existing partners." },
       { t: "Reach the market where its attention already is", d: "Put the brand where the target audience is already focused, from Croatian football fans to the motorsport audience around data and simulation." },
@@ -552,35 +552,35 @@ export const featured: CaseStudy[] = [
       { v: "Week 1", l: "Winner and runner up on the PGA Tour both teed up with it" },
     ],
     overview: [
-      "In a category as old as the game, I found a flaw nobody had questioned and built a business around it. Zero Friction Golf Tees started as a joke over lunch. It became a patented product, the one that created the performance tee category, and the winningest non wooden tee in PGA Tour history. Profit grew 40x in two years, and every competitor that followed was chasing what we built.",
-      "I was working at Excel Golf Tee, then the second largest golf tee manufacturer in the United States. At lunch, one of our distributors mentioned a product he had started carrying, a golf glove with a magnet in it that the USGA had ruled non conforming. We laughed about making a tee that could not pass USGA standards. Back at the office, the joke turned into research.",
+      "The golf tee is as old as the game, and nobody had questioned it. Zero Friction started as a joke over lunch and became a patented product that created the performance tee category and the winningest non wooden tee in PGA Tour history. Profit grew 40x in two years, and every competitor since has been chasing it.",
+      "I was at Excel Golf Tee, then the second largest tee manufacturer in the United States, when a distributor mentioned over lunch that he was carrying a magnetic golf glove the USGA had ruled non conforming. We joked about making a tee that couldn't pass USGA standards either. Back at the office, the joke turned into research.",
     ],
     challenge:
-      "Most golfers cannot remember the last time they bought a golf tee. In an industry where every driver, ball and glove arrived with a technology story, the tee had none: a sliver of wood, sold by the bag, with no reason to choose one over another. A few alternative tees existed, but they were novelties. The challenge was to find a real, provable difference, then prove it to the people who test equipment, the players who make a living on it and the buyers who decide what reaches the shelf.",
+      "Most golfers can't remember the last time they bought a tee. In an industry where every driver, ball and glove came with a technology story, the tee had none. It was a sliver of wood sold by the bag, with no reason to pick one over another, and the few alternatives on the market were novelties. The challenge was to find a real, provable difference and convince the people who test equipment, the players who make a living with it and the buyers who decide what reaches the shelf.",
     approach: [
       {
         t: "Question the oldest product on the course",
-        d: "The USGA's equipment rules (Rule 6.2 of the Equipment Rules today) say a tee must not unduly influence the movement of the ball. My hypothesis was that the traditional wooden tee already did. At impact the ball flattens into an egg shape, and every golfer has seen the front lip of a wooden tee snap off on a good drive. If the ball can break the tee, the tee is pushing back on the ball.",
+        d: "USGA rules (Rule 6.2 of the Equipment Rules today) say a tee must not unduly influence the movement of the ball. My hypothesis was that the wooden tee already did. At impact the ball compresses into an egg shape, and every golfer has seen the lip of a wooden tee snap off on a good drive. If the ball can break the tee, the tee is pushing back on the ball.",
       },
       {
         t: "Build it, then prove it",
-        d: "With my colleagues, I took the idea to a local injection molder, and Zero Friction Golf Tees were born. Independent testing by Golf Labs found that at a 100 mph swing speed the tee sent the ball 4 yards farther than a wooden tee and tightened dispersion by 5 yards, or 2.5 yards either side of the target line. On the course, that can be the difference between the fairway and the rough.",
+        d: "We took the idea to a local injection molder and Zero Friction was born. Independent testing by Golf Labs showed that at a 100 mph swing speed it sent the ball 4 yards farther than a wooden tee and tightened dispersion by 5 yards, 2.5 yards either side of the target line. On the course, that's the difference between the fairway and the rough.",
       },
       {
         t: "Turn the science into a promise",
-        d: "Test data does not sell tees. A line does. \"Less Resistance Equals More Distance\" turned a technical finding into something every golfer understood in a second.",
+        d: "Test data doesn't sell tees. A promise does. \"Less Resistance Equals More Distance\" turned a lab result into something every golfer understood in a second.",
       },
       {
         t: "Win the Tour before the shelf",
-        d: "We hired a PGA Tour rep to help us navigate the Tour week to week, introduce us to players for research and feedback and earn their trust. We never paid a player to use the product. In our first week on Tour, the winner and the runner up both teed up with Zero Friction, and Konica Minolta's SwingVision camera captured it in slow motion for the world to see.",
+        d: "We hired a PGA Tour rep to work the Tour week to week, put the tee in players' hands for feedback and earn their trust. We never paid a single player to use it. In our very first week on Tour, the winner and the runner up both teed up with Zero Friction, and Konica Minolta's SwingVision camera caught it in slow motion for the world to see.",
       },
       {
         t: "Let the proof scale",
-        d: "Thousands of professional golfers around the world put it in play. Zero Friction still holds the record as the winningest non wooden golf tee in PGA Tour history.",
+        d: "Thousands of professionals around the world put it in play, and Zero Friction still holds the record as the winningest non wooden tee in PGA Tour history.",
       },
       {
         t: "Create the category, and let the market follow",
-        d: "The alternative tees that came before us were gimmicks. Zero Friction gave the category a credible technology story and pushed it into its next phase. Within a few years, competitors were rushing out similar tees to keep up. We turned a commodity most golfers never think about into one of the most talked about products in golf.",
+        d: "The alternative tees before us were gimmicks. Zero Friction gave the category a credible technology story, and within a few years competitors were rushing out lookalikes to keep up. A commodity most golfers never thought about became one of the most talked about products in the game.",
       },
     ],
     outcomes: [
@@ -732,16 +732,32 @@ const extraStats: Record<string, Stat[]> = {
 /* Copy that replaces the generated overview where the old write-up conflicts with the resume */
 const overviewOverride: Record<string, string[]> = {
   "chainweb-evm": [
-    "At Kadena, I led go to market for the Chainweb EVM launch, a major product milestone designed to expand the ecosystem and accelerate developer adoption. I coordinated 75+ partner companies, and within three months the launch reached 8,000+ testnet users and 1,000+ deployed smart contracts.",
-    "The launch combined product storytelling, partner momentum and a coordinated teaser strategy that built anticipation before revealing the full scope of the platform. It reintroduced the hidden logo motif from #NewKadena, using covered partner logos and staged reveals to signal credibility and scale before launch.",
+    "Chainweb EVM was the biggest product milestone in Kadena's history, opening the network to the world's largest community of smart contract developers. As CMO I led the go to market, coordinating 75+ partner companies into a single launch. Within three months it reached 8,000+ testnet users and 1,000+ deployed smart contracts.",
+    "The campaign built anticipation before it explained anything. It brought back the hidden logo idea from #NewKadena, showing partner logos under cover and revealing them in stages so the scale and credibility of the ecosystem landed before launch day did.",
   ],
   hrblock: [
-    "At Fusion92, I led the strategic partnership with H&R Block to reinvent how consumers experience tax preparation. We built a direct to consumer sales channel that delivered software to people's homes, introduced patented authentication technology, and elevated in store and online customer experiences.",
-    "I stepped in as client lead to retain H&R Block, a $3M to $4M a year account in a relationship spanning 19 tax seasons and over $100M in software sales, securing several more seasons of revenue.",
+    "At Fusion92 I led one of the agency's longest running partnerships, helping H&R Block reinvent how people buy and use tax software. Together we built a direct to consumer channel that put software in people's homes, introduced patented authentication technology and raised the bar for the in store and online experience.",
+    "When the account was at risk, I stepped in as client lead. Retaining it protected a $3M to $4M a year relationship that spanned 19 tax seasons and more than $100M in software sales, and secured several more seasons of revenue.",
   ],
   "croatian-football": [
-    "At Kadena, I negotiated and activated a multi year partnership with the Croatian National Football Federation. It brought blockchain technology into global football through jersey placement, World Cup visibility and digital fan engagement.",
-    "The partnership drove 200K+ new user activations, grew community engagement 200%+ at rates 6x the industry benchmark, and scaled full funnel paid media 400% to drive developer and partner lead generation. The work included mobile first campaigns to drive app downloads, plus announcement and launch assets for a global audience.",
+    "Croatia plays some of the most watched football on the planet, and its fans are among the most passionate. As CMO at Kadena I negotiated and activated a multi year partnership with the Croatian National Football Federation, putting the brand on the national team jerseys and in front of a World Cup audience.",
+    "The partnership drove 200K+ new user activations and grew community engagement more than 200%, at rates 6x the industry benchmark. Mobile first campaigns drove app downloads, and full funnel paid media scaled 400% to turn that audience into developer and partner leads.",
+  ],
+  "new-england-patriots": [
+    "Chain needed credibility with an audience that had never heard of it. A partnership with the New England Patriots, one of the most recognizable franchises in sports, delivered it overnight.",
+    "I built and activated the partnership across branded content, stadium presence and fan moments that connected blockchain technology to the game day experience, in the stadium and online. The relationships it created also helped open the door to Tiffany & Co.",
+  ],
+  "miami-heat": [
+    "Miami was the center of the blockchain boom, and Chain wanted to be part of the community, not just on the scoreboard. The partnership with the Miami Heat was built to connect the technology to real impact in the city.",
+    "Alongside the in game content, jumbotron ticket giveaways and announcement campaign, the program put local schools and STEM programs at its center, bringing students and families into the arena experience. It showed how a sports partnership can earn goodwill well beyond visibility.",
+  ],
+  "chain-wallet": [
+    "Self custody was where crypto was heading, but most wallets were built for people who already understood it. Chain Wallet was designed to change that, giving people full control of their digital assets through an experience that felt secure and simple from the first tap.",
+    "I led it end to end, from positioning, UX and UI direction and visual design to user education, production and go to market. The result was a wallet built around clarity and trust that helped bring a broader audience into Web3.",
+  ],
+  "lukka-driven-by-data": [
+    "Crypto data for financial institutions is a hard story to tell. Driven by Data made it simple by putting it on a race track, through a global partnership with Rokit Venturi Racing in Formula E.",
+    "The campaign showed how race teams capture data, run models and use simulation to make the car faster, the same way institutions depend on reliable crypto data to run their businesses. It generated qualified business development leads and paid for itself, turning a profit in its very first season.",
   ],
 };
 
@@ -750,7 +766,7 @@ const extraMeta: Record<string, { category: string; result: string; role: string
   "croatian-football": { category: "Sports Partnership", result: "200K+ new user activations from one partnership", role: "Chief Marketing Officer, Kadena", period: "2023 to 2025", services: ["Partnership", "Mobile campaign", "Content"] },
   "chain-wallet": { category: "Product Launch", result: "A self custody wallet built around clarity and trust", role: "Chief Marketing Officer, Chain", period: "2022", services: ["Positioning", "UX direction", "Go to market"] },
   "miami-heat": { category: "Sports Partnership", result: "A partnership that put local schools first", role: "Chief Marketing Officer, Chain", period: "2022", services: ["Partnership", "Community", "In game content"] },
-  "new-england-patriots": { category: "Sports Partnership", result: "Blockchain meets one of sports' biggest franchises", role: "Chief Marketing Officer, Chain", period: "2022", services: ["Partnership", "Stadium presence", "Content"] },
+  "new-england-patriots": { category: "Sports Partnership", result: "Instant credibility from one of sports' biggest franchises", role: "Chief Marketing Officer, Chain", period: "2022", services: ["Partnership", "Stadium presence", "Content"] },
   "lukka-driven-by-data": { category: "Partnership", result: "Profitable in its first season", role: "Global Head of Marketing, Lukka", period: "2020 to 2022", services: ["Sponsorship", "Campaign", "Lead generation"] },
   hrblock: { category: "Retail & E-Commerce", result: "19 tax seasons and $100M+ in software sales", role: "Group Account Director, Fusion92", period: "2019 to 2020", services: ["Strategy", "Retail", "Product innovation"] },
   "uscellular-activations": { category: "Brand Content", result: "Content that made a carrier feel local", role: "Senior Manager, Digital and Social Media", period: "2013 to 2017", services: ["Content", "Activations", "360 video"] },

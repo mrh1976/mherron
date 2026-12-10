@@ -49,7 +49,7 @@ export default function NewHome() {
             Turn Complex <br className="hidden sm:block" />Marketing Ideas Into <br className="hidden sm:block" /><span style={{ color: GOLD }}>Measurable Results.</span>
           </h1>
           <p className="mt-8 max-w-[640px] text-[18px] leading-[1.6] text-white/75 sm:text-[22px]">
-            Based in Chicago, I’m a marketing executive with 20+ years of experience and a decade as a CMO helping technology and fintech companies grow.
+            I’m a Chicago based marketing executive who has spent 20+ years building brands, teams and growth engines, including a decade as a CMO for technology and fintech companies.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
