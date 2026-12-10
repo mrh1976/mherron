@@ -76,8 +76,11 @@ export default function WorkIndex() {
                       alt={c.title}
                       fill
                       sizes="(min-width:1024px) 280px, 50vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                      style={c.slug === "chain-wallet" ? { transform: "scale(1.05)", transformOrigin: "100% 50%" } : undefined}
+                      className={`object-cover transition-transform duration-500 ${
+                        c.slug === "chain-wallet"
+                          ? "origin-right scale-[1.05] group-hover:scale-[1.08]"
+                          : "group-hover:scale-[1.03]"
+                      }`}
                     />
                   </div>
                   <div className="p-5">
