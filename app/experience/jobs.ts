@@ -44,7 +44,7 @@ export const jobs: Job[] = [
     tagline: "Blockchain technology company running digital asset programs for global brands | Chicago, IL (Remote)",
     achievements: [
       "Led marketing and sales planning for the Tiffany and Co. NFTiff launch, the brand's first digital collectible, which sold out all 250 passes in about 20 minutes, generated about $12.5M and earned global coverage across luxury, technology and mainstream media.",
-      "Built and led the marketing organization across brand, PR, events and partnerships, and negotiated sponsorships with the New England Patriots, Miami Heat and New England Revolution. Relationships built through the Patriots partnership helped open and close the Tiffany and Co. deal.",
+      "Built and led the marketing organization across brand, PR, events and partnerships, and negotiated sponsorships with the New England Patriots, Miami Heat and New England Revolution. Relationships built through the Patriots partnership helped close the Tiffany and Co. deal.",
     ],
   },
   {
