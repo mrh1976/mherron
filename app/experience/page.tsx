@@ -7,7 +7,7 @@ import { JsonLd, SITE, PERSON_ID } from "../seo";
 
 export const metadata: Metadata = {
   title: "Executive Experience, CMO and Head of Marketing",
-  description: "Michael Herron's executive record as CMO at Kadena and Chain Global and Global Head of Marketing at Lukka. Builds AI powered marketing organizations that grow revenue with a fraction of the headcount.",
+  description: "Michael Herron's executive record as CMO at Kadena and Chain Global and Global Head of Marketing at Lukka, building AI powered teams that grow revenue.",
   alternates: { canonical: "/experience" },
   openGraph: { url: "/experience", title: "Executive Experience | Michael Herron", description: "CMO at Kadena and Chain Global, Global Head of Marketing at Lukka, and builder of AI powered marketing organizations.", images: ["/og-mherron-v2.jpg"] },
 };

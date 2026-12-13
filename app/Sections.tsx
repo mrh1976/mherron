@@ -69,8 +69,8 @@ const steps = [
 ];
 
 const tools = [
-  { icon: Icons.chip, t: "AI Integration and Automation", d: "Strategy is only half of it. I design and build the knowledge bots, content engines, CRM automations and workflow tools that give your team hours back and take real cost out of the business.", v: "60%+", l: "fewer human hours on community support", featured: true },
-  { icon: Icons.trend, t: "Fractional CMO", d: "Executive marketing leadership without the full time salary. I set the strategy, build the team and the systems behind it, and own the results.", v: "3x", l: "full time Chief Marketing Officer" },
+  { icon: Icons.chip, t: "AI Integration and Automation", d: "Strategy is only half of it. I design and build the knowledge bots, content engines, CRM automations and workflow tools that give your team hours back and take real cost out of the business.", v: "60%+", l: "fewer human hours on community support", featured: true, href: "/ai-marketing-systems", more: "AI marketing systems" },
+  { icon: Icons.trend, t: "Fractional CMO", d: "Executive marketing leadership without the full time salary. I set the strategy, build the team and the systems behind it, and own the results.", v: "3x", l: "full time Chief Marketing Officer", href: "/fractional-cmo", more: "Fractional CMO services" },
   { icon: Icons.rocket, t: "Go to Market and Launches", d: "Positioning, messaging, channel plans and sales enablement for launches that only get one shot to land.", v: "75+", l: "partners coordinated for a single launch" },
   { icon: Icons.star, t: "Brand and Positioning", d: "Rebrands and repositioning built around the customer you most want to win, with messaging your sales team will actually use.", v: "15+", l: "rebrands led" },
   { icon: Icons.users, t: "Marketing Team Building", d: "Hiring, structure and process for your first marketing team, or for the team that has to carry you to the next stage of growth.", v: "1 → 16", l: "team built in 12 months" },
@@ -181,6 +181,11 @@ export default function Sections() {
                 <div className="mb-5">{t.icon}</div>
                 <h3 className={`${display} text-[24px] font-bold leading-tight lg:min-h-[60px]`}>{t.t}</h3>
                 <p className="mt-4 flex-1 text-[16px] leading-[1.65] text-white/65">{t.d}</p>
+                {t.href && (
+                  <Link href={t.href} className="mt-5 inline-flex items-center gap-2 text-[15px] font-semibold" style={{ color: GOLD }}>
+                    Explore {t.more} <Arrow />
+                  </Link>
+                )}
                 <p className="mt-6 flex items-center gap-3 border-t border-white/10 pt-6 lg:min-h-[100px]">
                   <span className={`${display} text-[24px] font-bold`} style={{ color: GOLD }}>{t.v}</span>
                   <span className="text-[15px] font-semibold">{t.l}</span>

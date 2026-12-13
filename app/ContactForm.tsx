@@ -35,6 +35,9 @@ export default function ContactForm() {
       const json = await res.json();
       if (res.ok) {
         setStatus("success");
+        // GA4 conversion, mark generate_lead as a key event in Google Analytics
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        w.gtag?.("event", "generate_lead", { form: "contact", help: data.help || "unspecified", budget: data.budget || "unspecified", page: window.location.pathname });
         setMsg("Thanks for reaching out. I'll review your note and reply within one business day.");
         setData({ name: "", email: "", company: "", website: "", help: "", challenge: "", budget: "" });
       } else {

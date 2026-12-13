@@ -24,8 +24,9 @@ export function GET() {
 - Built U.S. Cellular's in house creative studio, saving over $2M in its first year; Cannes Lions shortlisted PSA and Webby Award honoree.
 
 ## Services
-- Fractional CMO
-- AI integration and marketing automation
+- Fractional CMO (${SITE}/fractional-cmo)
+- AI marketing systems, AI agents and marketing automation (${SITE}/ai-marketing-systems)
+- Fintech, crypto and Web3 marketing (${SITE}/fintech-marketing)
 - Go to market and product launches
 - Brand and positioning
 - Marketing team building
@@ -34,6 +35,9 @@ export function GET() {
 
 ## Pages
 - [Home](${SITE}): Overview, services, AI work, selected case studies, FAQ and contact.
+- [Fractional CMO in Chicago](${SITE}/fractional-cmo): Part time executive marketing leadership, how engagements work and FAQ.
+- [AI Marketing Systems](${SITE}/ai-marketing-systems): AI agent teams, knowledge assistants, content engines, SEO, AEO and GEO, with results.
+- [Fintech and Web3 Marketing](${SITE}/fintech-marketing): Marketing leadership for fintech, crypto and Web3 companies that sell to institutions.
 - [Work](${SITE}/work): All case studies.
 - [Experience](${SITE}/experience): Full executive record for full time CMO and VP of Marketing roles.
 

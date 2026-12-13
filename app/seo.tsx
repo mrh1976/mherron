@@ -50,14 +50,15 @@ export const org = {
     "@type": "OfferCatalog",
     name: "Marketing services",
     itemListElement: [
-      "Fractional CMO",
-      "AI integration and automation",
-      "Go to market and launches",
-      "Brand and positioning",
-      "Marketing team building",
-      "Websites and content",
-      "Marketing advisory",
-    ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+      { name: "Fractional CMO", url: `${SITE}/fractional-cmo` },
+      { name: "AI marketing systems and automation", url: `${SITE}/ai-marketing-systems` },
+      { name: "Fintech, crypto and Web3 marketing", url: `${SITE}/fintech-marketing` },
+      { name: "Go to market and launches" },
+      { name: "Brand and positioning" },
+      { name: "Marketing team building" },
+      { name: "Websites and content" },
+      { name: "Marketing advisory" },
+    ].map((sv) => ({ "@type": "Offer", itemOffered: { "@type": "Service", ...sv } })),
   },
 };
 

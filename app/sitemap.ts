@@ -7,6 +7,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages = [
     { url: baseUrl, priority: 1 },
+    { url: `${baseUrl}/fractional-cmo`, priority: 0.9 },
+    { url: `${baseUrl}/ai-marketing-systems`, priority: 0.9 },
+    { url: `${baseUrl}/fintech-marketing`, priority: 0.9 },
     { url: `${baseUrl}/work`, priority: 0.9 },
     { url: `${baseUrl}/experience`, priority: 0.7 },
   ].map((p) => ({ ...p, lastModified: now, changeFrequency: 'monthly' as const }))

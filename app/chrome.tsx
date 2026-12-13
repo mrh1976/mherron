@@ -95,6 +95,11 @@ export function SiteFooter() {
           </Link>
         </nav>
       </div>
+      <nav aria-label="Services" className={`${wrap} flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 py-6 text-[14px] text-white/70`}>
+        <Link href="/fractional-cmo" className="transition-colors hover:text-[#e8a838]">Fractional CMO in Chicago</Link>
+        <Link href="/ai-marketing-systems" className="transition-colors hover:text-[#e8a838]">AI Marketing Systems</Link>
+        <Link href="/fintech-marketing" className="transition-colors hover:text-[#e8a838]">Fintech and Web3 Marketing</Link>
+      </nav>
       <p className={`${wrap} pb-8 text-[11px] leading-[1.6] text-white/35 sm:text-[12px] sm:text-white/40`}>
         All trademarks, logos and brand names shown on this site are the property of their respective owners and are used only to identify companies I have worked for or partnered with. Their appearance does not imply endorsement or affiliation.
       </p>

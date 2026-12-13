@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Michael Herron",
   },
   description:
-    "Michael Herron is a Chicago fractional CMO and marketing executive for SaaS, fintech and blockchain companies. 25+ years of experience, former CMO at Kadena and Chain, and a builder of AI powered marketing systems.",
+    "Chicago fractional CMO and marketing executive with 25+ years of experience. Former CMO who builds AI powered marketing systems that grow revenue.",
   keywords:
     "Fractional CMO, Fractional CMO Chicago, Marketing Executive, Marketing Consultant, AI Marketing Systems, AI Marketing Consultant, Michael Herron, SaaS Marketing, FinTech Marketing, Blockchain Marketing, Brand Strategy, Go to Market",
   authors: [{ name: "Michael Herron", url: "https://mherron.com" }],
